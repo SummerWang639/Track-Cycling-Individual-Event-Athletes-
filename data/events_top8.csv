@@ -1,0 +1,833 @@
+﻿source,year,gender,event,rank,athlete,wikidata_id,birth_year,age_calendar,status,table,page
+olympics,2012,F,Keirin,1,Victoria Pendleton,Q230999,1980.0,32.0,ok,7th–12th final + Final,Cycling at the 2012 Summer Olympics – Women's Keirin
+olympics,2012,F,Keirin,2,Guo Shuang,Q258538,1986.0,26.0,ok,7th–12th final + Final,Cycling at the 2012 Summer Olympics – Women's Keirin
+olympics,2012,F,Keirin,3,Lee Wai Sze,Q455720,1987.0,25.0,ok,7th–12th final + Final,Cycling at the 2012 Summer Olympics – Women's Keirin
+olympics,2012,F,Keirin,4,Clara Sanchez (cyclist),Q457470,1983.0,29.0,ok,7th–12th final + Final,Cycling at the 2012 Summer Olympics – Women's Keirin
+olympics,2012,F,Keirin,5,Anna Meares,Q270657,1983.0,29.0,ok,7th–12th final + Final,Cycling at the 2012 Summer Olympics – Women's Keirin
+olympics,2012,F,Keirin,6,Monique Sullivan,Q509421,1989.0,23.0,ok,7th–12th final + Final,Cycling at the 2012 Summer Olympics – Women's Keirin
+olympics,2012,F,Keirin,7,Simona Krupeckaitė,Q459185,1982.0,30.0,ok,7th–12th final + Final,Cycling at the 2012 Summer Olympics – Women's Keirin
+olympics,2012,F,Keirin,8,Ekaterina Gnidenko,Q461327,1992.0,20.0,ok,7th–12th final + Final,Cycling at the 2012 Summer Olympics – Women's Keirin
+olympics,2012,F,Omnium,1,Laura Kenny,Q272598,1992.0,20.0,ok,Overall results,Cycling at the 2012 Summer Olympics – Women's Omnium
+olympics,2012,F,Omnium,2,Sarah Hammer,Q290681,1983.0,29.0,ok,Overall results,Cycling at the 2012 Summer Olympics – Women's Omnium
+olympics,2012,F,Omnium,3,Annette Edmondson,Q452890,1991.0,21.0,ok,Overall results,Cycling at the 2012 Summer Olympics – Women's Omnium
+olympics,2012,F,Omnium,4,Tara Whitten,Q270030,1980.0,32.0,ok,Overall results,Cycling at the 2012 Summer Olympics – Women's Omnium
+olympics,2012,F,Omnium,5,Jolien D'Hoore,Q440790,1990.0,22.0,ok,Overall results,Cycling at the 2012 Summer Olympics – Women's Omnium
+olympics,2012,F,Omnium,6,Kirsten Wild,Q268156,1982.0,30.0,ok,Overall results,Cycling at the 2012 Summer Olympics – Women's Omnium
+olympics,2012,F,Omnium,7,Jo Kiesanowski,Q325986,1979.0,33.0,ok,Overall results,Cycling at the 2012 Summer Olympics – Women's Omnium
+olympics,2012,F,Omnium,8,Marlies Mejías,Q6771821,1992.0,20.0,ok,Overall results,Cycling at the 2012 Summer Olympics – Women's Omnium
+olympics,2012,F,Sprint,1,Anna Meares,Q270657,1983.0,29.0,ok(manual),9th–12th place classifications + 5th–8th place classifications + Finals + manual ranks 1-4,Cycling at the 2012 Summer Olympics – Women's sprint
+olympics,2012,F,Sprint,2,Victoria Pendleton,Q230999,1980.0,32.0,ok(manual),9th–12th place classifications + 5th–8th place classifications + Finals + manual ranks 1-4,Cycling at the 2012 Summer Olympics – Women's sprint
+olympics,2012,F,Sprint,3,Guo Shuang,Q258538,1986.0,26.0,ok(manual),9th–12th place classifications + 5th–8th place classifications + Finals + manual ranks 1-4,Cycling at the 2012 Summer Olympics – Women's sprint
+olympics,2012,F,Sprint,4,Kristina Vogel,Q263464,1990.0,22.0,ok(manual),9th–12th place classifications + 5th–8th place classifications + Finals + manual ranks 1-4,Cycling at the 2012 Summer Olympics – Women's sprint
+olympics,2012,F,Sprint,5,Simona Krupeckaitė,Q459185,1982.0,30.0,ok,9th–12th place classifications + 5th–8th place classifications + Finals + manual ranks 1-4,Cycling at the 2012 Summer Olympics – Women's sprint
+olympics,2012,F,Sprint,6,Lisandra Guerra,Q456323,1987.0,25.0,ok,9th–12th place classifications + 5th–8th place classifications + Finals + manual ranks 1-4,Cycling at the 2012 Summer Olympics – Women's sprint
+olympics,2012,F,Sprint,7,Lyubov Shulika,Q459766,1988.0,24.0,ok,9th–12th place classifications + 5th–8th place classifications + Finals + manual ranks 1-4,Cycling at the 2012 Summer Olympics – Women's sprint
+olympics,2012,F,Sprint,8,Olga Panarina,Q454896,1985.0,27.0,ok,9th–12th place classifications + 5th–8th place classifications + Finals + manual ranks 1-4,Cycling at the 2012 Summer Olympics – Women's sprint
+olympics,2012,M,Keirin,1,Chris Hoy,Q310383,1976.0,36.0,ok,1st to 6th + 7th to 12th,Cycling at the 2012 Summer Olympics – Men's Keirin
+olympics,2012,M,Keirin,2,Maximilian Levy,Q63547,1987.0,25.0,ok,1st to 6th + 7th to 12th,Cycling at the 2012 Summer Olympics – Men's Keirin
+olympics,2012,M,Keirin,3,Simon van Velthooven,Q1359218,1988.0,24.0,ok,1st to 6th + 7th to 12th,Cycling at the 2012 Summer Olympics – Men's Keirin
+olympics,2012,M,Keirin,4,Teun Mulder,Q1362534,1981.0,31.0,ok,1st to 6th + 7th to 12th,Cycling at the 2012 Summer Olympics – Men's Keirin
+olympics,2012,M,Keirin,5,Shane Perkins,Q973797,1986.0,26.0,ok,1st to 6th + 7th to 12th,Cycling at the 2012 Summer Olympics – Men's Keirin
+olympics,2012,M,Keirin,6,Azizulhasni Awang,Q793910,1988.0,24.0,ok,1st to 6th + 7th to 12th,Cycling at the 2012 Summer Olympics – Men's Keirin
+olympics,2012,M,Keirin,7,Njisane Phillip,Q1994294,1991.0,21.0,ok,1st to 6th + 7th to 12th,Cycling at the 2012 Summer Olympics – Men's Keirin
+olympics,2012,M,Keirin,8,Mickaël Bourgain,Q264399,1980.0,32.0,ok,1st to 6th + 7th to 12th,Cycling at the 2012 Summer Olympics – Men's Keirin
+olympics,2012,M,Omnium,1,Lasse Norman Hansen,Q922529,1992.0,20.0,ok,Overall results,Cycling at the 2012 Summer Olympics – Men's Omnium
+olympics,2012,M,Omnium,2,Bryan Coquard,Q994991,1992.0,20.0,ok,Overall results,Cycling at the 2012 Summer Olympics – Men's Omnium
+olympics,2012,M,Omnium,3,Ed Clancy,Q712919,1985.0,27.0,ok,Overall results,Cycling at the 2012 Summer Olympics – Men's Omnium
+olympics,2012,M,Omnium,4,Roger Kluge,Q60822,1986.0,26.0,ok,Overall results,Cycling at the 2012 Summer Olympics – Men's Omnium
+olympics,2012,M,Omnium,5,Glenn O'Shea,Q982430,1989.0,23.0,ok,Overall results,Cycling at the 2012 Summer Olympics – Men's Omnium
+olympics,2012,M,Omnium,6,Elia Viviani,Q931556,1989.0,23.0,ok,Overall results,Cycling at the 2012 Summer Olympics – Men's Omnium
+olympics,2012,M,Omnium,7,Shane Archbold,Q513154,1989.0,23.0,ok,Overall results,Cycling at the 2012 Summer Olympics – Men's Omnium
+olympics,2012,M,Omnium,8,Zachary Bell,Q139298,1982.0,30.0,ok,Overall results,Cycling at the 2012 Summer Olympics – Men's Omnium
+olympics,2012,M,Sprint,1,Jason Kenny,Q460643,1988.0,24.0,ok,Classification 9—12 + Classification 5—8 + Final classification,Cycling at the 2012 Summer Olympics – Men's sprint
+olympics,2012,M,Sprint,2,Grégory Baugé,Q553634,1985.0,27.0,ok,Classification 9—12 + Classification 5—8 + Final classification,Cycling at the 2012 Summer Olympics – Men's sprint
+olympics,2012,M,Sprint,3,Shane Perkins,Q973797,1986.0,26.0,ok,Classification 9—12 + Classification 5—8 + Final classification,Cycling at the 2012 Summer Olympics – Men's sprint
+olympics,2012,M,Sprint,4,Njisane Phillip,Q1994294,1991.0,21.0,ok,Classification 9—12 + Classification 5—8 + Final classification,Cycling at the 2012 Summer Olympics – Men's sprint
+olympics,2012,M,Sprint,5,Denis Dmitriev,Q503489,1986.0,26.0,ok,Classification 9—12 + Classification 5—8 + Final classification,Cycling at the 2012 Summer Olympics – Men's sprint
+olympics,2012,M,Sprint,6,Jimmy Watkins (cyclist),Q1689463,1982.0,30.0,ok,Classification 9—12 + Classification 5—8 + Final classification,Cycling at the 2012 Summer Olympics – Men's sprint
+olympics,2012,M,Sprint,7,Robert Förstemann,Q65737,1986.0,26.0,ok,Classification 9—12 + Classification 5—8 + Final classification,Cycling at the 2012 Summer Olympics – Men's sprint
+olympics,2012,M,Sprint,8,Azizulhasni Awang,Q793910,1988.0,24.0,ok,Classification 9—12 + Classification 5—8 + Final classification,Cycling at the 2012 Summer Olympics – Men's sprint
+olympics,2016,F,Keirin,1,Elis Ligtlee,Q15103956,1994.0,22.0,ok,Final (places 7-12) + Final (places 1-6),Cycling at the 2016 Summer Olympics – Women's keirin
+olympics,2016,F,Keirin,2,Becky James,Q449100,1991.0,25.0,ok,Final (places 7-12) + Final (places 1-6),Cycling at the 2016 Summer Olympics – Women's keirin
+olympics,2016,F,Keirin,3,Anna Meares,Q270657,1983.0,33.0,ok,Final (places 7-12) + Final (places 1-6),Cycling at the 2016 Summer Olympics – Women's keirin
+olympics,2016,F,Keirin,4,Anastasia Voynova,Q487166,1993.0,23.0,ok,Final (places 7-12) + Final (places 1-6),Cycling at the 2016 Summer Olympics – Women's keirin
+olympics,2016,F,Keirin,5,Liubov Basova,Q459766,1988.0,28.0,ok,Final (places 7-12) + Final (places 1-6),Cycling at the 2016 Summer Olympics – Women's keirin
+olympics,2016,F,Keirin,6,Kristina Vogel,Q263464,1990.0,26.0,ok,Final (places 7-12) + Final (places 1-6),Cycling at the 2016 Summer Olympics – Women's keirin
+olympics,2016,F,Keirin,7,Lee Wai Sze,Q455720,1987.0,29.0,ok,Final (places 7-12) + Final (places 1-6),Cycling at the 2016 Summer Olympics – Women's keirin
+olympics,2016,F,Keirin,8,Lee Hye-jin,Q6513992,1992.0,24.0,ok,Final (places 7-12) + Final (places 1-6),Cycling at the 2016 Summer Olympics – Women's keirin
+olympics,2016,F,Omnium,1,Laura Kenny,Q272598,1992.0,24.0,ok,Overall standings,Cycling at the 2016 Summer Olympics – Women's omnium
+olympics,2016,F,Omnium,2,Sarah Hammer,Q290681,1983.0,33.0,ok,Overall standings,Cycling at the 2016 Summer Olympics – Women's omnium
+olympics,2016,F,Omnium,3,Jolien D'Hoore,Q440790,1990.0,26.0,ok,Overall standings,Cycling at the 2016 Summer Olympics – Women's omnium
+olympics,2016,F,Omnium,4,Lauren Ellis (cyclist),Q521421,1989.0,27.0,ok,Overall standings,Cycling at the 2016 Summer Olympics – Women's omnium
+olympics,2016,F,Omnium,5,Amalie Dideriksen,Q17490498,1996.0,20.0,ok,Overall standings,Cycling at the 2016 Summer Olympics – Women's omnium
+olympics,2016,F,Omnium,6,Kirsten Wild,Q268156,1982.0,34.0,ok,Overall standings,Cycling at the 2016 Summer Olympics – Women's omnium
+olympics,2016,F,Omnium,7,Marlies Mejías,Q6771821,1992.0,24.0,ok,Overall standings,Cycling at the 2016 Summer Olympics – Women's omnium
+olympics,2016,F,Omnium,8,Annette Edmondson,Q452890,1991.0,25.0,ok,Overall standings,Cycling at the 2016 Summer Olympics – Women's omnium
+olympics,2016,F,Sprint,1,Kristina Vogel,Q263464,1990.0,26.0,ok(manual),9th–12th place classifications + 5th–8th place classifications + manual ranks 1-4,Cycling at the 2016 Summer Olympics – Women's sprint
+olympics,2016,F,Sprint,2,Becky James,Q449100,1991.0,25.0,ok(manual),9th–12th place classifications + 5th–8th place classifications + manual ranks 1-4,Cycling at the 2016 Summer Olympics – Women's sprint
+olympics,2016,F,Sprint,3,Katy Marchant,Q16210871,1993.0,23.0,ok(manual),9th–12th place classifications + 5th–8th place classifications + manual ranks 1-4,Cycling at the 2016 Summer Olympics – Women's sprint
+olympics,2016,F,Sprint,4,Elis Ligtlee,Q15103956,1994.0,22.0,ok(manual),9th–12th place classifications + 5th–8th place classifications + manual ranks 1-4,Cycling at the 2016 Summer Olympics – Women's sprint
+olympics,2016,F,Sprint,5,Zhong Tianshi,Q6578591,1991.0,25.0,ok,9th–12th place classifications + 5th–8th place classifications + manual ranks 1-4,Cycling at the 2016 Summer Olympics – Women's sprint
+olympics,2016,F,Sprint,6,Lee Wai Sze,Q455720,1987.0,29.0,ok,9th–12th place classifications + 5th–8th place classifications + manual ranks 1-4,Cycling at the 2016 Summer Olympics – Women's sprint
+olympics,2016,F,Sprint,7,Simona Krupeckaitė,Q459185,1982.0,34.0,ok,9th–12th place classifications + 5th–8th place classifications + manual ranks 1-4,Cycling at the 2016 Summer Olympics – Women's sprint
+olympics,2016,F,Sprint,8,Anastasia Voynova,Q487166,1993.0,23.0,ok,9th–12th place classifications + 5th–8th place classifications + manual ranks 1-4,Cycling at the 2016 Summer Olympics – Women's sprint
+olympics,2016,M,Keirin,1,Jason Kenny,Q460643,1988.0,28.0,ok,Final (places 7–12) + Final (places 1–6),Cycling at the 2016 Summer Olympics – Men's keirin
+olympics,2016,M,Keirin,2,Matthijs Büchli,Q1910474,1992.0,24.0,ok,Final (places 7–12) + Final (places 1–6),Cycling at the 2016 Summer Olympics – Men's keirin
+olympics,2016,M,Keirin,3,Azizulhasni Awang,Q793910,1988.0,28.0,ok,Final (places 7–12) + Final (places 1–6),Cycling at the 2016 Summer Olympics – Men's keirin
+olympics,2016,M,Keirin,4,Joachim Eilers,Q99152,1990.0,26.0,ok,Final (places 7–12) + Final (places 1–6),Cycling at the 2016 Summer Olympics – Men's keirin
+olympics,2016,M,Keirin,5,Fabián Puerta,Q1390647,1991.0,25.0,ok,Final (places 7–12) + Final (places 1–6),Cycling at the 2016 Summer Olympics – Men's keirin
+olympics,2016,M,Keirin,6,Damian Zieliński,Q505044,1981.0,35.0,ok,Final (places 7–12) + Final (places 1–6),Cycling at the 2016 Summer Olympics – Men's keirin
+olympics,2016,M,Keirin,7,Sam Webster (cyclist),Q466249,1991.0,25.0,ok,Final (places 7–12) + Final (places 1–6),Cycling at the 2016 Summer Olympics – Men's keirin
+olympics,2016,M,Keirin,8,Michaël D'Almeida,Q1362407,1987.0,29.0,ok,Final (places 7–12) + Final (places 1–6),Cycling at the 2016 Summer Olympics – Men's keirin
+olympics,2016,M,Omnium,1,Elia Viviani,Q931556,1989.0,27.0,ok,Overall results,Cycling at the 2016 Summer Olympics – Men's omnium
+olympics,2016,M,Omnium,2,Mark Cavendish,Q207713,1985.0,31.0,ok,Overall results,Cycling at the 2016 Summer Olympics – Men's omnium
+olympics,2016,M,Omnium,3,Lasse Norman Hansen,Q922529,1992.0,24.0,ok,Overall results,Cycling at the 2016 Summer Olympics – Men's omnium
+olympics,2016,M,Omnium,4,Fernando Gaviria,Q16889614,1994.0,22.0,ok,Overall results,Cycling at the 2016 Summer Olympics – Men's omnium
+olympics,2016,M,Omnium,5,Thomas Boudat,Q3524931,1994.0,22.0,ok,Overall results,Cycling at the 2016 Summer Olympics – Men's omnium
+olympics,2016,M,Omnium,6,Roger Kluge,Q60822,1986.0,30.0,ok,Overall results,Cycling at the 2016 Summer Olympics – Men's omnium
+olympics,2016,M,Omnium,7,Glenn O'Shea,Q982430,1989.0,27.0,ok,Overall results,Cycling at the 2016 Summer Olympics – Men's omnium
+olympics,2016,M,Omnium,8,Dylan Kennett,Q15806907,1994.0,22.0,ok,Overall results,Cycling at the 2016 Summer Olympics – Men's omnium
+olympics,2016,M,Sprint,1,Jason Kenny,Q460643,1988.0,28.0,ok,Classification 9—12 + Classification 5—8 + Final classification,Cycling at the 2016 Summer Olympics – Men's sprint
+olympics,2016,M,Sprint,2,Callum Skinner,Q1027353,1992.0,24.0,ok,Classification 9—12 + Classification 5—8 + Final classification,Cycling at the 2016 Summer Olympics – Men's sprint
+olympics,2016,M,Sprint,3,Denis Dmitriev,Q503489,1986.0,30.0,ok,Classification 9—12 + Classification 5—8 + Final classification,Cycling at the 2016 Summer Olympics – Men's sprint
+olympics,2016,M,Sprint,4,Matthew Glaetzer,Q984490,1992.0,24.0,ok,Classification 9—12 + Classification 5—8 + Final classification,Cycling at the 2016 Summer Olympics – Men's sprint
+olympics,2016,M,Sprint,5,Joachim Eilers,Q99152,1990.0,26.0,ok,Classification 9—12 + Classification 5—8 + Final classification,Cycling at the 2016 Summer Olympics – Men's sprint
+olympics,2016,M,Sprint,6,Xu Chao,Q19578327,1994.0,22.0,ok,Classification 9—12 + Classification 5—8 + Final classification,Cycling at the 2016 Summer Olympics – Men's sprint
+olympics,2016,M,Sprint,7,Grégory Baugé,Q553634,1985.0,31.0,ok,Classification 9—12 + Classification 5—8 + Final classification,Cycling at the 2016 Summer Olympics – Men's sprint
+olympics,2016,M,Sprint,8,Patrick Constable,,1995.0,,"manual: country name had been parsed as the athlete; place 8 = Patrick Constable (AUS), per published Rio 2016 results",Classification 9—12 + Classification 5—8 + Final classification,Cycling at the 2016 Summer Olympics – Men's sprint
+olympics,2020,F,Keirin,1,Shanne Braspennincx,Q15103958,1991.0,29.0,ok,Final B + Final A,Cycling at the 2020 Summer Olympics – Women's keirin
+olympics,2020,F,Keirin,2,Ellesse Andrews,Q51240383,1999.0,21.0,ok,Final B + Final A,Cycling at the 2020 Summer Olympics – Women's keirin
+olympics,2020,F,Keirin,3,Lauriane Genest,Q67203542,1998.0,22.0,ok,Final B + Final A,Cycling at the 2020 Summer Olympics – Women's keirin
+olympics,2020,F,Keirin,4,Olena Starikova,Q19577963,1996.0,24.0,ok,Final B + Final A,Cycling at the 2020 Summer Olympics – Women's keirin
+olympics,2020,F,Keirin,5,Kelsey Mitchell (cyclist),Q66417339,1993.0,27.0,ok,Final B + Final A,Cycling at the 2020 Summer Olympics – Women's keirin
+olympics,2020,F,Keirin,6,Lyubov Basova,Q459766,1988.0,32.0,ok,Final B + Final A,Cycling at the 2020 Summer Olympics – Women's keirin
+olympics,2020,F,Keirin,7,Emma Hinze,Q17425369,1997.0,23.0,ok,Final B + Final A,Cycling at the 2020 Summer Olympics – Women's keirin
+olympics,2020,F,Keirin,8,Lee Wai-sze,Q455720,1987.0,33.0,ok,Final B + Final A,Cycling at the 2020 Summer Olympics – Women's keirin
+olympics,2020,F,Omnium,1,Jennifer Valente,Q16508836,1994.0,26.0,ok,Points race and final standings,Cycling at the 2020 Summer Olympics – Women's omnium
+olympics,2020,F,Omnium,2,Yumi Kajihara,Q22957562,1997.0,23.0,ok,Points race and final standings,Cycling at the 2020 Summer Olympics – Women's omnium
+olympics,2020,F,Omnium,3,Kirsten Wild,Q268156,1982.0,38.0,ok,Points race and final standings,Cycling at the 2020 Summer Olympics – Women's omnium
+olympics,2020,F,Omnium,4,Amalie Dideriksen,Q17490498,1996.0,24.0,ok,Points race and final standings,Cycling at the 2020 Summer Olympics – Women's omnium
+olympics,2020,F,Omnium,5,Anita Stenberg,Q17108970,1992.0,28.0,ok,Points race and final standings,Cycling at the 2020 Summer Olympics – Women's omnium
+olympics,2020,F,Omnium,6,Laura Kenny,Q272598,1992.0,28.0,ok,Points race and final standings,Cycling at the 2020 Summer Olympics – Women's omnium
+olympics,2020,F,Omnium,7,Maria Martins (cyclist),Q47073025,1999.0,21.0,ok,Points race and final standings,Cycling at the 2020 Summer Olympics – Women's omnium
+olympics,2020,F,Omnium,8,Clara Copponi,Q40967299,1999.0,21.0,ok,Points race and final standings,Cycling at the 2020 Summer Olympics – Women's omnium
+olympics,2020,F,Sprint,1,Kelsey Mitchell (cyclist),Q66417339,1993.0,27.0,ok,Classification 5–8 + Finals,Cycling at the 2020 Summer Olympics – Women's sprint
+olympics,2020,F,Sprint,2,Olena Starikova,Q19577963,1996.0,24.0,ok,Classification 5–8 + Finals,Cycling at the 2020 Summer Olympics – Women's sprint
+olympics,2020,F,Sprint,3,Lee Wai-sze,Q455720,1987.0,33.0,ok,Classification 5–8 + Finals,Cycling at the 2020 Summer Olympics – Women's sprint
+olympics,2020,F,Sprint,4,Emma Hinze,Q17425369,1997.0,23.0,ok,Classification 5–8 + Finals,Cycling at the 2020 Summer Olympics – Women's sprint
+olympics,2020,F,Sprint,5,Lea Friedrich,Q55589958,2000.0,20.0,ok,Classification 5–8 + Finals,Cycling at the 2020 Summer Olympics – Women's sprint
+olympics,2020,F,Sprint,6,Katy Marchant,Q16210871,1993.0,27.0,ok,Classification 5–8 + Finals,Cycling at the 2020 Summer Olympics – Women's sprint
+olympics,2020,F,Sprint,7,Shanne Braspennincx,Q15103958,1991.0,29.0,ok,Classification 5–8 + Finals,Cycling at the 2020 Summer Olympics – Women's sprint
+olympics,2020,F,Sprint,8,Lauriane Genest,Q67203542,1998.0,22.0,ok,Classification 5–8 + Finals,Cycling at the 2020 Summer Olympics – Women's sprint
+olympics,2020,M,Keirin,1,Jason Kenny,Q460643,1988.0,32.0,ok,Final A + Final B,Cycling at the 2020 Summer Olympics – Men's keirin
+olympics,2020,M,Keirin,2,Azizulhasni Awang,Q793910,1988.0,32.0,ok,Final A + Final B,Cycling at the 2020 Summer Olympics – Men's keirin
+olympics,2020,M,Keirin,3,Harrie Lavreysen,Q27656316,1997.0,23.0,ok,Final A + Final B,Cycling at the 2020 Summer Olympics – Men's keirin
+olympics,2020,M,Keirin,4,Jair Tjon En Fa,Q15820879,1993.0,27.0,ok,Final A + Final B,Cycling at the 2020 Summer Olympics – Men's keirin
+olympics,2020,M,Keirin,5,Matthew Glaetzer,Q984490,1992.0,28.0,ok,Final A + Final B,Cycling at the 2020 Summer Olympics – Men's keirin
+olympics,2020,M,Keirin,6,Maximilian Levy,Q63547,1987.0,33.0,ok,Final A + Final B,Cycling at the 2020 Summer Olympics – Men's keirin
+olympics,2020,M,Keirin,7,Yuta Wakimoto,Q11612147,1989.0,31.0,ok,Final A + Final B,Cycling at the 2020 Summer Olympics – Men's keirin
+olympics,2020,M,Keirin,8,Jack Carlin,Q27656390,1997.0,23.0,ok,Final A + Final B,Cycling at the 2020 Summer Olympics – Men's keirin
+olympics,2020,M,Omnium,1,Matthew Walls,Q36696956,1998.0,22.0,ok,Points race and final standings,Cycling at the 2020 Summer Olympics – Men's omnium
+olympics,2020,M,Omnium,2,Campbell Stewart,Q28858866,1998.0,22.0,ok,Points race and final standings,Cycling at the 2020 Summer Olympics – Men's omnium
+olympics,2020,M,Omnium,3,Elia Viviani,Q931556,1989.0,31.0,ok,Points race and final standings,Cycling at the 2020 Summer Olympics – Men's omnium
+olympics,2020,M,Omnium,4,Benjamin Thomas (cyclist),Q18342129,1995.0,25.0,ok,Points race and final standings,Cycling at the 2020 Summer Olympics – Men's omnium
+olympics,2020,M,Omnium,5,Niklas Larsen,Q23008003,1997.0,23.0,ok,Points race and final standings,Cycling at the 2020 Summer Olympics – Men's omnium
+olympics,2020,M,Omnium,6,Jan-Willem van Schip,Q23769936,1994.0,26.0,ok,Points race and final standings,Cycling at the 2020 Summer Olympics – Men's omnium
+olympics,2020,M,Omnium,7,Théry Schir,Q15850878,1993.0,27.0,ok,Points race and final standings,Cycling at the 2020 Summer Olympics – Men's omnium
+olympics,2020,M,Omnium,8,Gavin Hoover,Q45993185,1997.0,23.0,ok,Points race and final standings,Cycling at the 2020 Summer Olympics – Men's omnium
+olympics,2020,M,Sprint,1,Harrie Lavreysen,Q27656316,1997.0,23.0,ok,Classification 5–8 + Finals,Cycling at the 2020 Summer Olympics – Men's sprint
+olympics,2020,M,Sprint,2,Jeffrey Hoogland,Q15907021,1993.0,27.0,ok,Classification 5–8 + Finals,Cycling at the 2020 Summer Olympics – Men's sprint
+olympics,2020,M,Sprint,3,Jack Carlin,Q27656390,1997.0,23.0,ok,Classification 5–8 + Finals,Cycling at the 2020 Summer Olympics – Men's sprint
+olympics,2020,M,Sprint,4,Denis Dmitriev,Q503489,1986.0,34.0,ok,Classification 5–8 + Finals,Cycling at the 2020 Summer Olympics – Men's sprint
+olympics,2020,M,Sprint,5,Maximilian Levy,Q63547,1987.0,33.0,ok,Classification 5–8 + Finals,Cycling at the 2020 Summer Olympics – Men's sprint
+olympics,2020,M,Sprint,6,Nicholas Paul (cyclist),Q41671435,1998.0,22.0,ok,Classification 5–8 + Finals,Cycling at the 2020 Summer Olympics – Men's sprint
+olympics,2020,M,Sprint,7,Sébastien Vigier,Q27663503,1997.0,23.0,ok,Classification 5–8 + Finals,Cycling at the 2020 Summer Olympics – Men's sprint
+olympics,2020,M,Sprint,8,Jason Kenny,Q460643,1988.0,32.0,ok,Classification 5–8 + Finals,Cycling at the 2020 Summer Olympics – Men's sprint
+olympics,2024,F,Keirin,1,Ellesse Andrews,Q51240383,1999.0,25.0,ok,Final A + Final B,Cycling at the 2024 Summer Olympics – Women's keirin
+olympics,2024,F,Keirin,2,Hetty van de Wouw,Q28037293,1998.0,26.0,ok,Final A + Final B,Cycling at the 2024 Summer Olympics – Women's keirin
+olympics,2024,F,Keirin,3,Emma Finucane,Q111433491,2002.0,22.0,ok,Final A + Final B,Cycling at the 2024 Summer Olympics – Women's keirin
+olympics,2024,F,Keirin,4,Katy Marchant,Q16210871,1993.0,31.0,ok,Final A + Final B,Cycling at the 2024 Summer Olympics – Women's keirin
+olympics,2024,F,Keirin,5,Emma Hinze,Q17425369,1997.0,27.0,ok,Final A + Final B,Cycling at the 2024 Summer Olympics – Women's keirin
+olympics,2024,F,Keirin,6,Daniela Gaxiola,Q15906036,1992.0,32.0,ok,Final A + Final B,Cycling at the 2024 Summer Olympics – Women's keirin
+olympics,2024,F,Keirin,7,Lea Friedrich,Q55589958,2000.0,24.0,ok,Final A + Final B,Cycling at the 2024 Summer Olympics – Women's keirin
+olympics,2024,F,Keirin,8,Mathilde Gros,Q27062022,1999.0,25.0,ok,Final A + Final B,Cycling at the 2024 Summer Olympics – Women's keirin
+olympics,2024,F,Omnium,1,Jennifer Valente,Q16508836,1994.0,30.0,ok,Points race and final standings,Cycling at the 2024 Summer Olympics – Women's omnium
+olympics,2024,F,Omnium,2,Daria Pikulik,Q23139594,1997.0,27.0,ok,Points race and final standings,Cycling at the 2024 Summer Olympics – Women's omnium
+olympics,2024,F,Omnium,3,Ally Wollaston,Q77974310,2001.0,23.0,ok,Points race and final standings,Cycling at the 2024 Summer Olympics – Women's omnium
+olympics,2024,F,Omnium,4,Lotte Kopecky,Q18126401,1995.0,29.0,ok,Points race and final standings,Cycling at the 2024 Summer Olympics – Women's omnium
+olympics,2024,F,Omnium,5,Georgia Baker,Q23007628,1994.0,30.0,ok,Points race and final standings,Cycling at the 2024 Summer Olympics – Women's omnium
+olympics,2024,F,Omnium,6,Maike van der Duin,Q84262169,2001.0,23.0,ok,Points race and final standings,Cycling at the 2024 Summer Olympics – Women's omnium
+olympics,2024,F,Omnium,7,Amalie Dideriksen,Q17490498,1996.0,28.0,ok,Points race and final standings,Cycling at the 2024 Summer Olympics – Women's omnium
+olympics,2024,F,Omnium,8,Anita Stenberg,Q17108970,1992.0,32.0,ok,Points race and final standings,Cycling at the 2024 Summer Olympics – Women's omnium
+olympics,2024,F,Sprint,1,Ellesse Andrews,Q51240383,1999.0,25.0,ok,Classification 5–8 + Finals,Cycling at the 2024 Summer Olympics – Women's sprint
+olympics,2024,F,Sprint,2,Lea Friedrich,Q55589958,2000.0,24.0,ok,Classification 5–8 + Finals,Cycling at the 2024 Summer Olympics – Women's sprint
+olympics,2024,F,Sprint,3,Emma Finucane,Q111433491,2002.0,22.0,ok,Classification 5–8 + Finals,Cycling at the 2024 Summer Olympics – Women's sprint
+olympics,2024,F,Sprint,4,Hetty van de Wouw,Q28037293,1998.0,26.0,ok,Classification 5–8 + Finals,Cycling at the 2024 Summer Olympics – Women's sprint
+olympics,2024,F,Sprint,5,Sophie Capewell,Q86528584,1998.0,26.0,ok,Classification 5–8 + Finals,Cycling at the 2024 Summer Olympics – Women's sprint
+olympics,2024,F,Sprint,6,Emma Hinze,Q17425369,1997.0,27.0,ok,Classification 5–8 + Finals,Cycling at the 2024 Summer Olympics – Women's sprint
+olympics,2024,F,Sprint,7,Martha Bayona,Q19560051,1995.0,29.0,ok,Classification 5–8 + Finals,Cycling at the 2024 Summer Olympics – Women's sprint
+olympics,2024,F,Sprint,8,Kelsey Mitchell (cyclist),Q66417339,1993.0,31.0,ok,Classification 5–8 + Finals,Cycling at the 2024 Summer Olympics – Women's sprint
+olympics,2024,M,Keirin,1,Harrie Lavreysen,Q27656316,1997.0,27.0,ok,Final A + Final B,Cycling at the 2024 Summer Olympics – Men's keirin
+olympics,2024,M,Keirin,2,Matthew Richardson (cyclist),Q86529652,1999.0,25.0,ok,Final A + Final B,Cycling at the 2024 Summer Olympics – Men's keirin
+olympics,2024,M,Keirin,3,Matthew Glaetzer,Q984490,1992.0,32.0,ok,Final A + Final B,Cycling at the 2024 Summer Olympics – Men's keirin
+olympics,2024,M,Keirin,4,Jack Carlin,Q27656390,1997.0,27.0,ok,Final A + Final B,Cycling at the 2024 Summer Olympics – Men's keirin
+olympics,2024,M,Keirin,5,Shinji Nakano (cyclist),Q118185932,1999.0,25.0,ok,Final A + Final B,Cycling at the 2024 Summer Olympics – Men's keirin
+olympics,2024,M,Keirin,6,Muhammad Shah Firdaus Sahrom,Q28859641,1995.0,29.0,ok,Final A + Final B,Cycling at the 2024 Summer Olympics – Men's keirin
+olympics,2024,M,Keirin,7,Cristian Ortega,Q111721185,2000.0,24.0,ok,Final A + Final B,Cycling at the 2024 Summer Olympics – Men's keirin
+olympics,2024,M,Keirin,8,Sam Dakin,Q80307828,1996.0,28.0,ok,Final A + Final B,Cycling at the 2024 Summer Olympics – Men's keirin
+olympics,2024,M,Omnium,1,Benjamin Thomas (cyclist),Q18342129,1995.0,29.0,ok,Points race and final standings,Cycling at the 2024 Summer Olympics – Men's omnium
+olympics,2024,M,Omnium,2,Iúri Leitão,Q57986370,1998.0,26.0,ok,Points race and final standings,Cycling at the 2024 Summer Olympics – Men's omnium
+olympics,2024,M,Omnium,3,Fabio Van den Bossche,Q61045746,2000.0,24.0,ok,Points race and final standings,Cycling at the 2024 Summer Olympics – Men's omnium
+olympics,2024,M,Omnium,4,Albert Torres (cyclist),Q548875,1990.0,34.0,ok,Points race and final standings,Cycling at the 2024 Summer Olympics – Men's omnium
+olympics,2024,M,Omnium,5,Aaron Gate,Q302046,1990.0,34.0,ok,Points race and final standings,Cycling at the 2024 Summer Olympics – Men's omnium
+olympics,2024,M,Omnium,6,Kazushige Kuboki,Q19360160,1989.0,35.0,ok,Points race and final standings,Cycling at the 2024 Summer Olympics – Men's omnium
+olympics,2024,M,Omnium,7,Tim Torn Teutenberg,Q98668653,2002.0,22.0,ok,Points race and final standings,Cycling at the 2024 Summer Olympics – Men's omnium
+olympics,2024,M,Omnium,8,Ethan Hayter,Q27999582,1998.0,26.0,ok,Points race and final standings,Cycling at the 2024 Summer Olympics – Men's omnium
+olympics,2024,M,Sprint,1,Harrie Lavreysen,Q27656316,1997.0,27.0,ok,Classification 5–8 + Finals [derived: quarter-final losers ranked by qualifying time],Cycling at the 2024 Summer Olympics – Men's sprint
+olympics,2024,M,Sprint,2,Matthew Richardson (cyclist),Q86529652,1999.0,25.0,ok,Classification 5–8 + Finals [derived: quarter-final losers ranked by qualifying time],Cycling at the 2024 Summer Olympics – Men's sprint
+olympics,2024,M,Sprint,3,Jack Carlin,Q27656390,1997.0,27.0,ok,Classification 5–8 + Finals [derived: quarter-final losers ranked by qualifying time],Cycling at the 2024 Summer Olympics – Men's sprint
+olympics,2024,M,Sprint,4,Jeffrey Hoogland,Q15907021,1993.0,31.0,ok,Classification 5–8 + Finals [derived: quarter-final losers ranked by qualifying time],Cycling at the 2024 Summer Olympics – Men's sprint
+olympics,2024,M,Sprint,5,Mateusz Rudyk,Q27656656,1995.0,29.0,ok,Classification 5–8 + Finals [derived: quarter-final losers ranked by qualifying time],Cycling at the 2024 Summer Olympics – Men's sprint
+olympics,2024,M,Sprint,6,Yuta Obara,Q123003860,1996.0,28.0,ok,Classification 5–8 + Finals [derived: quarter-final losers ranked by qualifying time],Cycling at the 2024 Summer Olympics – Men's sprint
+olympics,2024,M,Sprint,7,Hamish Turnbull,Q87176727,1999.0,25.0,ok,Classification 5–8 + Finals [derived: quarter-final losers ranked by qualifying time],Cycling at the 2024 Summer Olympics – Men's sprint
+olympics,2024,M,Sprint,8,Kaiya Ota,Q112238474,1999.0,25.0,manual: place 8 corrected from Olympedia (Kaiya Ota); Wikipedia-derived row duplicated Rudyk,Classification 5–8 + Finals [derived: quarter-final losers ranked by qualifying time],Cycling at the 2024 Summer Olympics – Men's sprint
+worlds,2021,F,500 m time trial,1,Lea Friedrich,Q55589958,2000.0,21.0,ok,Final,2021 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2021,F,500 m time trial,2,Anastasia Voynova,Q487166,1993.0,28.0,ok,Final,2021 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2021,F,500 m time trial,3,Daria Shmeleva,Q1166088,1994.0,27.0,ok,Final,2021 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2021,F,500 m time trial,4,Pauline Grabosch,Q20724982,1998.0,23.0,ok,Final,2021 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2021,F,500 m time trial,5,Miriam Vece,Q27517145,1997.0,24.0,ok,Final,2021 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2021,F,500 m time trial,6,Yana Tyshchenko,Q108217147,2000.0,21.0,ok,Final,2021 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2021,F,500 m time trial,7,Martha Bayona,Q19560051,1995.0,26.0,ok,Final,2021 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2021,F,500 m time trial,8,Alessa-Catriona Pröpster,Q101579647,2001.0,20.0,ok,Final,2021 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2021,F,Elimination,1,Letizia Paternoster,Q27499263,1999.0,22.0,ok,Results,2021 UCI Track Cycling World Championships – Women's elimination
+worlds,2021,F,Elimination,2,Lotte Kopecky,Q18126401,1995.0,26.0,ok,Results,2021 UCI Track Cycling World Championships – Women's elimination
+worlds,2021,F,Elimination,3,Jennifer Valente,Q16508836,1994.0,27.0,ok,Results,2021 UCI Track Cycling World Championships – Women's elimination
+worlds,2021,F,Elimination,4,Maria Novolodskaya,Q47450922,1999.0,22.0,ok,Results,2021 UCI Track Cycling World Championships – Women's elimination
+worlds,2021,F,Elimination,5,Olivija Baleišytė,Q27517174,1998.0,23.0,ok,Results,2021 UCI Track Cycling World Championships – Women's elimination
+worlds,2021,F,Elimination,6,Aksana Salauyeva,,,,redlink (no Wikipedia page),Results,2021 UCI Track Cycling World Championships – Women's elimination
+worlds,2021,F,Elimination,7,Valentine Fortin,Q49167270,1999.0,22.0,ok,Results,2021 UCI Track Cycling World Championships – Women's elimination
+worlds,2021,F,Elimination,8,Michelle Andres,Q57316037,1997.0,24.0,ok,Results,2021 UCI Track Cycling World Championships – Women's elimination
+worlds,2021,F,Individual pursuit,1,Lisa Brennauer,Q91193,1988.0,33.0,ok,Finals [derived: qualifying-time rank],2021 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2021,F,Individual pursuit,2,Franziska Brauße,Q27468199,1998.0,23.0,ok,Finals [derived: qualifying-time rank],2021 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2021,F,Individual pursuit,3,Mieke Kröger,Q683392,1993.0,28.0,ok,Finals [derived: qualifying-time rank],2021 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2021,F,Individual pursuit,4,Martina Alzini,Q23795340,1997.0,24.0,ok,Finals [derived: qualifying-time rank],2021 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2021,F,Individual pursuit,5,Marion Borras,Q22209835,1997.0,24.0,ok,Finals [derived: qualifying-time rank],2021 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2021,F,Individual pursuit,6,Kelly Murphy (cyclist),Q33083846,1989.0,32.0,ok,Finals [derived: qualifying-time rank],2021 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2021,F,Individual pursuit,7,Lily Williams (cyclist),Q29168606,1994.0,27.0,ok,Finals [derived: qualifying-time rank],2021 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2021,F,Individual pursuit,8,Mia Griffin,Q86458131,1998.0,23.0,ok,Finals [derived: qualifying-time rank],2021 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2021,F,Keirin,1,Lea Friedrich,Q55589958,2000.0,21.0,ok,Small final + Final,2021 UCI Track Cycling World Championships – Women's keirin
+worlds,2021,F,Keirin,2,Mina Sato (cyclist),Q95163110,1998.0,23.0,ok,Small final + Final,2021 UCI Track Cycling World Championships – Women's keirin
+worlds,2021,F,Keirin,3,Yana Tyshchenko,Q108217147,2000.0,21.0,ok,Small final + Final,2021 UCI Track Cycling World Championships – Women's keirin
+worlds,2021,F,Keirin,4,Madalyn Godby,Q27450882,1992.0,29.0,ok,Small final + Final,2021 UCI Track Cycling World Championships – Women's keirin
+worlds,2021,F,Keirin,5,Kelsey Mitchell (cyclist),Q66417339,1993.0,28.0,ok,Small final + Final,2021 UCI Track Cycling World Championships – Women's keirin
+worlds,2021,F,Keirin,6,Daria Shmeleva,Q1166088,1994.0,27.0,ok,Small final + Final,2021 UCI Track Cycling World Championships – Women's keirin
+worlds,2021,F,Keirin,7,Shanne Braspennincx,Q15103958,1991.0,30.0,ok,Small final + Final,2021 UCI Track Cycling World Championships – Women's keirin
+worlds,2021,F,Keirin,8,Martha Bayona,Q19560051,1995.0,26.0,ok,Small final + Final,2021 UCI Track Cycling World Championships – Women's keirin
+worlds,2021,F,Omnium,1,Katie Archibald,Q15623158,1994.0,27.0,ok,Points race and overall standings,2021 UCI Track Cycling World Championships – Women's omnium
+worlds,2021,F,Omnium,2,Lotte Kopecky,Q18126401,1995.0,26.0,ok,Points race and overall standings,2021 UCI Track Cycling World Championships – Women's omnium
+worlds,2021,F,Omnium,3,Elisa Balsamo (cyclist),Q26903398,1998.0,23.0,ok,Points race and overall standings,2021 UCI Track Cycling World Championships – Women's omnium
+worlds,2021,F,Omnium,4,Clara Copponi,Q40967299,1999.0,22.0,ok,Points race and overall standings,2021 UCI Track Cycling World Championships – Women's omnium
+worlds,2021,F,Omnium,5,Maria Martins (cyclist),Q47073025,1999.0,22.0,ok,Points race and overall standings,2021 UCI Track Cycling World Championships – Women's omnium
+worlds,2021,F,Omnium,6,Jennifer Valente,Q16508836,1994.0,27.0,ok,Points race and overall standings,2021 UCI Track Cycling World Championships – Women's omnium
+worlds,2021,F,Omnium,7,Amalie Dideriksen,Q17490498,1996.0,25.0,ok,Points race and overall standings,2021 UCI Track Cycling World Championships – Women's omnium
+worlds,2021,F,Omnium,8,Olivija Baleišytė,Q27517174,1998.0,23.0,ok,Points race and overall standings,2021 UCI Track Cycling World Championships – Women's omnium
+worlds,2021,F,Points race,1,Lotte Kopecky,Q18126401,1995.0,26.0,ok,Results,2021 UCI Track Cycling World Championships – Women's points race
+worlds,2021,F,Points race,2,Katie Archibald,Q15623158,1994.0,27.0,ok,Results,2021 UCI Track Cycling World Championships – Women's points race
+worlds,2021,F,Points race,3,Kirsten Wild,Q268156,1982.0,39.0,ok,Results,2021 UCI Track Cycling World Championships – Women's points race
+worlds,2021,F,Points race,4,Marion Borras,Q22209835,1997.0,24.0,ok,Results,2021 UCI Track Cycling World Championships – Women's points race
+worlds,2021,F,Points race,5,Silvia Zanardi,Q60840723,2000.0,21.0,ok,Results,2021 UCI Track Cycling World Championships – Women's points race
+worlds,2021,F,Points race,6,Maria Martins (cyclist),Q47073025,1999.0,22.0,ok,Results,2021 UCI Track Cycling World Championships – Women's points race
+worlds,2021,F,Points race,7,Jennifer Valente,Q16508836,1994.0,27.0,ok,Results,2021 UCI Track Cycling World Championships – Women's points race
+worlds,2021,F,Points race,8,Anita Stenberg,Q17108970,1992.0,29.0,ok,Results,2021 UCI Track Cycling World Championships – Women's points race
+worlds,2021,F,Scratch,1,Martina Fidanza,Q50142840,1999.0,22.0,ok,Results,2021 UCI Track Cycling World Championships – Women's scratch
+worlds,2021,F,Scratch,2,Maike van der Duin,Q84262169,2001.0,20.0,ok,Results,2021 UCI Track Cycling World Championships – Women's scratch
+worlds,2021,F,Scratch,3,Jennifer Valente,Q16508836,1994.0,27.0,ok,Results,2021 UCI Track Cycling World Championships – Women's scratch
+worlds,2021,F,Scratch,4,Maggie Coles-Lyster,Q59556651,1999.0,22.0,ok,Results,2021 UCI Track Cycling World Championships – Women's scratch
+worlds,2021,F,Scratch,5,Hanna Tserakh,Q28708862,1998.0,23.0,ok,Results,2021 UCI Track Cycling World Championships – Women's scratch
+worlds,2021,F,Scratch,6,Victoire Berteau,Q57005965,2000.0,21.0,ok,Results,2021 UCI Track Cycling World Championships – Women's scratch
+worlds,2021,F,Scratch,7,Alžbeta Bačíková,Q19324522,1990.0,31.0,ok,Results,2021 UCI Track Cycling World Championships – Women's scratch
+worlds,2021,F,Scratch,8,Daria Pikulik,Q23139594,1997.0,24.0,ok,Results,2021 UCI Track Cycling World Championships – Women's scratch
+worlds,2021,F,Sprint,1,Emma Hinze,Q17425369,1997.0,24.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2021 UCI Track Cycling World Championships – Women's sprint
+worlds,2021,F,Sprint,2,Lea Friedrich,Q55589958,2000.0,21.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2021 UCI Track Cycling World Championships – Women's sprint
+worlds,2021,F,Sprint,3,Kelsey Mitchell (cyclist),Q66417339,1993.0,28.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2021 UCI Track Cycling World Championships – Women's sprint
+worlds,2021,F,Sprint,4,Lauriane Genest,Q67203542,1998.0,23.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2021 UCI Track Cycling World Championships – Women's sprint
+worlds,2021,F,Sprint,5,Pauline Grabosch,Q20724982,1998.0,23.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2021 UCI Track Cycling World Championships – Women's sprint
+worlds,2021,F,Sprint,6,Mathilde Gros,Q27062022,1999.0,22.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2021 UCI Track Cycling World Championships – Women's sprint
+worlds,2021,F,Sprint,7,Shanne Braspennincx,Q15103958,1991.0,30.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2021 UCI Track Cycling World Championships – Women's sprint
+worlds,2021,F,Sprint,8,Miriam Vece,Q27517145,1997.0,24.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2021 UCI Track Cycling World Championships – Women's sprint
+worlds,2021,M,1 km time trial,1,Jeffrey Hoogland,Q15907021,1993.0,28.0,ok,Final,2021 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2021,M,1 km time trial,2,Nicholas Paul,Q41671435,1998.0,23.0,ok,Final,2021 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2021,M,1 km time trial,3,Joachim Eilers,Q99152,1990.0,31.0,ok,Final,2021 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2021,M,1 km time trial,4,Patryk Rajkowski,Q79585463,1996.0,25.0,ok,Final,2021 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2021,M,1 km time trial,5,Sam Ligtlee,Q42715817,1997.0,24.0,ok,Final,2021 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2021,M,1 km time trial,6,Alexander Sharapov,Q56350499,1994.0,27.0,ok,Final,2021 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2021,M,1 km time trial,7,Alejandro Martínez (cyclist),Q114669173,1998.0,23.0,ok,Final,2021 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2021,M,1 km time trial,8,Yuta Obara,Q123003860,1996.0,25.0,ok,Final,2021 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2021,M,Elimination,1,Elia Viviani,Q931556,1989.0,32.0,ok,Results,2021 UCI Track Cycling World Championships – Men's elimination
+worlds,2021,M,Elimination,2,Iúri Leitão,Q57986370,1998.0,23.0,ok,Results,2021 UCI Track Cycling World Championships – Men's elimination
+worlds,2021,M,Elimination,3,Sergey Rostovtsev,Q28940471,1997.0,24.0,ok,Results,2021 UCI Track Cycling World Championships – Men's elimination
+worlds,2021,M,Elimination,4,Donavan Grondin,Q60629956,2000.0,21.0,ok,Results,2021 UCI Track Cycling World Championships – Men's elimination
+worlds,2021,M,Elimination,5,Jules Hesters,Q47520186,1998.0,23.0,ok,Results,2021 UCI Track Cycling World Championships – Men's elimination
+worlds,2021,M,Elimination,6,Ethan Vernon,Q61059363,2000.0,21.0,ok,Results,2021 UCI Track Cycling World Championships – Men's elimination
+worlds,2021,M,Elimination,7,Erik Martorell,Q109407705,1998.0,23.0,ok,Results,2021 UCI Track Cycling World Championships – Men's elimination
+worlds,2021,M,Elimination,8,Gavin Hoover,Q45993185,1997.0,24.0,ok,Results,2021 UCI Track Cycling World Championships – Men's elimination
+worlds,2021,M,Individual pursuit,1,Ashton Lambie,Q56424815,1990.0,31.0,ok,Finals [derived: qualifying-time rank],2021 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2021,M,Individual pursuit,2,Jonathan Milan,Q86530997,2000.0,21.0,ok,Finals [derived: qualifying-time rank],2021 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2021,M,Individual pursuit,3,Filippo Ganna,Q20971580,1996.0,25.0,ok,Finals [derived: qualifying-time rank],2021 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2021,M,Individual pursuit,4,Claudio Imhof,Q1098038,1990.0,31.0,ok,Finals [derived: qualifying-time rank],2021 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2021,M,Individual pursuit,5,Tobias Buck-Gramcko,Q70605535,2001.0,20.0,ok,Finals [derived: qualifying-time rank],2021 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2021,M,Individual pursuit,6,Nicolas Heinrich,Q70630052,2001.0,20.0,ok,Finals [derived: qualifying-time rank],2021 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2021,M,Individual pursuit,7,Manlio Moro,Q111584847,2002.0,19.0,ok,Finals [derived: qualifying-time rank],2021 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2021,M,Individual pursuit,8,Charlie Tanfield,Q30729498,1996.0,25.0,ok,Finals [derived: qualifying-time rank],2021 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2021,M,Keirin,1,Harrie Lavreysen,Q27656316,1997.0,24.0,ok,Small final + Final,2021 UCI Track Cycling World Championships – Men's keirin
+worlds,2021,M,Keirin,2,Jeffrey Hoogland,Q15907021,1993.0,28.0,ok,Small final + Final,2021 UCI Track Cycling World Championships – Men's keirin
+worlds,2021,M,Keirin,3,Mikhail Iakovlev,Q108217799,2000.0,21.0,ok,Small final + Final,2021 UCI Track Cycling World Championships – Men's keirin
+worlds,2021,M,Keirin,4,Nicholas Paul (cyclist),Q41671435,1998.0,23.0,ok,Small final + Final,2021 UCI Track Cycling World Championships – Men's keirin
+worlds,2021,M,Keirin,5,Kento Yamasaki,Q126164762,1992.0,29.0,ok,Small final + Final,2021 UCI Track Cycling World Championships – Men's keirin
+worlds,2021,M,Keirin,6,Rayan Helal,Q50308610,1999.0,22.0,ok,Small final + Final,2021 UCI Track Cycling World Championships – Men's keirin
+worlds,2021,M,Keirin,7,Stefan Bötticher,Q24361,1992.0,29.0,ok,Small final + Final,2021 UCI Track Cycling World Championships – Men's keirin
+worlds,2021,M,Keirin,8,Jai Angsuthasawit,Q56493057,1995.0,26.0,ok,Small final + Final,2021 UCI Track Cycling World Championships – Men's keirin
+worlds,2021,M,Omnium,1,Ethan Hayter,Q27999582,1998.0,23.0,ok,Points race and overall standings,2021 UCI Track Cycling World Championships – Men's omnium
+worlds,2021,M,Omnium,2,Aaron Gate,Q302046,1990.0,31.0,ok,Points race and overall standings,2021 UCI Track Cycling World Championships – Men's omnium
+worlds,2021,M,Omnium,3,Elia Viviani,Q931556,1989.0,32.0,ok,Points race and overall standings,2021 UCI Track Cycling World Championships – Men's omnium
+worlds,2021,M,Omnium,4,Iúri Leitão,Q57986370,1998.0,23.0,ok,Points race and overall standings,2021 UCI Track Cycling World Championships – Men's omnium
+worlds,2021,M,Omnium,5,Erik Martorell,Q109407705,1998.0,23.0,ok,Points race and overall standings,2021 UCI Track Cycling World Championships – Men's omnium
+worlds,2021,M,Omnium,6,Matias Malmberg,Q55978517,2000.0,21.0,ok,Points race and overall standings,2021 UCI Track Cycling World Championships – Men's omnium
+worlds,2021,M,Omnium,7,Donavan Grondin,Q60629956,2000.0,21.0,ok,Points race and overall standings,2021 UCI Track Cycling World Championships – Men's omnium
+worlds,2021,M,Omnium,8,Fabio Van den Bossche,Q61045746,2000.0,21.0,ok,Points race and overall standings,2021 UCI Track Cycling World Championships – Men's omnium
+worlds,2021,M,Points race,1,Benjamin Thomas (cyclist),Q18342129,1995.0,26.0,ok,Results,2021 UCI Track Cycling World Championships – Men's points race
+worlds,2021,M,Points race,2,Kenny De Ketele,Q1364721,1985.0,36.0,ok,Results,2021 UCI Track Cycling World Championships – Men's points race
+worlds,2021,M,Points race,3,Vincent Hoppezak,Q50359916,1999.0,22.0,ok,Results,2021 UCI Track Cycling World Championships – Men's points race
+worlds,2021,M,Points race,4,Sebastián Mora,Q476533,1988.0,33.0,ok,Results,2021 UCI Track Cycling World Championships – Men's points race
+worlds,2021,M,Points race,5,Ethan Vernon,Q61059363,2000.0,21.0,ok,Results,2021 UCI Track Cycling World Championships – Men's points race
+worlds,2021,M,Points race,6,Valère Thiébaud,Q47877000,1999.0,22.0,ok,Results,2021 UCI Track Cycling World Championships – Men's points race
+worlds,2021,M,Points race,7,Corbin Strong,Q61756536,2000.0,21.0,ok,Results,2021 UCI Track Cycling World Championships – Men's points race
+worlds,2021,M,Points race,8,Michele Scartezzini,Q16664366,1992.0,29.0,ok,Results,2021 UCI Track Cycling World Championships – Men's points race
+worlds,2021,M,Scratch,1,Donavan Grondin,Q60629956,2000.0,21.0,ok,Results,2021 UCI Track Cycling World Championships – Men's scratch
+worlds,2021,M,Scratch,2,Tuur Dens,Q65945811,2000.0,21.0,ok,Results,2021 UCI Track Cycling World Championships – Men's scratch
+worlds,2021,M,Scratch,3,Rhys Britton,Q47517355,1999.0,22.0,ok,Results,2021 UCI Track Cycling World Championships – Men's scratch
+worlds,2021,M,Scratch,4,Roy Eefting,Q2170789,1989.0,32.0,ok,Results,2021 UCI Track Cycling World Championships – Men's scratch
+worlds,2021,M,Scratch,5,Kazushige Kuboki,Q19360160,1989.0,32.0,ok,Results,2021 UCI Track Cycling World Championships – Men's scratch
+worlds,2021,M,Scratch,6,Daniel Babor,Q61180911,1999.0,22.0,ok,Results,2021 UCI Track Cycling World Championships – Men's scratch
+worlds,2021,M,Scratch,7,Tim Teutenberg,Q98668653,2002.0,19.0,ok,Results,2021 UCI Track Cycling World Championships – Men's scratch
+worlds,2021,M,Scratch,8,Tobias Hansen,Q100321327,2002.0,19.0,ok,Results,2021 UCI Track Cycling World Championships – Men's scratch
+worlds,2021,M,Sprint,1,Harrie Lavreysen,Q27656316,1997.0,24.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2021 UCI Track Cycling World Championships – Men's sprint
+worlds,2021,M,Sprint,2,Jeffrey Hoogland,Q15907021,1993.0,28.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2021 UCI Track Cycling World Championships – Men's sprint
+worlds,2021,M,Sprint,3,Sébastien Vigier,Q27663503,1997.0,24.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2021 UCI Track Cycling World Championships – Men's sprint
+worlds,2021,M,Sprint,4,Stefan Bötticher,Q24361,1992.0,29.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2021 UCI Track Cycling World Championships – Men's sprint
+worlds,2021,M,Sprint,5,Nicholas Paul (cyclist),Q41671435,1998.0,23.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2021 UCI Track Cycling World Championships – Men's sprint
+worlds,2021,M,Sprint,6,Mikhail Iakovlev,Q108217799,2000.0,21.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2021 UCI Track Cycling World Championships – Men's sprint
+worlds,2021,M,Sprint,7,Rayan Helal,Q50308610,1999.0,22.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2021 UCI Track Cycling World Championships – Men's sprint
+worlds,2021,M,Sprint,8,Mateusz Rudyk,Q27656656,1995.0,26.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2021 UCI Track Cycling World Championships – Men's sprint
+worlds,2022,F,500 m time trial,1,Taky Marie-Divine Kouamé,Q85331315,2002.0,20.0,ok,Final,2022 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2022,F,500 m time trial,2,Emma Hinze,Q17425369,1997.0,25.0,ok,Final,2022 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2022,F,500 m time trial,3,Guo Yufang,Q50287551,1999.0,23.0,ok,Final,2022 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2022,F,500 m time trial,4,Hetty van de Wouw,Q28037293,1998.0,24.0,ok,Final,2022 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2022,F,500 m time trial,5,Kristina Clonan,Q29363764,1998.0,24.0,ok,Final,2022 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2022,F,500 m time trial,6,Martha Bayona,Q19560051,1995.0,27.0,ok,Final,2022 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2022,F,500 m time trial,7,Kelsey Mitchell (cyclist),Q66417339,1993.0,29.0,ok,Final,2022 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2022,F,500 m time trial,8,Kyra Lamberink,Q27517099,1996.0,26.0,ok,Final,2022 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2022,F,Elimination,1,Lotte Kopecky,Q18126401,1995.0,27.0,ok,Results,2022 UCI Track Cycling World Championships – Women's elimination
+worlds,2022,F,Elimination,2,Rachele Barbieri,Q25935434,1997.0,25.0,ok,Results,2022 UCI Track Cycling World Championships – Women's elimination
+worlds,2022,F,Elimination,3,Jennifer Valente,Q16508836,1994.0,28.0,ok,Results,2022 UCI Track Cycling World Championships – Women's elimination
+worlds,2022,F,Elimination,4,Lea Lin Teutenberg,Q51638472,1999.0,23.0,ok,Results,2022 UCI Track Cycling World Championships – Women's elimination
+worlds,2022,F,Elimination,5,Mylène de Zoete,Q58192194,1999.0,23.0,ok,Results,2022 UCI Track Cycling World Championships – Women's elimination
+worlds,2022,F,Elimination,6,Sophie Lewis,Q61631215,,,no_birth_date,Results,2022 UCI Track Cycling World Championships – Women's elimination
+worlds,2022,F,Elimination,7,Tania Calvo,Q627033,1992.0,30.0,ok,Results,2022 UCI Track Cycling World Championships – Women's elimination
+worlds,2022,F,Elimination,8,Sarah Van Dam,Q109186300,2001.0,21.0,ok,Results,2022 UCI Track Cycling World Championships – Women's elimination
+worlds,2022,F,Individual pursuit,1,Franziska Brauße,Q27468199,1998.0,24.0,ok,Finals [derived: qualifying-time rank],2022 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2022,F,Individual pursuit,2,Bryony Botha,Q45435324,1997.0,25.0,ok,Finals [derived: qualifying-time rank],2022 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2022,F,Individual pursuit,3,Josie Knight,Q19364876,1997.0,25.0,ok,Finals [derived: qualifying-time rank],2022 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2022,F,Individual pursuit,4,Mieke Kröger,Q683392,1993.0,29.0,ok,Finals [derived: qualifying-time rank],2022 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2022,F,Individual pursuit,5,Anna Morris,Q114663477,1995.0,27.0,ok,Finals [derived: qualifying-time rank],2022 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2022,F,Individual pursuit,6,Maeve Plouffe,Q47413161,1999.0,23.0,ok,Finals [derived: qualifying-time rank],2022 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2022,F,Individual pursuit,7,Kelly Murphy (cyclist),Q33083846,1989.0,33.0,ok,Finals [derived: qualifying-time rank],2022 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2022,F,Individual pursuit,8,Letizia Paternoster,Q27499263,1999.0,23.0,ok,Finals [derived: qualifying-time rank],2022 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2022,F,Keirin,1,Lea Friedrich,Q55589958,2000.0,22.0,ok,Small final + Final,2022 UCI Track Cycling World Championships – Women's keirin
+worlds,2022,F,Keirin,2,Mina Sato (cyclist),Q95163110,1998.0,24.0,ok,Small final + Final,2022 UCI Track Cycling World Championships – Women's keirin
+worlds,2022,F,Keirin,3,Steffie van der Peet,Q71246482,1999.0,23.0,ok,Small final + Final,2022 UCI Track Cycling World Championships – Women's keirin
+worlds,2022,F,Keirin,4,Mathilde Gros,Q27062022,1999.0,23.0,ok,Small final + Final,2022 UCI Track Cycling World Championships – Women's keirin
+worlds,2022,F,Keirin,5,Ellesse Andrews,Q51240383,1999.0,23.0,ok,Small final + Final,2022 UCI Track Cycling World Championships – Women's keirin
+worlds,2022,F,Keirin,6,Shanne Braspennincx,Q15103958,1991.0,31.0,ok,Small final + Final,2022 UCI Track Cycling World Championships – Women's keirin
+worlds,2022,F,Keirin,7,Martha Bayona,Q19560051,1995.0,27.0,ok,Small final + Final,2022 UCI Track Cycling World Championships – Women's keirin
+worlds,2022,F,Keirin,8,Taky Marie-Divine Kouamé,Q85331315,2002.0,20.0,ok,Small final + Final,2022 UCI Track Cycling World Championships – Women's keirin
+worlds,2022,F,Omnium,1,Jennifer Valente,Q16508836,1994.0,28.0,ok,Points race and overall standings,2022 UCI Track Cycling World Championships – Women's omnium
+worlds,2022,F,Omnium,2,Maike van der Duin,Q84262169,2001.0,21.0,ok,Points race and overall standings,2022 UCI Track Cycling World Championships – Women's omnium
+worlds,2022,F,Omnium,3,Maria Martins (cyclist),Q47073025,1999.0,23.0,ok,Points race and overall standings,2022 UCI Track Cycling World Championships – Women's omnium
+worlds,2022,F,Omnium,4,Maggie Coles-Lyster,Q59556651,1999.0,23.0,ok,Points race and overall standings,2022 UCI Track Cycling World Championships – Women's omnium
+worlds,2022,F,Omnium,5,Anita Stenberg,Q17108970,1992.0,30.0,ok,Points race and overall standings,2022 UCI Track Cycling World Championships – Women's omnium
+worlds,2022,F,Omnium,6,Lotte Kopecky,Q18126401,1995.0,27.0,ok,Points race and overall standings,2022 UCI Track Cycling World Championships – Women's omnium
+worlds,2022,F,Omnium,7,Michaela Drummond,Q29363993,1998.0,24.0,ok,Points race and overall standings,2022 UCI Track Cycling World Championships – Women's omnium
+worlds,2022,F,Omnium,8,Clara Copponi,Q40967299,1999.0,23.0,ok,Points race and overall standings,2022 UCI Track Cycling World Championships – Women's omnium
+worlds,2022,F,Points race,1,Neah Evans,Q27451900,1990.0,32.0,ok,Results,2022 UCI Track Cycling World Championships – Women's points race
+worlds,2022,F,Points race,2,Julie Leth,Q1569983,1992.0,30.0,ok,Results,2022 UCI Track Cycling World Championships – Women's points race
+worlds,2022,F,Points race,3,Jennifer Valente,Q16508836,1994.0,28.0,ok,Results,2022 UCI Track Cycling World Championships – Women's points race
+worlds,2022,F,Points race,4,Lotte Kopecky,Q18126401,1995.0,27.0,ok,Results,2022 UCI Track Cycling World Championships – Women's points race
+worlds,2022,F,Points race,5,Daniek Hengeveld,Q105849015,2002.0,20.0,ok,Results,2022 UCI Track Cycling World Championships – Women's points race
+worlds,2022,F,Points race,6,Silvia Zanardi,Q60840723,2000.0,22.0,ok,Results,2022 UCI Track Cycling World Championships – Women's points race
+worlds,2022,F,Points race,7,Anita Stenberg,Q17108970,1992.0,30.0,ok,Results,2022 UCI Track Cycling World Championships – Women's points race
+worlds,2022,F,Points race,8,Victoire Berteau,Q57005965,2000.0,22.0,ok,Results,2022 UCI Track Cycling World Championships – Women's points race
+worlds,2022,F,Scratch,1,Martina Fidanza,Q50142840,1999.0,23.0,ok,Results,2022 UCI Track Cycling World Championships – Women's scratch
+worlds,2022,F,Scratch,2,Maike van der Duin,Q84262169,2001.0,21.0,ok,Results,2022 UCI Track Cycling World Championships – Women's scratch
+worlds,2022,F,Scratch,3,Jessica Roberts,Q55364071,1999.0,23.0,ok,Results,2022 UCI Track Cycling World Championships – Women's scratch
+worlds,2022,F,Scratch,4,Lily Williams (cyclist),Q29168606,1994.0,28.0,ok,Results,2022 UCI Track Cycling World Championships – Women's scratch
+worlds,2022,F,Scratch,5,Michaela Drummond,Q29363993,1998.0,24.0,ok,Results,2022 UCI Track Cycling World Championships – Women's scratch
+worlds,2022,F,Scratch,6,Chloe Moran,Q84710176,1998.0,24.0,ok,Results,2022 UCI Track Cycling World Championships – Women's scratch
+worlds,2022,F,Scratch,7,Lea Lin Teutenberg,Q51638472,1999.0,23.0,ok,Results,2022 UCI Track Cycling World Championships – Women's scratch
+worlds,2022,F,Scratch,8,Aline Seitz,Q41661931,1997.0,25.0,ok,Results,2022 UCI Track Cycling World Championships – Women's scratch
+worlds,2022,F,Sprint,1,Mathilde Gros,Q27062022,1999.0,23.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2022 UCI Track Cycling World Championships – Women's sprint
+worlds,2022,F,Sprint,2,Lea Friedrich,Q55589958,2000.0,22.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2022 UCI Track Cycling World Championships – Women's sprint
+worlds,2022,F,Sprint,3,Emma Hinze,Q17425369,1997.0,25.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2022 UCI Track Cycling World Championships – Women's sprint
+worlds,2022,F,Sprint,4,Laurine van Riessen,Q264170,1987.0,35.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2022 UCI Track Cycling World Championships – Women's sprint
+worlds,2022,F,Sprint,5,Pauline Grabosch,Q20724982,1998.0,24.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2022 UCI Track Cycling World Championships – Women's sprint
+worlds,2022,F,Sprint,6,Hetty van de Wouw,Q28037293,1998.0,24.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2022 UCI Track Cycling World Championships – Women's sprint
+worlds,2022,F,Sprint,7,Sophie Capewell,Q86528584,1998.0,24.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2022 UCI Track Cycling World Championships – Women's sprint
+worlds,2022,F,Sprint,8,Ellesse Andrews,Q51240383,1999.0,23.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2022 UCI Track Cycling World Championships – Women's sprint
+worlds,2022,M,1 km time trial,1,Jeffrey Hoogland,Q15907021,1993.0,29.0,ok,Final,2022 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2022,M,1 km time trial,2,Melvin Landerneau,Q50308604,1997.0,25.0,ok,Final,2022 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2022,M,1 km time trial,3,Alejandro Martínez (cyclist),Q114669173,1998.0,24.0,ok,Final,2022 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2022,M,1 km time trial,4,Maximilian Dörnbach,Q16320330,1995.0,27.0,ok,Final,2022 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2022,M,1 km time trial,5,Matteo Bianchi,Q113500567,2001.0,21.0,ok,Final,2022 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2022,M,1 km time trial,6,Yuta Obara,Q123003860,1996.0,26.0,ok,Final,2022 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2022,M,1 km time trial,7,Nick Kergozou,Q21177487,1996.0,26.0,ok,Final,2022 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2022,M,1 km time trial,8,James Hedgcock,Q114745321,2001.0,21.0,ok,Final,2022 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2022,M,Elimination,1,Elia Viviani,Q931556,1989.0,33.0,ok,Results,2022 UCI Track Cycling World Championships – Men's elimination
+worlds,2022,M,Elimination,2,Corbin Strong,Q61756536,2000.0,22.0,ok,Results,2022 UCI Track Cycling World Championships – Men's elimination
+worlds,2022,M,Elimination,3,Ethan Vernon,Q61059363,2000.0,22.0,ok,Results,2022 UCI Track Cycling World Championships – Men's elimination
+worlds,2022,M,Elimination,4,Jules Hesters,Q47520186,1998.0,24.0,ok,Results,2022 UCI Track Cycling World Championships – Men's elimination
+worlds,2022,M,Elimination,5,Rotem Tene,Q112206502,2001.0,21.0,ok,Results,2022 UCI Track Cycling World Championships – Men's elimination
+worlds,2022,M,Elimination,6,João Matias,Q27656450,1991.0,31.0,ok,Results,2022 UCI Track Cycling World Championships – Men's elimination
+worlds,2022,M,Elimination,7,Tim Teutenberg,Q98668653,2002.0,20.0,ok,Results,2022 UCI Track Cycling World Championships – Men's elimination
+worlds,2022,M,Elimination,8,Philip Heijnen,Q81381739,2000.0,22.0,ok,Results,2022 UCI Track Cycling World Championships – Men's elimination
+worlds,2022,M,Individual pursuit,1,Filippo Ganna,Q20971580,1996.0,26.0,ok,Finals [derived: qualifying-time rank],2022 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2022,M,Individual pursuit,2,Jonathan Milan,Q86530997,2000.0,22.0,ok,Finals [derived: qualifying-time rank],2022 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2022,M,Individual pursuit,3,Ivo Oliveira,Q19628922,1996.0,26.0,ok,Finals [derived: qualifying-time rank],2022 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2022,M,Individual pursuit,4,Daniel Bigham,Q28806749,1991.0,31.0,ok,Finals [derived: qualifying-time rank],2022 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2022,M,Individual pursuit,5,Simon Vitzthum,Q101285995,1995.0,27.0,ok,Finals [derived: qualifying-time rank],2022 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2022,M,Individual pursuit,6,Tom Sexton (cyclist),Q28858867,1998.0,24.0,ok,Finals [derived: qualifying-time rank],2022 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2022,M,Individual pursuit,7,Conor Leahy,Q106407715,1999.0,23.0,ok,Finals [derived: qualifying-time rank],2022 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2022,M,Individual pursuit,8,Corentin Ermenault,Q18012877,1996.0,26.0,ok,Finals [derived: qualifying-time rank],2022 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2022,M,Keirin,1,Harrie Lavreysen,Q27656316,1997.0,25.0,ok,Small final + Final,2022 UCI Track Cycling World Championships – Men's keirin
+worlds,2022,M,Keirin,2,Jeffrey Hoogland,Q15907021,1993.0,29.0,ok,Small final + Final,2022 UCI Track Cycling World Championships – Men's keirin
+worlds,2022,M,Keirin,3,Kevin Quintero,Q61986791,1998.0,24.0,ok,Small final + Final,2022 UCI Track Cycling World Championships – Men's keirin
+worlds,2022,M,Keirin,4,Sébastien Vigier,Q27663503,1997.0,25.0,ok,Small final + Final,2022 UCI Track Cycling World Championships – Men's keirin
+worlds,2022,M,Keirin,5,Melvin Landerneau,Q50308604,1997.0,25.0,ok,Small final + Final,2022 UCI Track Cycling World Championships – Men's keirin
+worlds,2022,M,Keirin,6,Kohei Terasaki,,,,redlink (no Wikipedia page),Small final + Final,2022 UCI Track Cycling World Championships – Men's keirin
+worlds,2022,M,Keirin,7,Matthew Glaetzer,Q984490,1992.0,30.0,ok,Small final + Final,2022 UCI Track Cycling World Championships – Men's keirin
+worlds,2022,M,Keirin,8,Matthew Richardson (cyclist),Q86529652,1999.0,23.0,ok,Small final + Final,2022 UCI Track Cycling World Championships – Men's keirin
+worlds,2022,M,Omnium,1,Ethan Hayter,Q27999582,1998.0,24.0,ok,Points race and overall standings,2022 UCI Track Cycling World Championships – Men's omnium
+worlds,2022,M,Omnium,2,Benjamin Thomas (cyclist),Q18342129,1995.0,27.0,ok,Points race and overall standings,2022 UCI Track Cycling World Championships – Men's omnium
+worlds,2022,M,Omnium,3,Aaron Gate,Q302046,1990.0,32.0,ok,Points race and overall standings,2022 UCI Track Cycling World Championships – Men's omnium
+worlds,2022,M,Omnium,4,Niklas Larsen,Q23008003,1997.0,25.0,ok,Points race and overall standings,2022 UCI Track Cycling World Championships – Men's omnium
+worlds,2022,M,Omnium,5,Tim Torn Teutenberg,Q98668653,2002.0,20.0,ok,Points race and overall standings,2022 UCI Track Cycling World Championships – Men's omnium
+worlds,2022,M,Omnium,6,Shunsuke Imamura,Q41672827,1998.0,24.0,ok,Points race and overall standings,2022 UCI Track Cycling World Championships – Men's omnium
+worlds,2022,M,Omnium,7,Elia Viviani,Q931556,1989.0,33.0,ok,Points race and overall standings,2022 UCI Track Cycling World Championships – Men's omnium
+worlds,2022,M,Omnium,8,Simon Vitzthum,Q101285995,1995.0,27.0,ok,Points race and overall standings,2022 UCI Track Cycling World Championships – Men's omnium
+worlds,2022,M,Points race,1,Yoeri Havik,Q1225398,1991.0,31.0,ok,Results,2022 UCI Track Cycling World Championships – Men's points race
+worlds,2022,M,Points race,2,Roger Kluge,Q60822,1986.0,36.0,ok,Results,2022 UCI Track Cycling World Championships – Men's points race
+worlds,2022,M,Points race,3,Fabio Van den Bossche,Q61045746,2000.0,22.0,ok,Results,2022 UCI Track Cycling World Championships – Men's points race
+worlds,2022,M,Points race,4,Corbin Strong,Q61756536,2000.0,22.0,ok,Results,2022 UCI Track Cycling World Championships – Men's points race
+worlds,2022,M,Points race,5,William Perrett,Q87191377,1996.0,26.0,ok,Results,2022 UCI Track Cycling World Championships – Men's points race
+worlds,2022,M,Points race,6,Grant Koontz,Q47350466,1994.0,28.0,ok,Results,2022 UCI Track Cycling World Championships – Men's points race
+worlds,2022,M,Points race,7,Gustav Johansson,Q106864515,1999.0,23.0,ok,Results,2022 UCI Track Cycling World Championships – Men's points race
+worlds,2022,M,Points race,8,Wojciech Pszczolarski,Q19518385,1991.0,31.0,ok,Results,2022 UCI Track Cycling World Championships – Men's points race
+worlds,2022,M,Scratch,1,Dylan Bibic,Q114649052,2003.0,19.0,ok,Results,2022 UCI Track Cycling World Championships – Men's scratch
+worlds,2022,M,Scratch,2,Kazushige Kuboki,Q19360160,1989.0,33.0,ok,Results,2022 UCI Track Cycling World Championships – Men's scratch
+worlds,2022,M,Scratch,3,Roy Eefting,Q2170789,1989.0,33.0,ok,Results,2022 UCI Track Cycling World Championships – Men's scratch
+worlds,2022,M,Scratch,4,Tuur Dens,Q65945811,2000.0,22.0,ok,Results,2022 UCI Track Cycling World Championships – Men's scratch
+worlds,2022,M,Scratch,5,Donavan Grondin,Q60629956,2000.0,22.0,ok,Results,2022 UCI Track Cycling World Championships – Men's scratch
+worlds,2022,M,Scratch,6,Sebastián Mora,Q476533,1988.0,34.0,ok,Results,2022 UCI Track Cycling World Championships – Men's scratch
+worlds,2022,M,Scratch,7,Filip Prokopyszyn,Q65037411,2000.0,22.0,ok,Results,2022 UCI Track Cycling World Championships – Men's scratch
+worlds,2022,M,Scratch,8,Gavin Hoover,Q45993185,1997.0,25.0,ok,Results,2022 UCI Track Cycling World Championships – Men's scratch
+worlds,2022,M,Sprint,1,Harrie Lavreysen,Q27656316,1997.0,25.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2022 UCI Track Cycling World Championships – Men's sprint
+worlds,2022,M,Sprint,2,Matthew Richardson (cyclist),Q86529652,1999.0,23.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2022 UCI Track Cycling World Championships – Men's sprint
+worlds,2022,M,Sprint,3,Matthew Glaetzer,Q984490,1992.0,30.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2022 UCI Track Cycling World Championships – Men's sprint
+worlds,2022,M,Sprint,4,Mateusz Rudyk,Q27656656,1995.0,27.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2022 UCI Track Cycling World Championships – Men's sprint
+worlds,2022,M,Sprint,5,Rayan Helal,Q50308610,1999.0,23.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2022 UCI Track Cycling World Championships – Men's sprint
+worlds,2022,M,Sprint,6,Hamish Turnbull,Q87176727,1999.0,23.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2022 UCI Track Cycling World Championships – Men's sprint
+worlds,2022,M,Sprint,7,Jack Carlin,Q27656390,1997.0,25.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2022 UCI Track Cycling World Championships – Men's sprint
+worlds,2022,M,Sprint,8,Jair Tjon En Fa,Q15820879,1993.0,29.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2022 UCI Track Cycling World Championships – Men's sprint
+worlds,2023,F,500 m time trial,1,Emma Hinze,Q17425369,1997.0,26.0,ok,Final,2023 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2023,F,500 m time trial,2,Kristina Clonan,Q29363764,1998.0,25.0,ok,Final,2023 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2023,F,500 m time trial,3,Lea Friedrich,Q55589958,2000.0,23.0,ok,Final,2023 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2023,F,500 m time trial,4,Sophie Capewell,Q86528584,1998.0,25.0,ok,Final,2023 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2023,F,500 m time trial,5,Pauline Grabosch,Q20724982,1998.0,25.0,ok,Final,2023 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2023,F,500 m time trial,6,Bao Shanju,Q104209144,1997.0,26.0,ok,Final,2023 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2023,F,500 m time trial,7,Guo Yufang,Q50287551,1999.0,24.0,ok,Final,2023 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2023,F,500 m time trial,8,Jiang Yulu,Q141738220,2004.0,19.0,ok,Final,2023 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2023,F,Elimination,1,Lotte Kopecky,Q18126401,1995.0,28.0,ok,Results,2023 UCI Track Cycling World Championships – Women's elimination
+worlds,2023,F,Elimination,2,Valentine Fortin,Q49167270,1999.0,24.0,ok,Results,2023 UCI Track Cycling World Championships – Women's elimination
+worlds,2023,F,Elimination,3,Jennifer Valente,Q16508836,1994.0,29.0,ok,Results,2023 UCI Track Cycling World Championships – Women's elimination
+worlds,2023,F,Elimination,4,Rachele Barbieri,Q25935434,1997.0,26.0,ok,Results,2023 UCI Track Cycling World Championships – Women's elimination
+worlds,2023,F,Elimination,5,Elinor Barker,Q1329543,1994.0,29.0,ok,Results,2023 UCI Track Cycling World Championships – Women's elimination
+worlds,2023,F,Elimination,6,Olivija Baleišytė,Q27517174,1998.0,25.0,ok,Results,2023 UCI Track Cycling World Championships – Women's elimination
+worlds,2023,F,Elimination,7,Sarah van Dam,Q109186300,2001.0,22.0,ok,Results,2023 UCI Track Cycling World Championships – Women's elimination
+worlds,2023,F,Elimination,8,Anita Stenberg,Q17108970,1992.0,31.0,ok,Results,2023 UCI Track Cycling World Championships – Women's elimination
+worlds,2023,F,Individual pursuit,1,Chloé Dygert,Q23007713,1997.0,26.0,ok,Finals [derived: qualifying-time rank],2023 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2023,F,Individual pursuit,2,Franziska Brauße,Q27468199,1998.0,25.0,ok,Finals [derived: qualifying-time rank],2023 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2023,F,Individual pursuit,3,Bryony Botha,Q45435324,1997.0,26.0,ok,Finals [derived: qualifying-time rank],2023 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2023,F,Individual pursuit,4,Neah Evans,Q27451900,1990.0,33.0,ok,Finals [derived: qualifying-time rank],2023 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2023,F,Individual pursuit,5,Maeve Plouffe,Q47413161,1999.0,24.0,ok,Finals [derived: qualifying-time rank],2023 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2023,F,Individual pursuit,6,Lisa Klein (cyclist),Q15825971,1996.0,27.0,ok,Finals [derived: qualifying-time rank],2023 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2023,F,Individual pursuit,7,Maggie Coles-Lyster,Q59556651,1999.0,24.0,ok,Finals [derived: qualifying-time rank],2023 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2023,F,Individual pursuit,8,Marion Borras,Q22209835,1997.0,26.0,ok,Finals [derived: qualifying-time rank],2023 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2023,F,Keirin,1,Ellesse Andrews,Q51240383,1999.0,24.0,ok,Small final + Final,2023 UCI Track Cycling World Championships – Women's keirin
+worlds,2023,F,Keirin,2,Martha Bayona,Q19560051,1995.0,28.0,ok,Small final + Final,2023 UCI Track Cycling World Championships – Women's keirin
+worlds,2023,F,Keirin,3,Lea Friedrich,Q55589958,2000.0,23.0,ok,Small final + Final,2023 UCI Track Cycling World Championships – Women's keirin
+worlds,2023,F,Keirin,4,Hetty van de Wouw,Q28037293,1998.0,25.0,ok,Small final + Final,2023 UCI Track Cycling World Championships – Women's keirin
+worlds,2023,F,Keirin,5,Nicky Degrendele,Q19757539,1996.0,27.0,ok,Small final + Final,2023 UCI Track Cycling World Championships – Women's keirin
+worlds,2023,F,Keirin,6,Mathilde Gros,Q27062022,1999.0,24.0,ok,Small final + Final,2023 UCI Track Cycling World Championships – Women's keirin
+worlds,2023,F,Keirin,7,Kristina Clonan,Q29363764,1998.0,25.0,ok,Small final + Final,2023 UCI Track Cycling World Championships – Women's keirin
+worlds,2023,F,Keirin,8,Steffie van der Peet,Q71246482,1999.0,24.0,ok,Small final + Final,2023 UCI Track Cycling World Championships – Women's keirin
+worlds,2023,F,Omnium,1,Jennifer Valente,Q16508836,1994.0,29.0,ok,Points race and overall standings,2023 UCI Track Cycling World Championships – Women's omnium
+worlds,2023,F,Omnium,2,Amalie Dideriksen,Q17490498,1996.0,27.0,ok,Points race and overall standings,2023 UCI Track Cycling World Championships – Women's omnium
+worlds,2023,F,Omnium,3,Lotte Kopecky,Q18126401,1995.0,28.0,ok,Points race and overall standings,2023 UCI Track Cycling World Championships – Women's omnium
+worlds,2023,F,Omnium,4,Katie Archibald,Q15623158,1994.0,29.0,ok,Points race and overall standings,2023 UCI Track Cycling World Championships – Women's omnium
+worlds,2023,F,Omnium,5,Valentine Fortin,Q49167270,1999.0,24.0,ok,Points race and overall standings,2023 UCI Track Cycling World Championships – Women's omnium
+worlds,2023,F,Omnium,6,Ally Wollaston,Q77974310,2001.0,22.0,ok,Points race and overall standings,2023 UCI Track Cycling World Championships – Women's omnium
+worlds,2023,F,Omnium,7,Daria Pikulik,Q23139594,1997.0,26.0,ok,Points race and overall standings,2023 UCI Track Cycling World Championships – Women's omnium
+worlds,2023,F,Omnium,8,Yumi Kajihara,Q22957562,1997.0,26.0,ok,Points race and overall standings,2023 UCI Track Cycling World Championships – Women's omnium
+worlds,2023,F,Points race,1,Lotte Kopecky,Q18126401,1995.0,28.0,ok,Results,2023 UCI Track Cycling World Championships – Women's points race
+worlds,2023,F,Points race,2,Georgia Baker,Q23007628,1994.0,29.0,ok,Results,2023 UCI Track Cycling World Championships – Women's points race
+worlds,2023,F,Points race,3,Tsuyaka Uchino,Q106994369,2002.0,21.0,ok,Results,2023 UCI Track Cycling World Championships – Women's points race
+worlds,2023,F,Points race,4,Lily Williams (cyclist),Q29168606,1994.0,29.0,ok,Results,2023 UCI Track Cycling World Championships – Women's points race
+worlds,2023,F,Points race,5,Neah Evans,Q27451900,1990.0,33.0,ok,Results,2023 UCI Track Cycling World Championships – Women's points race
+worlds,2023,F,Points race,6,Marit Raaijmakers,Q41426799,1999.0,24.0,ok,Results,2023 UCI Track Cycling World Championships – Women's points race
+worlds,2023,F,Points race,7,Silvia Zanardi,Q60840723,2000.0,23.0,ok,Results,2023 UCI Track Cycling World Championships – Women's points race
+worlds,2023,F,Points race,8,Daniela Campos,Q105530301,2002.0,21.0,ok,Results,2023 UCI Track Cycling World Championships – Women's points race
+worlds,2023,F,Scratch,1,Jennifer Valente,Q16508836,1994.0,29.0,ok,Results,2023 UCI Track Cycling World Championships – Women's scratch
+worlds,2023,F,Scratch,2,Maike van der Duin,Q84262169,2001.0,22.0,ok,Results,2023 UCI Track Cycling World Championships – Women's scratch
+worlds,2023,F,Scratch,3,Michaela Drummond,Q29363993,1998.0,25.0,ok,Results,2023 UCI Track Cycling World Championships – Women's scratch
+worlds,2023,F,Scratch,4,Martina Fidanza,Q50142840,1999.0,24.0,ok,Results,2023 UCI Track Cycling World Championships – Women's scratch
+worlds,2023,F,Scratch,5,Clara Copponi,Q40967299,1999.0,24.0,ok,Results,2023 UCI Track Cycling World Championships – Women's scratch
+worlds,2023,F,Scratch,6,Tsuyaka Uchino,Q106994369,2002.0,21.0,ok,Results,2023 UCI Track Cycling World Championships – Women's scratch
+worlds,2023,F,Scratch,7,Daria Pikulik,Q23139594,1997.0,26.0,ok,Results,2023 UCI Track Cycling World Championships – Women's scratch
+worlds,2023,F,Scratch,8,Maggie Coles-Lyster,Q59556651,1999.0,24.0,ok,Results,2023 UCI Track Cycling World Championships – Women's scratch
+worlds,2023,F,Sprint,1,Emma Finucane,Q111433491,2002.0,21.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2023 UCI Track Cycling World Championships – Women's sprint
+worlds,2023,F,Sprint,2,Lea Friedrich,Q55589958,2000.0,23.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2023 UCI Track Cycling World Championships – Women's sprint
+worlds,2023,F,Sprint,3,Ellesse Andrews,Q51240383,1999.0,24.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2023 UCI Track Cycling World Championships – Women's sprint
+worlds,2023,F,Sprint,4,Emma Hinze,Q17425369,1997.0,26.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2023 UCI Track Cycling World Championships – Women's sprint
+worlds,2023,F,Sprint,5,Sophie Capewell,Q86528584,1998.0,25.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2023 UCI Track Cycling World Championships – Women's sprint
+worlds,2023,F,Sprint,6,Yuan Liying,Q114637512,2005.0,18.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2023 UCI Track Cycling World Championships – Women's sprint
+worlds,2023,F,Sprint,7,Mathilde Gros,Q27062022,1999.0,24.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2023 UCI Track Cycling World Championships – Women's sprint
+worlds,2023,F,Sprint,8,Lauriane Genest,Q67203542,1998.0,25.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2023 UCI Track Cycling World Championships – Women's sprint
+worlds,2023,M,1 km time trial,1,Jeffrey Hoogland,Q15907021,1993.0,30.0,ok,Final,2023 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2023,M,1 km time trial,2,Matthew Glaetzer,Q984490,1992.0,31.0,ok,Final,2023 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2023,M,1 km time trial,3,Thomas Cornish,Q86526115,2000.0,23.0,ok,Final,2023 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2023,M,1 km time trial,4,Joseph Truman,Q27918278,1997.0,26.0,ok,Final,2023 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2023,M,1 km time trial,5,Maximilian Dörnbach,Q16320330,1995.0,28.0,ok,Final,2023 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2023,M,1 km time trial,6,Patryk Rajkowski,Q79585463,1996.0,27.0,ok,Final,2023 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2023,M,1 km time trial,7,Matteo Bianchi,Q113500567,2001.0,22.0,ok,Final,2023 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2023,M,1 km time trial,8,Alejandro Martínez (cyclist),Q114669173,1998.0,25.0,ok,Final,2023 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2023,M,Elimination,1,Ethan Vernon,Q61059363,2000.0,23.0,ok,Results,2023 UCI Track Cycling World Championships – Men's elimination
+worlds,2023,M,Elimination,2,Dylan Bibic,Q114649052,2003.0,20.0,ok,Results,2023 UCI Track Cycling World Championships – Men's elimination
+worlds,2023,M,Elimination,3,Elia Viviani,Q931556,1989.0,34.0,ok,Results,2023 UCI Track Cycling World Championships – Men's elimination
+worlds,2023,M,Elimination,4,Matthijs Büchli,Q1910474,1992.0,31.0,ok,Results,2023 UCI Track Cycling World Championships – Men's elimination
+worlds,2023,M,Elimination,5,George Jackson (cyclist),Q104847208,2000.0,23.0,ok,Results,2023 UCI Track Cycling World Championships – Men's elimination
+worlds,2023,M,Elimination,6,Jules Hesters,Q47520186,1998.0,25.0,ok,Results,2023 UCI Track Cycling World Championships – Men's elimination
+worlds,2023,M,Elimination,7,Claudio Imhof,Q1098038,1990.0,33.0,ok,Results,2023 UCI Track Cycling World Championships – Men's elimination
+worlds,2023,M,Elimination,8,Gavin Hoover,Q45993185,1997.0,26.0,ok,Results,2023 UCI Track Cycling World Championships – Men's elimination
+worlds,2023,M,Individual pursuit,1,Filippo Ganna,Q20971580,1996.0,27.0,ok,Finals [derived: qualifying-time rank],2023 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2023,M,Individual pursuit,2,Daniel Bigham,Q28806749,1991.0,32.0,ok,Finals [derived: qualifying-time rank],2023 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2023,M,Individual pursuit,3,Jonathan Milan,Q86530997,2000.0,23.0,ok,Finals [derived: qualifying-time rank],2023 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2023,M,Individual pursuit,4,Ivo Oliveira,Q19628922,1996.0,27.0,ok,Finals [derived: qualifying-time rank],2023 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2023,M,Individual pursuit,5,Tobias Buck-Gramcko,Q70605535,2001.0,22.0,ok,Finals [derived: qualifying-time rank],2023 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2023,M,Individual pursuit,6,Conor Leahy,Q106407715,1999.0,24.0,ok,Finals [derived: qualifying-time rank],2023 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2023,M,Individual pursuit,7,Oliver Bleddyn,Q118124441,2002.0,21.0,ok,Finals [derived: qualifying-time rank],2023 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2023,M,Individual pursuit,8,Felix Groß,Q39885866,1998.0,25.0,ok,Finals [derived: qualifying-time rank],2023 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2023,M,Keirin,1,Kevin Quintero,Q61986791,1998.0,25.0,ok,Small final + Final,2023 UCI Track Cycling World Championships – Men's keirin
+worlds,2023,M,Keirin,2,Matthew Richardson (cyclist),Q86529652,1999.0,24.0,ok,Small final + Final,2023 UCI Track Cycling World Championships – Men's keirin
+worlds,2023,M,Keirin,3,Shinji Nakano (cyclist),Q118185932,1999.0,24.0,ok,Small final + Final,2023 UCI Track Cycling World Championships – Men's keirin
+worlds,2023,M,Keirin,4,Harrie Lavreysen,Q27656316,1997.0,26.0,ok,Small final + Final,2023 UCI Track Cycling World Championships – Men's keirin
+worlds,2023,M,Keirin,5,Jack Carlin,Q27656390,1997.0,26.0,ok,Small final + Final,2023 UCI Track Cycling World Championships – Men's keirin
+worlds,2023,M,Keirin,6,Jeffrey Hoogland,Q15907021,1993.0,30.0,ok,Small final + Final,2023 UCI Track Cycling World Championships – Men's keirin
+worlds,2023,M,Keirin,7,Matthew Glaetzer,Q984490,1992.0,31.0,ok,Small final + Final,2023 UCI Track Cycling World Championships – Men's keirin
+worlds,2023,M,Keirin,8,Kaiya Ota,Q112238474,1999.0,24.0,ok,Small final + Final,2023 UCI Track Cycling World Championships – Men's keirin
+worlds,2023,M,Omnium,1,Iúri Leitão,Q57986370,1998.0,25.0,ok,Points race and overall standings,2023 UCI Track Cycling World Championships – Men's omnium
+worlds,2023,M,Omnium,2,Benjamin Thomas (cyclist),Q18342129,1995.0,28.0,ok,Points race and overall standings,2023 UCI Track Cycling World Championships – Men's omnium
+worlds,2023,M,Omnium,3,Shunsuke Imamura,Q41672827,1998.0,25.0,ok,Points race and overall standings,2023 UCI Track Cycling World Championships – Men's omnium
+worlds,2023,M,Omnium,4,Niklas Larsen,Q23008003,1997.0,26.0,ok,Points race and overall standings,2023 UCI Track Cycling World Championships – Men's omnium
+worlds,2023,M,Omnium,5,Vincent Hoppezak,Q50359916,1999.0,24.0,ok,Points race and overall standings,2023 UCI Track Cycling World Championships – Men's omnium
+worlds,2023,M,Omnium,6,Elia Viviani,Q931556,1989.0,34.0,ok,Points race and overall standings,2023 UCI Track Cycling World Championships – Men's omnium
+worlds,2023,M,Omnium,7,Fabio Van Den Bossche,Q61045746,2000.0,23.0,ok,Points race and overall standings,2023 UCI Track Cycling World Championships – Men's omnium
+worlds,2023,M,Omnium,8,Sebastián Mora,Q476533,1988.0,35.0,ok,Points race and overall standings,2023 UCI Track Cycling World Championships – Men's omnium
+worlds,2023,M,Points race,1,Aaron Gate,Q302046,1990.0,33.0,ok,Results,2023 UCI Track Cycling World Championships – Men's points race
+worlds,2023,M,Points race,2,Albert Torres (cyclist),Q548875,1990.0,33.0,ok,Results,2023 UCI Track Cycling World Championships – Men's points race
+worlds,2023,M,Points race,3,Fabio Van den Bossche,Q61045746,2000.0,23.0,ok,Results,2023 UCI Track Cycling World Championships – Men's points race
+worlds,2023,M,Points race,4,Roger Kluge,Q60822,1986.0,37.0,ok,Results,2023 UCI Track Cycling World Championships – Men's points race
+worlds,2023,M,Points race,5,William Perrett,Q87191377,1996.0,27.0,ok,Results,2023 UCI Track Cycling World Championships – Men's points race
+worlds,2023,M,Points race,6,Mathias Guillemette,Q115103042,2002.0,21.0,ok,Results,2023 UCI Track Cycling World Championships – Men's points race
+worlds,2023,M,Points race,7,Naoki Kojima,Q115908254,2000.0,23.0,ok,Results,2023 UCI Track Cycling World Championships – Men's points race
+worlds,2023,M,Points race,8,Bertold Drijver,,,,redlink (no Wikipedia page),Results,2023 UCI Track Cycling World Championships – Men's points race
+worlds,2023,M,Scratch,1,William Tidball,Q87197001,2000.0,23.0,ok,Results,2023 UCI Track Cycling World Championships – Men's scratch
+worlds,2023,M,Scratch,2,Kazushige Kuboki,Q19360160,1989.0,34.0,ok,Results,2023 UCI Track Cycling World Championships – Men's scratch
+worlds,2023,M,Scratch,3,Tuur Dens,Q65945811,2000.0,23.0,ok,Results,2023 UCI Track Cycling World Championships – Men's scratch
+worlds,2023,M,Scratch,4,Roy Eefting,Q2170789,1989.0,34.0,ok,Results,2023 UCI Track Cycling World Championships – Men's scratch
+worlds,2023,M,Scratch,5,Donavan Grondin,Q60629956,2000.0,23.0,ok,Results,2023 UCI Track Cycling World Championships – Men's scratch
+worlds,2023,M,Scratch,6,Dylan Bibic,Q114649052,2003.0,20.0,ok,Results,2023 UCI Track Cycling World Championships – Men's scratch
+worlds,2023,M,Scratch,7,Tobias Hansen,Q100321327,2002.0,21.0,ok,Results,2023 UCI Track Cycling World Championships – Men's scratch
+worlds,2023,M,Scratch,8,Tim Torn Teutenberg,Q98668653,2002.0,21.0,ok,Results,2023 UCI Track Cycling World Championships – Men's scratch
+worlds,2023,M,Sprint,1,Harrie Lavreysen,Q27656316,1997.0,26.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2023 UCI Track Cycling World Championships – Men's sprint
+worlds,2023,M,Sprint,2,Nicholas Paul,Q41671435,1998.0,25.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2023 UCI Track Cycling World Championships – Men's sprint
+worlds,2023,M,Sprint,3,Jack Carlin,Q27656390,1997.0,26.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2023 UCI Track Cycling World Championships – Men's sprint
+worlds,2023,M,Sprint,4,Mateusz Rudyk,Q27656656,1995.0,28.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2023 UCI Track Cycling World Championships – Men's sprint
+worlds,2023,M,Sprint,5,Joseph Truman,Q27918278,1997.0,26.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2023 UCI Track Cycling World Championships – Men's sprint
+worlds,2023,M,Sprint,6,Matthew Richardson (cyclist),Q86529652,1999.0,24.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2023 UCI Track Cycling World Championships – Men's sprint
+worlds,2023,M,Sprint,7,Thomas Cornish,Q86526115,2000.0,23.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2023 UCI Track Cycling World Championships – Men's sprint
+worlds,2023,M,Sprint,8,Kaiya Ota,Q112238474,1999.0,24.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2023 UCI Track Cycling World Championships – Men's sprint
+worlds,2024,F,500 m time trial,1,Yana Burlakova,Q108217147,2000.0,24.0,ok,Final,2024 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2024,F,500 m time trial,2,Sophie Capewell,Q86528584,1998.0,26.0,ok,Final,2024 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2024,F,500 m time trial,3,Katy Marchant,Q16210871,1993.0,31.0,ok,Final,2024 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2024,F,500 m time trial,4,Emma Finucane,Q111433491,2002.0,22.0,ok,Final,2024 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2024,F,500 m time trial,5,Martha Bayona,Q19560051,1995.0,29.0,ok,Final,2024 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2024,F,500 m time trial,6,Kristina Clonan,Q29363764,1998.0,26.0,ok,Final,2024 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2024,F,500 m time trial,7,Miriam Vece,Q27517145,1997.0,27.0,ok,Final,2024 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2024,F,500 m time trial,8,Jiang Yulu,Q141738220,2004.0,20.0,ok,Final,2024 UCI Track Cycling World Championships – Women's 500 m time trial
+worlds,2024,F,Elimination,1,Ally Wollaston,Q77974310,2001.0,23.0,ok,Results,2024 UCI Track Cycling World Championships – Women's elimination
+worlds,2024,F,Elimination,2,Lotte Kopecky,Q18126401,1995.0,29.0,ok,Results,2024 UCI Track Cycling World Championships – Women's elimination
+worlds,2024,F,Elimination,3,Jennifer Valente,Q16508836,1994.0,30.0,ok,Results,2024 UCI Track Cycling World Championships – Women's elimination
+worlds,2024,F,Elimination,4,Letizia Paternoster,Q27499263,1999.0,25.0,ok,Results,2024 UCI Track Cycling World Championships – Women's elimination
+worlds,2024,F,Elimination,5,Lara Gillespie,Q52153640,2001.0,23.0,ok,Results,2024 UCI Track Cycling World Championships – Women's elimination
+worlds,2024,F,Elimination,6,Maria Martins (cyclist),Q47073025,1999.0,25.0,ok,Results,2024 UCI Track Cycling World Championships – Women's elimination
+worlds,2024,F,Elimination,7,Maja Tracka,,,,redlink (no Wikipedia page),Results,2024 UCI Track Cycling World Championships – Women's elimination
+worlds,2024,F,Elimination,8,Yareli Acevedo,Q107205191,2001.0,23.0,ok,Results,2024 UCI Track Cycling World Championships – Women's elimination
+worlds,2024,F,Individual pursuit,1,Anna Morris,Q114663477,1995.0,29.0,ok,Finals [derived: qualifying-time rank],2024 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2024,F,Individual pursuit,2,Chloé Dygert,Q23007713,1997.0,27.0,ok,Finals [derived: qualifying-time rank],2024 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2024,F,Individual pursuit,3,Bryony Botha,Q45435324,1997.0,27.0,ok,Finals [derived: qualifying-time rank],2024 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2024,F,Individual pursuit,4,Franziska Brauße,Q27468199,1998.0,26.0,ok,Finals [derived: qualifying-time rank],2024 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2024,F,Individual pursuit,5,Federica Venturelli,Q112959306,2005.0,19.0,ok,Finals [derived: qualifying-time rank],2024 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2024,F,Individual pursuit,6,Megan Barker,Q60581700,1997.0,27.0,ok,Finals [derived: qualifying-time rank],2024 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2024,F,Individual pursuit,7,Alberte Greve,Q111907132,2005.0,19.0,ok,Finals [derived: qualifying-time rank],2024 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2024,F,Individual pursuit,8,Mieke Kröger,Q683392,1993.0,31.0,ok,Finals [derived: qualifying-time rank],2024 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2024,F,Keirin,1,Mina Sato,Q95163110,1998.0,26.0,ok,7/12 final + Final,2024 UCI Track Cycling World Championships – Women's keirin
+worlds,2024,F,Keirin,2,Hetty van de Wouw,Q28037293,1998.0,26.0,ok,7/12 final + Final,2024 UCI Track Cycling World Championships – Women's keirin
+worlds,2024,F,Keirin,3,Katy Marchant,Q16210871,1993.0,31.0,ok,7/12 final + Final,2024 UCI Track Cycling World Championships – Women's keirin
+worlds,2024,F,Keirin,4,Emma Finucane,Q111433491,2002.0,22.0,ok,7/12 final + Final,2024 UCI Track Cycling World Championships – Women's keirin
+worlds,2024,F,Keirin,5,Fuko Umekawa,Q97165719,1991.0,33.0,ok,7/12 final + Final,2024 UCI Track Cycling World Championships – Women's keirin
+worlds,2024,F,Keirin,6,Steffie van der Peet,Q71246482,1999.0,25.0,ok,7/12 final + Final,2024 UCI Track Cycling World Championships – Women's keirin
+worlds,2024,F,Keirin,7,Nurul Izzah Izzati Mohd Asri,Q125535883,2003.0,21.0,ok,7/12 final + Final,2024 UCI Track Cycling World Championships – Women's keirin
+worlds,2024,F,Keirin,8,Wang Lijuan,Q131144752,2003.0,21.0,ok,7/12 final + Final,2024 UCI Track Cycling World Championships – Women's keirin
+worlds,2024,F,Omnium,1,Ally Wollaston,Q77974310,2001.0,23.0,ok,Points race and overall standings,2024 UCI Track Cycling World Championships – Women's omnium
+worlds,2024,F,Omnium,2,Jessica Roberts,Q55364071,1999.0,25.0,ok,Points race and overall standings,2024 UCI Track Cycling World Championships – Women's omnium
+worlds,2024,F,Omnium,3,Anita Stenberg,Q17108970,1992.0,32.0,ok,Points race and overall standings,2024 UCI Track Cycling World Championships – Women's omnium
+worlds,2024,F,Omnium,4,Victoire Berteau,Q57005965,2000.0,24.0,ok,Points race and overall standings,2024 UCI Track Cycling World Championships – Women's omnium
+worlds,2024,F,Omnium,5,Amalie Dideriksen,Q17490498,1996.0,28.0,ok,Points race and overall standings,2024 UCI Track Cycling World Championships – Women's omnium
+worlds,2024,F,Omnium,6,Yareli Acevedo,Q107205191,2001.0,23.0,ok,Points race and overall standings,2024 UCI Track Cycling World Championships – Women's omnium
+worlds,2024,F,Omnium,7,Tsuyaka Uchino,Q106994369,2002.0,22.0,ok,Points race and overall standings,2024 UCI Track Cycling World Championships – Women's omnium
+worlds,2024,F,Omnium,8,Lara Gillespie,Q52153640,2001.0,23.0,ok,Points race and overall standings,2024 UCI Track Cycling World Championships – Women's omnium
+worlds,2024,F,Points race,1,Julie Norman Leth,Q1569983,1992.0,32.0,ok,Results,2024 UCI Track Cycling World Championships – Women's points race
+worlds,2024,F,Points race,2,Lotte Kopecky,Q18126401,1995.0,29.0,ok,Results,2024 UCI Track Cycling World Championships – Women's points race
+worlds,2024,F,Points race,3,Lara Gillespie,Q52153640,2001.0,23.0,ok,Results,2024 UCI Track Cycling World Championships – Women's points race
+worlds,2024,F,Points race,4,Ally Wollaston,Q77974310,2001.0,23.0,ok,Results,2024 UCI Track Cycling World Championships – Women's points race
+worlds,2024,F,Points race,5,Victoire Berteau,Q57005965,2000.0,24.0,ok,Results,2024 UCI Track Cycling World Championships – Women's points race
+worlds,2024,F,Points race,6,Alexandra Manly,Q19661998,1996.0,28.0,ok,Results,2024 UCI Track Cycling World Championships – Women's points race
+worlds,2024,F,Points race,7,Marit Raaijmakers,Q41426799,1999.0,25.0,ok,Results,2024 UCI Track Cycling World Championships – Women's points race
+worlds,2024,F,Points race,8,Neah Evans,Q27451900,1990.0,34.0,ok,Results,2024 UCI Track Cycling World Championships – Women's points race
+worlds,2024,F,Scratch,1,Lorena Wiebes,Q40853827,1999.0,25.0,ok,Results,2024 UCI Track Cycling World Championships – Women's scratch
+worlds,2024,F,Scratch,2,Jennifer Valente,Q16508836,1994.0,30.0,ok,Results,2024 UCI Track Cycling World Championships – Women's scratch
+worlds,2024,F,Scratch,3,Ally Wollaston,Q77974310,2001.0,23.0,ok,Results,2024 UCI Track Cycling World Championships – Women's scratch
+worlds,2024,F,Scratch,4,Martina Fidanza,Q50142840,1999.0,25.0,ok,Results,2024 UCI Track Cycling World Championships – Women's scratch
+worlds,2024,F,Scratch,5,Anita Stenberg,Q17108970,1992.0,32.0,ok,Results,2024 UCI Track Cycling World Championships – Women's scratch
+worlds,2024,F,Scratch,6,Lee Sze Wing,Q123157593,2001.0,23.0,ok,Results,2024 UCI Track Cycling World Championships – Women's scratch
+worlds,2024,F,Scratch,7,Sophie Lewis,Q61631215,,,no_birth_date,Results,2024 UCI Track Cycling World Championships – Women's scratch
+worlds,2024,F,Scratch,8,Olivija Baleišytė,Q27517174,1998.0,26.0,ok,Results,2024 UCI Track Cycling World Championships – Women's scratch
+worlds,2024,F,Sprint,1,Emma Finucane,Q111433491,2002.0,22.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2024 UCI Track Cycling World Championships – Women's sprint
+worlds,2024,F,Sprint,2,Hetty van de Wouw,Q28037293,1998.0,26.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2024 UCI Track Cycling World Championships – Women's sprint
+worlds,2024,F,Sprint,3,Mina Sato,Q95163110,1998.0,26.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2024 UCI Track Cycling World Championships – Women's sprint
+worlds,2024,F,Sprint,4,Sophie Capewell,Q86528584,1998.0,26.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2024 UCI Track Cycling World Championships – Women's sprint
+worlds,2024,F,Sprint,5,Katy Marchant,Q16210871,1993.0,31.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2024 UCI Track Cycling World Championships – Women's sprint
+worlds,2024,F,Sprint,6,Mathilde Gros,Q27062022,1999.0,25.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2024 UCI Track Cycling World Championships – Women's sprint
+worlds,2024,F,Sprint,7,Martha Bayona,Q19560051,1995.0,29.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2024 UCI Track Cycling World Championships – Women's sprint
+worlds,2024,F,Sprint,8,Yuan Liying,Q114637512,2005.0,19.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2024 UCI Track Cycling World Championships – Women's sprint
+worlds,2024,M,1 km time trial,1,Harrie Lavreysen,Q27656316,1997.0,27.0,ok,Final,2024 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2024,M,1 km time trial,2,Jeffrey Hoogland,Q15907021,1993.0,31.0,ok,Final,2024 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2024,M,1 km time trial,3,Joseph Truman,Q27918278,1997.0,27.0,ok,Final,2024 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2024,M,1 km time trial,4,Cristian Ortega,Q111721185,2000.0,24.0,ok,Final,2024 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2024,M,1 km time trial,5,Santiago Ramírez (cyclist),Q24005268,1994.0,30.0,ok,Final,2024 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2024,M,1 km time trial,6,Thomas Cornish,Q86526115,2000.0,24.0,ok,Final,2024 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2024,M,1 km time trial,7,Kirill Kurdidi,Q141752249,,,no_birth_date,Final,2024 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2024,M,1 km time trial,8,Robin Skivild,Q53843875,2001.0,23.0,ok,Final,2024 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2024,M,Elimination,1,Tobias Hansen,Q100321327,2002.0,22.0,ok,Results,2024 UCI Track Cycling World Championships – Men's elimination
+worlds,2024,M,Elimination,2,Elia Viviani,Q931556,1989.0,35.0,ok,Results,2024 UCI Track Cycling World Championships – Men's elimination
+worlds,2024,M,Elimination,3,Dylan Bibic,Q114649052,2003.0,21.0,ok,Results,2024 UCI Track Cycling World Championships – Men's elimination
+worlds,2024,M,Elimination,4,Diogo Narciso,Q116783690,2001.0,23.0,ok,Results,2024 UCI Track Cycling World Championships – Men's elimination
+worlds,2024,M,Elimination,5,Mario Anguela,,,,redlink (no Wikipedia page),Results,2024 UCI Track Cycling World Championships – Men's elimination
+worlds,2024,M,Elimination,6,Noah Hobbs,Q115788283,2004.0,20.0,ok,Results,2024 UCI Track Cycling World Championships – Men's elimination
+worlds,2024,M,Elimination,7,Adam Křenek,,,,redlink (no Wikipedia page),Results,2024 UCI Track Cycling World Championships – Men's elimination
+worlds,2024,M,Elimination,8,Jordan Parra,Q18402414,1994.0,30.0,ok,Results,2024 UCI Track Cycling World Championships – Men's elimination
+worlds,2024,M,Individual pursuit,1,Jonathan Milan,Q86530997,2000.0,24.0,ok,Finals [derived: qualifying-time rank],2024 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2024,M,Individual pursuit,2,Josh Charlton,Q113727400,2003.0,21.0,ok,Finals [derived: qualifying-time rank],2024 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2024,M,Individual pursuit,3,Daniel Bigham,Q28806749,1991.0,33.0,ok,Finals [derived: qualifying-time rank],2024 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2024,M,Individual pursuit,4,Charlie Tanfield,Q30729498,1996.0,28.0,ok,Finals [derived: qualifying-time rank],2024 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2024,M,Individual pursuit,5,Noah Vandenbranden,Q116161972,2002.0,22.0,ok,Finals [derived: qualifying-time rank],2024 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2024,M,Individual pursuit,6,Ivo Oliveira,Q19628922,1996.0,28.0,ok,Finals [derived: qualifying-time rank],2024 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2024,M,Individual pursuit,7,Carl-Frederik Bévort,Q100327223,2003.0,21.0,ok,Finals [derived: qualifying-time rank],2024 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2024,M,Individual pursuit,8,Anders Johnson (cyclist),Q134087524,1998.0,26.0,ok,Finals [derived: qualifying-time rank],2024 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2024,M,Keirin,1,Kento Yamasaki,Q126164762,1992.0,32.0,ok,Small final + Final,2024 UCI Track Cycling World Championships – Men's keirin
+worlds,2024,M,Keirin,2,Mikhail Iakovlev,Q108217799,2000.0,24.0,ok,Small final + Final,2024 UCI Track Cycling World Championships – Men's keirin
+worlds,2024,M,Keirin,3,Kevin Quintero,Q61986791,1998.0,26.0,ok,Small final + Final,2024 UCI Track Cycling World Championships – Men's keirin
+worlds,2024,M,Keirin,4,Harry Ledingham-Horn,Q117078196,2003.0,21.0,ok,Small final + Final,2024 UCI Track Cycling World Championships – Men's keirin
+worlds,2024,M,Keirin,5,Mateusz Rudyk,Q27656656,1995.0,29.0,ok,Small final + Final,2024 UCI Track Cycling World Championships – Men's keirin
+worlds,2024,M,Keirin,6,Jeffrey Hoogland,Q15907021,1993.0,31.0,ok,Small final + Final,2024 UCI Track Cycling World Championships – Men's keirin
+worlds,2024,M,Keirin,7,Shinji Nakano (cyclist),Q118185932,1999.0,25.0,ok,Small final + Final,2024 UCI Track Cycling World Championships – Men's keirin
+worlds,2024,M,Keirin,8,Harrie Lavreysen,Q27656316,1997.0,27.0,ok,Small final + Final,2024 UCI Track Cycling World Championships – Men's keirin
+worlds,2024,M,Omnium,1,Lindsay De Vylder,Q24045794,1995.0,29.0,ok,Points race and overall standings,2024 UCI Track Cycling World Championships – Men's omnium
+worlds,2024,M,Omnium,2,Simone Consonni,Q19938147,1994.0,30.0,ok,Points race and overall standings,2024 UCI Track Cycling World Championships – Men's omnium
+worlds,2024,M,Omnium,3,Yanne Dorenbos,Q120968286,2000.0,24.0,ok,Points race and overall standings,2024 UCI Track Cycling World Championships – Men's omnium
+worlds,2024,M,Omnium,4,Oscar Nilsson-Julien,Q68347376,2002.0,22.0,ok,Points race and overall standings,2024 UCI Track Cycling World Championships – Men's omnium
+worlds,2024,M,Omnium,5,Ethan Hayter,Q27999582,1998.0,26.0,ok,Points race and overall standings,2024 UCI Track Cycling World Championships – Men's omnium
+worlds,2024,M,Omnium,6,Rui Oliveira,Q23005289,1996.0,28.0,ok,Points race and overall standings,2024 UCI Track Cycling World Championships – Men's omnium
+worlds,2024,M,Omnium,7,Sebastián Mora,Q476533,1988.0,36.0,ok,Points race and overall standings,2024 UCI Track Cycling World Championships – Men's omnium
+worlds,2024,M,Omnium,8,Tim Torn Teutenberg,Q98668653,2002.0,22.0,ok,Points race and overall standings,2024 UCI Track Cycling World Championships – Men's omnium
+worlds,2024,M,Points race,1,Sebastián Mora,Q476533,1988.0,36.0,ok,Results,2024 UCI Track Cycling World Championships – Men's points race
+worlds,2024,M,Points race,2,Niklas Larsen,Q23008003,1997.0,27.0,ok,Results,2024 UCI Track Cycling World Championships – Men's points race
+worlds,2024,M,Points race,3,Philip Heijnen,Q81381739,2000.0,24.0,ok,Results,2024 UCI Track Cycling World Championships – Men's points race
+worlds,2024,M,Points race,4,Peter Moore (cyclist),Q125403638,2001.0,23.0,ok,Results,2024 UCI Track Cycling World Championships – Men's points race
+worlds,2024,M,Points race,5,Fabio Van den Bossche,Q61045746,2000.0,24.0,ok,Results,2024 UCI Track Cycling World Championships – Men's points race
+worlds,2024,M,Points race,6,Mark Stewart (cyclist),Q21899383,1995.0,29.0,ok,Results,2024 UCI Track Cycling World Championships – Men's points race
+worlds,2024,M,Points race,7,Diogo Narciso,Q116783690,2001.0,23.0,ok,Results,2024 UCI Track Cycling World Championships – Men's points race
+worlds,2024,M,Points race,8,Roger Kluge,Q60822,1986.0,38.0,ok,Results,2024 UCI Track Cycling World Championships – Men's points race
+worlds,2024,M,Scratch,1,Kazushige Kuboki,Q19360160,1989.0,35.0,ok,Results,2024 UCI Track Cycling World Championships – Men's scratch
+worlds,2024,M,Scratch,2,Tobias Hansen,Q100321327,2002.0,22.0,ok,Results,2024 UCI Track Cycling World Championships – Men's scratch
+worlds,2024,M,Scratch,3,Clément Petit (cyclist),Q127971410,2001.0,23.0,ok,Results,2024 UCI Track Cycling World Championships – Men's scratch
+worlds,2024,M,Scratch,4,Vincent Hoppezak,Q50359916,1999.0,25.0,ok,Results,2024 UCI Track Cycling World Championships – Men's scratch
+worlds,2024,M,Scratch,5,Jules Hesters,Q47520186,1998.0,26.0,ok,Results,2024 UCI Track Cycling World Championships – Men's scratch
+worlds,2024,M,Scratch,6,Noah Hobbs,Q115788283,2004.0,20.0,ok,Results,2024 UCI Track Cycling World Championships – Men's scratch
+worlds,2024,M,Scratch,7,Filip Prokopyszyn,Q65037411,2000.0,24.0,ok,Results,2024 UCI Track Cycling World Championships – Men's scratch
+worlds,2024,M,Scratch,8,Kelland O'Brien,Q29364265,1998.0,26.0,ok,Results,2024 UCI Track Cycling World Championships – Men's scratch
+worlds,2024,M,Sprint,1,Harrie Lavreysen,Q27656316,1997.0,27.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2024 UCI Track Cycling World Championships – Men's sprint
+worlds,2024,M,Sprint,2,Jeffrey Hoogland,Q15907021,1993.0,31.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2024 UCI Track Cycling World Championships – Men's sprint
+worlds,2024,M,Sprint,3,Kaiya Ota,Q112238474,1999.0,25.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2024 UCI Track Cycling World Championships – Men's sprint
+worlds,2024,M,Sprint,4,Nicholas Paul,Q41671435,1998.0,26.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2024 UCI Track Cycling World Championships – Men's sprint
+worlds,2024,M,Sprint,5,Mikhail Iakovlev,Q108217799,2000.0,24.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2024 UCI Track Cycling World Championships – Men's sprint
+worlds,2024,M,Sprint,6,Leigh Hoffman,Q111754459,2000.0,24.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2024 UCI Track Cycling World Championships – Men's sprint
+worlds,2024,M,Sprint,7,Yuta Obara,Q123003860,1996.0,28.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2024 UCI Track Cycling World Championships – Men's sprint
+worlds,2024,M,Sprint,8,Joseph Truman,Q27918278,1997.0,27.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2024 UCI Track Cycling World Championships – Men's sprint
+worlds,2025,F,1 km time trial,1,Hetty van de Wouw,Q28037293,1998.0,27.0,ok,Final,2025 UCI Track Cycling World Championships – Women's 1 km time trial
+worlds,2025,F,1 km time trial,2,Yana Burlakova,Q108217147,2000.0,25.0,ok,Final,2025 UCI Track Cycling World Championships – Women's 1 km time trial
+worlds,2025,F,1 km time trial,3,Ellesse Andrews,Q51240383,1999.0,26.0,ok,Final,2025 UCI Track Cycling World Championships – Women's 1 km time trial
+worlds,2025,F,1 km time trial,4,Lea Friedrich,Q55589958,2000.0,25.0,ok,Final,2025 UCI Track Cycling World Championships – Women's 1 km time trial
+worlds,2025,F,1 km time trial,5,Stefany Cuadrado,Q126678933,2006.0,19.0,ok,Final,2025 UCI Track Cycling World Championships – Women's 1 km time trial
+worlds,2025,F,1 km time trial,6,Martina Fidanza,Q50142840,1999.0,26.0,ok,Final,2025 UCI Track Cycling World Championships – Women's 1 km time trial
+worlds,2025,F,1 km time trial,7,Pauline Grabosch,Q20724982,1998.0,27.0,ok,Final,2025 UCI Track Cycling World Championships – Women's 1 km time trial
+worlds,2025,F,1 km time trial,8,Rhian Edmunds,Q111134348,2003.0,22.0,ok,Final,2025 UCI Track Cycling World Championships – Women's 1 km time trial
+worlds,2025,F,Elimination,1,Lara Gillespie,Q52153640,2001.0,24.0,ok,Results,2025 UCI Track Cycling World Championships – Women's elimination
+worlds,2025,F,Elimination,2,Katie Archibald,Q15623158,1994.0,31.0,ok,Results,2025 UCI Track Cycling World Championships – Women's elimination
+worlds,2025,F,Elimination,3,Hélène Hesters,Q117430607,2005.0,20.0,ok,Results,2025 UCI Track Cycling World Championships – Women's elimination
+worlds,2025,F,Elimination,4,Victoire Berteau,Q57005965,2000.0,25.0,ok,Results,2025 UCI Track Cycling World Championships – Women's elimination
+worlds,2025,F,Elimination,5,Olivija Baleišytė,Q27517174,1998.0,27.0,ok,Results,2025 UCI Track Cycling World Championships – Women's elimination
+worlds,2025,F,Elimination,6,Lea Lin Teutenberg,Q51638472,1999.0,26.0,ok,Results,2025 UCI Track Cycling World Championships – Women's elimination
+worlds,2025,F,Elimination,7,Chiara Consonni,Q30329987,1999.0,26.0,ok,Results,2025 UCI Track Cycling World Championships – Women's elimination
+worlds,2025,F,Elimination,8,Maja Tracka,,,,redlink (no Wikipedia page),Results,2025 UCI Track Cycling World Championships – Women's elimination
+worlds,2025,F,Individual pursuit,1,Anna Morris,Q114663477,1995.0,30.0,ok,Finals [derived: qualifying-time rank],2025 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2025,F,Individual pursuit,2,Josie Knight,Q19364876,1997.0,28.0,ok,Finals [derived: qualifying-time rank],2025 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2025,F,Individual pursuit,3,Chloé Dygert,Q23007713,1997.0,28.0,ok,Finals [derived: qualifying-time rank],2025 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2025,F,Individual pursuit,4,Federica Venturelli,Q112959306,2005.0,20.0,ok,Finals [derived: qualifying-time rank],2025 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2025,F,Individual pursuit,5,Prudence Fowler,Q113757273,2003.0,22.0,ok,Finals [derived: qualifying-time rank],2025 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2025,F,Individual pursuit,6,Franziska Brauße,Q27468199,1998.0,27.0,ok,Finals [derived: qualifying-time rank],2025 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2025,F,Individual pursuit,7,Martina Alzini,Q23795340,1997.0,28.0,ok,Finals [derived: qualifying-time rank],2025 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2025,F,Individual pursuit,8,Jessica Roberts,Q55364071,1999.0,26.0,ok,Finals [derived: qualifying-time rank],2025 UCI Track Cycling World Championships – Women's individual pursuit
+worlds,2025,F,Keirin,1,Mina Sato,Q95163110,1998.0,27.0,ok,Small final + Final,2025 UCI Track Cycling World Championships – Women's keirin
+worlds,2025,F,Keirin,2,Emma Finucane,Q111433491,2002.0,23.0,ok,Small final + Final,2025 UCI Track Cycling World Championships – Women's keirin
+worlds,2025,F,Keirin,3,Stefany Cuadrado,Q126678933,2006.0,19.0,ok,Small final + Final,2025 UCI Track Cycling World Championships – Women's keirin
+worlds,2025,F,Keirin,4,Alessia McCaig,Q130544986,2003.0,22.0,ok,Small final + Final,2025 UCI Track Cycling World Championships – Women's keirin
+worlds,2025,F,Keirin,5,Miriam Vece,Q27517145,1997.0,28.0,ok,Small final + Final,2025 UCI Track Cycling World Championships – Women's keirin
+worlds,2025,F,Keirin,6,Lea Friedrich,Q55589958,2000.0,25.0,ok,Small final + Final,2025 UCI Track Cycling World Championships – Women's keirin
+worlds,2025,F,Keirin,7,Hetty van de Wouw,Q28037293,1998.0,27.0,ok,Small final + Final,2025 UCI Track Cycling World Championships – Women's keirin
+worlds,2025,F,Keirin,8,Lauriane Genest,Q67203542,1998.0,27.0,ok,Small final + Final,2025 UCI Track Cycling World Championships – Women's keirin
+worlds,2025,F,Omnium,1,Lorena Wiebes,Q40853827,1999.0,26.0,ok,Points race and overall standings,2025 UCI Track Cycling World Championships – Women's omnium
+worlds,2025,F,Omnium,2,Marion Borras,Q22209835,1997.0,28.0,ok,Points race and overall standings,2025 UCI Track Cycling World Championships – Women's omnium
+worlds,2025,F,Omnium,3,Amalie Dideriksen,Q17490498,1996.0,29.0,ok,Points race and overall standings,2025 UCI Track Cycling World Championships – Women's omnium
+worlds,2025,F,Omnium,4,Shari Bossuyt,Q51073989,2000.0,25.0,ok,Points race and overall standings,2025 UCI Track Cycling World Championships – Women's omnium
+worlds,2025,F,Omnium,5,Yareli Acevedo,Q107205191,2001.0,24.0,ok,Points race and overall standings,2025 UCI Track Cycling World Championships – Women's omnium
+worlds,2025,F,Omnium,6,Lara Gillespie,Q52153640,2001.0,24.0,ok,Points race and overall standings,2025 UCI Track Cycling World Championships – Women's omnium
+worlds,2025,F,Omnium,7,Yumi Kajihara,Q22957562,1997.0,28.0,ok,Points race and overall standings,2025 UCI Track Cycling World Championships – Women's omnium
+worlds,2025,F,Omnium,8,Eva Anguela,Q106538951,2002.0,23.0,ok,Points race and overall standings,2025 UCI Track Cycling World Championships – Women's omnium
+worlds,2025,F,Points race,1,Yareli Acevedo,Q107205191,2001.0,24.0,ok,Results,2025 UCI Track Cycling World Championships – Women's points race
+worlds,2025,F,Points race,2,Anna Morris,Q114663477,1995.0,30.0,ok,Results,2025 UCI Track Cycling World Championships – Women's points race
+worlds,2025,F,Points race,3,Bryony Botha,Q45435324,1997.0,28.0,ok,Results,2025 UCI Track Cycling World Championships – Women's points race
+worlds,2025,F,Points race,4,Alexandra Manly,Q19661998,1996.0,29.0,ok,Results,2025 UCI Track Cycling World Championships – Women's points race
+worlds,2025,F,Points race,5,Amalie Dideriksen,Q17490498,1996.0,29.0,ok,Results,2025 UCI Track Cycling World Championships – Women's points race
+worlds,2025,F,Points race,6,Lea Lin Teutenberg,Q51638472,1999.0,26.0,ok,Results,2025 UCI Track Cycling World Championships – Women's points race
+worlds,2025,F,Points race,7,Federica Venturelli,Q112959306,2005.0,20.0,ok,Results,2025 UCI Track Cycling World Championships – Women's points race
+worlds,2025,F,Points race,8,Tsuyaka Uchino,Q106994369,2002.0,23.0,ok,Results,2025 UCI Track Cycling World Championships – Women's points race
+worlds,2025,F,Scratch,1,Lorena Wiebes,Q40853827,1999.0,26.0,ok,Results,2025 UCI Track Cycling World Championships – Women's scratch
+worlds,2025,F,Scratch,2,Amalie Dideriksen,Q17490498,1996.0,29.0,ok,Results,2025 UCI Track Cycling World Championships – Women's scratch
+worlds,2025,F,Scratch,3,Prudence Fowler,Q113757273,2003.0,22.0,ok,Results,2025 UCI Track Cycling World Championships – Women's scratch
+worlds,2025,F,Scratch,4,Marion Borras,Q22209835,1997.0,28.0,ok,Results,2025 UCI Track Cycling World Championships – Women's scratch
+worlds,2025,F,Scratch,5,Anita Stenberg,Q17108970,1992.0,33.0,ok,Results,2025 UCI Track Cycling World Championships – Women's scratch
+worlds,2025,F,Scratch,6,Maddie Leech,Q108637324,2003.0,22.0,ok,Results,2025 UCI Track Cycling World Championships – Women's scratch
+worlds,2025,F,Scratch,7,Petra Ševčíková,Q67606809,2000.0,25.0,ok,Results,2025 UCI Track Cycling World Championships – Women's scratch
+worlds,2025,F,Scratch,8,Valeria Valgonen,,,,redlink (no Wikipedia page),Results,2025 UCI Track Cycling World Championships – Women's scratch
+worlds,2025,F,Sprint,1,Hetty van de Wouw,Q28037293,1998.0,27.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2025 UCI Track Cycling World Championships – Women's sprint
+worlds,2025,F,Sprint,2,Mina Sato,Q95163110,1998.0,27.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2025 UCI Track Cycling World Championships – Women's sprint
+worlds,2025,F,Sprint,3,Alina Lysenko,Q111872758,2003.0,22.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2025 UCI Track Cycling World Championships – Women's sprint
+worlds,2025,F,Sprint,4,Yana Burlakova,Q108217147,2000.0,25.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2025 UCI Track Cycling World Championships – Women's sprint
+worlds,2025,F,Sprint,5,Lea Friedrich,Q55589958,2000.0,25.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2025 UCI Track Cycling World Championships – Women's sprint
+worlds,2025,F,Sprint,6,Emma Finucane,Q111433491,2002.0,23.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2025 UCI Track Cycling World Championships – Women's sprint
+worlds,2025,F,Sprint,7,Lauriane Genest,Q67203542,1998.0,27.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2025 UCI Track Cycling World Championships – Women's sprint
+worlds,2025,F,Sprint,8,Ellesse Andrews,Q51240383,1999.0,26.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2025 UCI Track Cycling World Championships – Women's sprint
+worlds,2025,M,1 km time trial,1,Harrie Lavreysen,Q27656316,1997.0,28.0,ok,Final,2025 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2025,M,1 km time trial,2,Jeffrey Hoogland,Q15907021,1993.0,32.0,ok,Final,2025 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2025,M,1 km time trial,3,Joseph Truman,Q27918278,1997.0,28.0,ok,Final,2025 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2025,M,1 km time trial,4,Henric Hackmann,,,,redlink (no Wikipedia page),Final,2025 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2025,M,1 km time trial,5,Tayte Ryan,Q131995614,2006.0,19.0,ok,Final,2025 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2025,M,1 km time trial,6,Cristian Ortega,Q111721185,2000.0,25.0,ok,Final,2025 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2025,M,1 km time trial,7,David Peterka,Q130078909,2006.0,19.0,ok,Final,2025 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2025,M,1 km time trial,8,Kirill Kurdidi,Q141752249,,,no_birth_date,Final,2025 UCI Track Cycling World Championships – Men's 1 km time trial
+worlds,2025,M,Elimination,1,Elia Viviani,Q931556,1989.0,36.0,ok,Results,2025 UCI Track Cycling World Championships – Men's elimination
+worlds,2025,M,Elimination,2,Campbell Stewart,Q28858866,1998.0,27.0,ok,Results,2025 UCI Track Cycling World Championships – Men's elimination
+worlds,2025,M,Elimination,3,Yoeri Havik,Q1225398,1991.0,34.0,ok,Results,2025 UCI Track Cycling World Championships – Men's elimination
+worlds,2025,M,Elimination,4,William Tidball,Q87197001,2000.0,25.0,ok,Results,2025 UCI Track Cycling World Championships – Men's elimination
+worlds,2025,M,Elimination,5,Ellande Larronde,,,,redlink (no Wikipedia page),Results,2025 UCI Track Cycling World Championships – Men's elimination
+worlds,2025,M,Elimination,6,Max-David Briese,,,,redlink (no Wikipedia page),Results,2025 UCI Track Cycling World Championships – Men's elimination
+worlds,2025,M,Elimination,7,Daniel Staniszewski,Q21191557,1997.0,28.0,ok,Results,2025 UCI Track Cycling World Championships – Men's elimination
+worlds,2025,M,Elimination,8,Matyáš Koblížek,,,,redlink (no Wikipedia page),Results,2025 UCI Track Cycling World Championships – Men's elimination
+worlds,2025,M,Individual pursuit,1,Josh Charlton,Q113727400,2003.0,22.0,ok,Finals [derived: qualifying-time rank],2025 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2025,M,Individual pursuit,2,Rasmus Pedersen,Q29052712,1998.0,27.0,ok,Finals [derived: qualifying-time rank],2025 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2025,M,Individual pursuit,3,Anders Johnson (cyclist),Q134087524,1998.0,27.0,ok,Finals [derived: qualifying-time rank],2025 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2025,M,Individual pursuit,4,James Moriarty (cyclist),Q112619584,2001.0,24.0,ok,Finals [derived: qualifying-time rank],2025 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2025,M,Individual pursuit,5,Etienne Grimod,,,,redlink (no Wikipedia page),Finals [derived: qualifying-time rank],2025 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2025,M,Individual pursuit,6,Charlie Tanfield,Q30729498,1996.0,29.0,ok,Finals [derived: qualifying-time rank],2025 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2025,M,Individual pursuit,7,Felix Groß,Q39885866,1998.0,27.0,ok,Finals [derived: qualifying-time rank],2025 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2025,M,Individual pursuit,8,Robin Juel Skivild,Q53843875,2001.0,24.0,ok,Finals [derived: qualifying-time rank],2025 UCI Track Cycling World Championships – Men's individual pursuit
+worlds,2025,M,Keirin,1,Harrie Lavreysen,Q27656316,1997.0,28.0,ok,Small final + Final,2025 UCI Track Cycling World Championships – Men's keirin
+worlds,2025,M,Keirin,2,Leigh Hoffman,Q111754459,2000.0,25.0,ok,Small final + Final,2025 UCI Track Cycling World Championships – Men's keirin
+worlds,2025,M,Keirin,3,Jeffrey Hoogland,Q15907021,1993.0,32.0,ok,Small final + Final,2025 UCI Track Cycling World Championships – Men's keirin
+worlds,2025,M,Keirin,4,Kaiya Ota,Q112238474,1999.0,26.0,ok,Small final + Final,2025 UCI Track Cycling World Championships – Men's keirin
+worlds,2025,M,Keirin,5,Mikhail Iakovlev,Q108217799,2000.0,25.0,ok,Small final + Final,2025 UCI Track Cycling World Championships – Men's keirin
+worlds,2025,M,Keirin,6,Kevin Quintero,Q61986791,1998.0,27.0,ok,Small final + Final,2025 UCI Track Cycling World Championships – Men's keirin
+worlds,2025,M,Keirin,7,Nicholas Paul,Q41671435,1998.0,27.0,ok,Small final + Final,2025 UCI Track Cycling World Championships – Men's keirin
+worlds,2025,M,Keirin,8,Bohdan Danylchuk,,,,redlink (no Wikipedia page),Small final + Final,2025 UCI Track Cycling World Championships – Men's keirin
+worlds,2025,M,Omnium,1,Albert Torres (cyclist),Q548875,1990.0,35.0,ok,Points race and overall standings,2025 UCI Track Cycling World Championships – Men's omnium
+worlds,2025,M,Omnium,2,Kazushige Kuboki,Q19360160,1989.0,36.0,ok,Points race and overall standings,2025 UCI Track Cycling World Championships – Men's omnium
+worlds,2025,M,Omnium,3,Lindsay De Vylder,Q24045794,1995.0,30.0,ok,Points race and overall standings,2025 UCI Track Cycling World Championships – Men's omnium
+worlds,2025,M,Omnium,4,Niklas Larsen,Q23008003,1997.0,28.0,ok,Points race and overall standings,2025 UCI Track Cycling World Championships – Men's omnium
+worlds,2025,M,Omnium,5,Moritz Augenstein,Q119598306,1997.0,28.0,ok,Points race and overall standings,2025 UCI Track Cycling World Championships – Men's omnium
+worlds,2025,M,Omnium,6,Oscar Nilsson-Julien,Q68347376,2002.0,23.0,ok,Points race and overall standings,2025 UCI Track Cycling World Championships – Men's omnium
+worlds,2025,M,Omnium,7,Matthew Bostock,Q27656664,1997.0,28.0,ok,Points race and overall standings,2025 UCI Track Cycling World Championships – Men's omnium
+worlds,2025,M,Omnium,8,Philip Heijnen,Q81381739,2000.0,25.0,ok,Points race and overall standings,2025 UCI Track Cycling World Championships – Men's omnium
+worlds,2025,M,Points race,1,Joshua Tarling,Q108524848,2004.0,21.0,ok,Results,2025 UCI Track Cycling World Championships – Men's points race
+worlds,2025,M,Points race,2,Peter Moore (cyclist),Q125403638,2001.0,24.0,ok,Results,2025 UCI Track Cycling World Championships – Men's points race
+worlds,2025,M,Points race,3,Clément Petit (cyclist),Q127971410,2001.0,24.0,ok,Results,2025 UCI Track Cycling World Championships – Men's points race
+worlds,2025,M,Points race,4,Naoki Kojima,Q115908254,2000.0,25.0,ok,Results,2025 UCI Track Cycling World Championships – Men's points race
+worlds,2025,M,Points race,5,Roger Kluge,Q60822,1986.0,39.0,ok,Results,2025 UCI Track Cycling World Championships – Men's points race
+worlds,2025,M,Points race,6,Conor Leahy,Q106407715,1999.0,26.0,ok,Results,2025 UCI Track Cycling World Championships – Men's points race
+worlds,2025,M,Points race,7,Yoeri Havik,Q1225398,1991.0,34.0,ok,Results,2025 UCI Track Cycling World Championships – Men's points race
+worlds,2025,M,Points race,8,Jasper De Buyst,Q2947318,1993.0,32.0,ok,Results,2025 UCI Track Cycling World Championships – Men's points race
+worlds,2025,M,Scratch,1,Moritz Augenstein,Q119598306,1997.0,28.0,ok,Results,2025 UCI Track Cycling World Championships – Men's scratch
+worlds,2025,M,Scratch,2,Yanne Dorenbos,Q120968286,2000.0,25.0,ok,Results,2025 UCI Track Cycling World Championships – Men's scratch
+worlds,2025,M,Scratch,3,Iúri Leitão,Q57986370,1998.0,27.0,ok,Results,2025 UCI Track Cycling World Championships – Men's scratch
+worlds,2025,M,Scratch,4,Bertold Drijver,,,,redlink (no Wikipedia page),Results,2025 UCI Track Cycling World Championships – Men's scratch
+worlds,2025,M,Scratch,5,Campbell Stewart,Q28858866,1998.0,27.0,ok,Results,2025 UCI Track Cycling World Championships – Men's scratch
+worlds,2025,M,Scratch,6,Jules Hesters,Q47520186,1998.0,27.0,ok,Results,2025 UCI Track Cycling World Championships – Men's scratch
+worlds,2025,M,Scratch,7,Grant Koontz,Q47350466,1994.0,31.0,ok,Results,2025 UCI Track Cycling World Championships – Men's scratch
+worlds,2025,M,Scratch,8,Tetsuo Yamamoto,,,,redlink (no Wikipedia page),Results,2025 UCI Track Cycling World Championships – Men's scratch
+worlds,2025,M,Sprint,1,Harrie Lavreysen,Q27656316,1997.0,28.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2025 UCI Track Cycling World Championships – Men's sprint
+worlds,2025,M,Sprint,2,Matthew Richardson (cyclist),Q86529652,1999.0,26.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2025 UCI Track Cycling World Championships – Men's sprint
+worlds,2025,M,Sprint,3,Leigh Hoffman,Q111754459,2000.0,25.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2025 UCI Track Cycling World Championships – Men's sprint
+worlds,2025,M,Sprint,4,Nicholas Paul,Q41671435,1998.0,27.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2025 UCI Track Cycling World Championships – Men's sprint
+worlds,2025,M,Sprint,5,Jeffrey Hoogland,Q15907021,1993.0,32.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2025 UCI Track Cycling World Championships – Men's sprint
+worlds,2025,M,Sprint,6,Mikhail Iakovlev,Q108217799,2000.0,25.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2025 UCI Track Cycling World Championships – Men's sprint
+worlds,2025,M,Sprint,7,Rayan Helal,Q50308610,1999.0,26.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2025 UCI Track Cycling World Championships – Men's sprint
+worlds,2025,M,Sprint,8,Kaiya Ota,Q112238474,1999.0,26.0,ok,Finals [derived: quarter-final losers ranked by qualifying time],2025 UCI Track Cycling World Championships – Men's sprint

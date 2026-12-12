@@ -1,0 +1,1483 @@
+﻿year,gender,event,group,team_event,medal,athlete,wikidata_id,birth_year,age
+2012,F,500 m time trial,sprint/power,False,gold,Anna Meares,Q270657,1983.0,29.0
+2012,F,500 m time trial,sprint/power,False,silver,Miriam Welte,Q65733,1986.0,26.0
+2012,F,500 m time trial,sprint/power,False,bronze,Jessica Varnish,Q436508,1990.0,22.0
+2012,F,Individual pursuit,endurance,False,gold,Alison Shanks,Q456580,1982.0,30.0
+2012,F,Individual pursuit,endurance,False,silver,Wendy Houvenaghel,Q272524,1974.0,38.0
+2012,F,Individual pursuit,endurance,False,bronze,Ashlee Ankudinoff,Q433843,1990.0,22.0
+2012,F,Keirin,sprint/power,False,gold,Anna Meares,Q270657,1983.0,29.0
+2012,F,Keirin,sprint/power,False,silver,Ekaterina Gnidenko,Q461327,1992.0,20.0
+2012,F,Keirin,sprint/power,False,bronze,Kristina Vogel,Q263464,1990.0,22.0
+2012,F,Omnium,endurance,False,gold,Laura Kenny,Q272598,1992.0,20.0
+2012,F,Omnium,endurance,False,silver,Annette Edmondson,Q452890,1991.0,21.0
+2012,F,Omnium,endurance,False,bronze,Sarah Hammer,Q290681,1983.0,29.0
+2012,F,Points race,endurance,False,gold,Anastasia Chulkova,Q387310,1985.0,27.0
+2012,F,Points race,endurance,False,silver,Jasmin Glaesser,Q438689,1992.0,20.0
+2012,F,Points race,endurance,False,bronze,Caroline Ryan,Q511066,1979.0,33.0
+2012,F,Scratch,endurance,False,gold,Katarzyna Pawłowska,Q453468,1989.0,23.0
+2012,F,Scratch,endurance,False,silver,Melissa Hoskins,Q1919399,1991.0,21.0
+2012,F,Scratch,endurance,False,bronze,Kelly Druyts,Q511804,1989.0,23.0
+2012,F,Sprint,sprint/power,False,gold,Victoria Pendleton,Q230999,1980.0,32.0
+2012,F,Sprint,sprint/power,False,silver,Simona Krupeckaitė,Q459185,1982.0,30.0
+2012,F,Sprint,sprint/power,False,bronze,Anna Meares,Q270657,1983.0,29.0
+2012,F,Team pursuit,endurance,True,gold,Dani King,Q290315,1990.0,22.0
+2012,F,Team pursuit,endurance,True,gold,Laura Kenny,Q272598,1992.0,20.0
+2012,F,Team pursuit,endurance,True,gold,Joanna Rowsell Shand,Q272531,1988.0,24.0
+2012,F,Team pursuit,endurance,True,silver,Annette Edmondson,Q452890,1991.0,21.0
+2012,F,Team pursuit,endurance,True,silver,Melissa Hoskins,Q1919399,1991.0,21.0
+2012,F,Team pursuit,endurance,True,silver,Josephine Tomic,Q433826,1989.0,23.0
+2012,F,Team pursuit,endurance,True,bronze,Tara Whitten,Q270030,1980.0,32.0
+2012,F,Team pursuit,endurance,True,bronze,Jasmin Glaesser,Q438689,1992.0,20.0
+2012,F,Team pursuit,endurance,True,bronze,Gillian Carleton,Q438716,1989.0,23.0
+2012,F,Team sprint,sprint/power,True,gold,Kristina Vogel,Q263464,1990.0,22.0
+2012,F,Team sprint,sprint/power,True,gold,Miriam Welte,Q65733,1986.0,26.0
+2012,F,Team sprint,sprint/power,True,silver,Kaarle McCulloch,Q441157,1988.0,24.0
+2012,F,Team sprint,sprint/power,True,silver,Anna Meares,Q270657,1983.0,29.0
+2012,F,Team sprint,sprint/power,True,bronze,Gong Jinjie,Q270404,1986.0,26.0
+2012,F,Team sprint,sprint/power,True,bronze,Guo Shuang,Q258538,1986.0,26.0
+2012,M,1 km time trial,sprint/power,False,gold,Stefan Nimke,Q61168,1978.0,34.0
+2012,M,1 km time trial,sprint/power,False,silver,Michaël D'Almeida,Q1362407,1987.0,25.0
+2012,M,1 km time trial,sprint/power,False,bronze,Simon van Velthooven,Q1359218,1988.0,24.0
+2012,M,Individual pursuit,endurance,False,gold,Michael Hepburn,Q925687,1991.0,21.0
+2012,M,Individual pursuit,endurance,False,silver,Jack Bobridge,Q515920,1989.0,23.0
+2012,M,Individual pursuit,endurance,False,bronze,Westley Gough,Q1390399,1988.0,24.0
+2012,M,Keirin,sprint/power,False,gold,Chris Hoy,Q310383,1976.0,36.0
+2012,M,Keirin,sprint/power,False,silver,Maximilian Levy,Q63547,1987.0,25.0
+2012,M,Keirin,sprint/power,False,bronze,Jason Kenny,Q460643,1988.0,24.0
+2012,M,Madison,endurance,True,gold,Kenny De Ketele,Q1364721,1985.0,27.0
+2012,M,Madison,endurance,True,gold,Gijs Van Hoecke,Q634430,1991.0,21.0
+2012,M,Madison,endurance,True,silver,Ben Swift,Q545318,1987.0,25.0
+2012,M,Madison,endurance,True,silver,Geraint Thomas,Q356327,1986.0,26.0
+2012,M,Madison,endurance,True,bronze,Leigh Howard,Q374497,1989.0,23.0
+2012,M,Madison,endurance,True,bronze,Cameron Meyer,Q182842,1988.0,24.0
+2012,M,Omnium,endurance,False,gold,Glenn O'Shea,Q982430,1989.0,23.0
+2012,M,Omnium,endurance,False,silver,Zachary Bell,Q139298,1982.0,30.0
+2012,M,Omnium,endurance,False,bronze,Lasse Norman Hansen,Q922529,1992.0,20.0
+2012,M,Points race,endurance,False,gold,Cameron Meyer,Q182842,1988.0,24.0
+2012,M,Points race,endurance,False,silver,Ben Swift,Q545318,1987.0,25.0
+2012,M,Points race,endurance,False,bronze,Kenny De Ketele,Q1364721,1985.0,27.0
+2012,M,Scratch,endurance,False,gold,Ben Swift,Q545318,1987.0,25.0
+2012,M,Scratch,endurance,False,silver,Nolan Hoffman,Q1559118,1985.0,27.0
+2012,M,Scratch,endurance,False,bronze,Wim Stroetinga,Q1374746,1985.0,27.0
+2012,M,Sprint,sprint/power,False,gold,Grégory Baugé,Q553634,1985.0,27.0
+2012,M,Sprint,sprint/power,False,silver,Jason Kenny,Q460643,1988.0,24.0
+2012,M,Sprint,sprint/power,False,bronze,Chris Hoy,Q310383,1976.0,36.0
+2012,M,Team pursuit,endurance,True,gold,Ed Clancy,Q712919,1985.0,27.0
+2012,M,Team pursuit,endurance,True,gold,Steven Burke,Q1333054,1988.0,24.0
+2012,M,Team pursuit,endurance,True,gold,Peter Kennaugh,Q561361,1989.0,23.0
+2012,M,Team pursuit,endurance,True,gold,Geraint Thomas,Q356327,1986.0,26.0
+2012,M,Team pursuit,endurance,True,gold,Andy Tennant (cyclist),Q376572,1987.0,25.0
+2012,M,Team pursuit,endurance,True,silver,Glenn O'Shea,Q982430,1989.0,23.0
+2012,M,Team pursuit,endurance,True,silver,Jack Bobridge,Q515920,1989.0,23.0
+2012,M,Team pursuit,endurance,True,silver,Rohan Dennis,Q509227,1990.0,22.0
+2012,M,Team pursuit,endurance,True,silver,Michael Hepburn,Q925687,1991.0,21.0
+2012,M,Team pursuit,endurance,True,bronze,Aaron Gate,Q302046,1990.0,22.0
+2012,M,Team pursuit,endurance,True,bronze,Sam Bewley,Q934364,1987.0,25.0
+2012,M,Team pursuit,endurance,True,bronze,Westley Gough,Q1390399,1988.0,24.0
+2012,M,Team pursuit,endurance,True,bronze,Marc Ryan,Q642058,1982.0,30.0
+2012,M,Team sprint,sprint/power,True,gold,Shane Perkins,Q973797,1986.0,26.0
+2012,M,Team sprint,sprint/power,True,gold,Scott Sunderland (track cyclist),Q1884760,1988.0,24.0
+2012,M,Team sprint,sprint/power,True,gold,Matthew Glaetzer,Q984490,1992.0,20.0
+2012,M,Team sprint,sprint/power,True,silver,Grégory Baugé,Q553634,1985.0,27.0
+2012,M,Team sprint,sprint/power,True,silver,Kévin Sireau,Q926041,1987.0,25.0
+2012,M,Team sprint,sprint/power,True,silver,Michaël D'Almeida,Q1362407,1987.0,25.0
+2012,M,Team sprint,sprint/power,True,bronze,Sam Webster (cyclist),Q466249,1991.0,21.0
+2012,M,Team sprint,sprint/power,True,bronze,Edward Dawkins,Q963968,1989.0,23.0
+2012,M,Team sprint,sprint/power,True,bronze,Ethan Mitchell,Q466264,1991.0,21.0
+2013,F,500 m time trial,sprint/power,False,gold,Lee Wai Sze,Q455720,1987.0,26.0
+2013,F,500 m time trial,sprint/power,False,silver,Miriam Welte,Q65733,1986.0,27.0
+2013,F,500 m time trial,sprint/power,False,bronze,Becky James,Q449100,1991.0,22.0
+2013,F,Individual pursuit,endurance,False,gold,Sarah Hammer,Q290681,1983.0,30.0
+2013,F,Individual pursuit,endurance,False,silver,Amy Cure,Q481833,1992.0,21.0
+2013,F,Individual pursuit,endurance,False,bronze,Annette Edmondson,Q452890,1991.0,22.0
+2013,F,Keirin,sprint/power,False,gold,Becky James,Q449100,1991.0,22.0
+2013,F,Keirin,sprint/power,False,silver,Gong Jinjie,Q270404,1986.0,27.0
+2013,F,Keirin,sprint/power,False,bronze,Lisandra Guerra,Q456323,1987.0,26.0
+2013,F,Omnium,endurance,False,gold,Sarah Hammer,Q290681,1983.0,30.0
+2013,F,Omnium,endurance,False,silver,Laura Kenny,Q272598,1992.0,21.0
+2013,F,Omnium,endurance,False,bronze,Annette Edmondson,Q452890,1991.0,22.0
+2013,F,Points race,endurance,False,gold,Jarmila Machačová,Q436485,1986.0,27.0
+2013,F,Points race,endurance,False,silver,Sofía Arreola Navarro,Q6450346,1991.0,22.0
+2013,F,Points race,endurance,False,bronze,Giorgia Bronzini,Q270397,1983.0,30.0
+2013,F,Scratch,endurance,False,gold,Katarzyna Pawłowska,Q453468,1989.0,24.0
+2013,F,Scratch,endurance,False,silver,Sofía Arreola Navarro,Q6450346,1991.0,22.0
+2013,F,Scratch,endurance,False,bronze,Evgenia Romanyuta,Q512401,1988.0,25.0
+2013,F,Sprint,sprint/power,False,gold,Becky James,Q449100,1991.0,22.0
+2013,F,Sprint,sprint/power,False,silver,Kristina Vogel,Q263464,1990.0,23.0
+2013,F,Sprint,sprint/power,False,bronze,Lee Wai Sze,Q455720,1987.0,26.0
+2013,F,Team pursuit,endurance,True,gold,Dani King,Q290315,1990.0,23.0
+2013,F,Team pursuit,endurance,True,gold,Elinor Barker,Q1329543,1994.0,19.0
+2013,F,Team pursuit,endurance,True,gold,Laura Kenny,Q272598,1992.0,21.0
+2013,F,Team pursuit,endurance,True,silver,Melissa Hoskins,Q1919399,1991.0,22.0
+2013,F,Team pursuit,endurance,True,silver,Annette Edmondson,Q452890,1991.0,22.0
+2013,F,Team pursuit,endurance,True,silver,Amy Cure,Q481833,1992.0,21.0
+2013,F,Team pursuit,endurance,True,bronze,Laura Brown (cyclist),Q1807714,1986.0,27.0
+2013,F,Team pursuit,endurance,True,bronze,Gillian Carleton,Q438716,1989.0,24.0
+2013,F,Team pursuit,endurance,True,bronze,Jasmin Glaesser,Q438689,1992.0,21.0
+2013,F,Team sprint,sprint/power,True,gold,Kristina Vogel,Q263464,1990.0,23.0
+2013,F,Team sprint,sprint/power,True,gold,Miriam Welte,Q65733,1986.0,27.0
+2013,F,Team sprint,sprint/power,True,silver,Gong Jinjie,Q270404,1986.0,27.0
+2013,F,Team sprint,sprint/power,True,silver,Guo Shuang,Q258538,1986.0,27.0
+2013,F,Team sprint,sprint/power,True,bronze,Becky James,Q449100,1991.0,22.0
+2013,F,Team sprint,sprint/power,True,bronze,Victoria Williamson,Q5102813,1993.0,20.0
+2013,M,1 km time trial,sprint/power,False,gold,François Pervis,Q956151,1984.0,29.0
+2013,M,1 km time trial,sprint/power,False,silver,Simon van Velthooven,Q1359218,1988.0,25.0
+2013,M,1 km time trial,sprint/power,False,bronze,Joachim Eilers,Q99152,1990.0,23.0
+2013,M,Individual pursuit,endurance,False,gold,Michael Hepburn,Q925687,1991.0,22.0
+2013,M,Individual pursuit,endurance,False,silver,Martyn Irvine,Q1905837,1985.0,28.0
+2013,M,Individual pursuit,endurance,False,bronze,Stefan Küng,Q5158929,1993.0,20.0
+2013,M,Keirin,sprint/power,False,gold,Jason Kenny,Q460643,1988.0,25.0
+2013,M,Keirin,sprint/power,False,silver,Maximilian Levy,Q63547,1987.0,26.0
+2013,M,Keirin,sprint/power,False,bronze,Matthijs Büchli,Q1910474,1992.0,21.0
+2013,M,Madison,endurance,True,gold,Vivien Brisse,Q3332705,1988.0,25.0
+2013,M,Madison,endurance,True,gold,Morgan Kneisky,Q940634,1987.0,26.0
+2013,M,Madison,endurance,True,silver,David Muntaner,Q382701,1983.0,30.0
+2013,M,Madison,endurance,True,silver,Albert Torres (cyclist),Q548875,1990.0,23.0
+2013,M,Madison,endurance,True,bronze,Henning Bommel,Q118799,1983.0,30.0
+2013,M,Madison,endurance,True,bronze,Theo Reinhardt,Q1749835,1990.0,23.0
+2013,M,Omnium,endurance,False,gold,Aaron Gate,Q302046,1990.0,23.0
+2013,M,Omnium,endurance,False,silver,Lasse Norman Hansen,Q922529,1992.0,21.0
+2013,M,Omnium,endurance,False,bronze,Glenn O'Shea,Q982430,1989.0,24.0
+2013,M,Points race,endurance,False,gold,Simon Yates (cyclist),Q3328610,1992.0,21.0
+2013,M,Points race,endurance,False,silver,Eloy Teruel,Q749574,1982.0,31.0
+2013,M,Points race,endurance,False,bronze,Kirill Sveshnikov,Q3197360,1992.0,21.0
+2013,M,Scratch,endurance,False,gold,Martyn Irvine,Q1905837,1985.0,28.0
+2013,M,Scratch,endurance,False,silver,Andreas Müller (cyclist),Q499739,1979.0,34.0
+2013,M,Scratch,endurance,False,bronze,Luke Davison,Q1601806,1990.0,23.0
+2013,M,Sprint,sprint/power,False,gold,Stefan Bötticher,Q24361,1992.0,21.0
+2013,M,Sprint,sprint/power,False,silver,Denis Dmitriev,Q503489,1986.0,27.0
+2013,M,Sprint,sprint/power,False,bronze,François Pervis,Q956151,1984.0,29.0
+2013,M,Team pursuit,endurance,True,gold,Glenn O'Shea,Q982430,1989.0,24.0
+2013,M,Team pursuit,endurance,True,gold,Alex Edmondson,Q1737115,1993.0,20.0
+2013,M,Team pursuit,endurance,True,gold,Michael Hepburn,Q925687,1991.0,22.0
+2013,M,Team pursuit,endurance,True,gold,Alexander Morgan (cyclist),Q6336568,1994.0,19.0
+2013,M,Team pursuit,endurance,True,silver,Sam Harrison (cyclist),Q545242,1992.0,21.0
+2013,M,Team pursuit,endurance,True,silver,Steven Burke,Q1333054,1988.0,25.0
+2013,M,Team pursuit,endurance,True,silver,Ed Clancy,Q712919,1985.0,28.0
+2013,M,Team pursuit,endurance,True,silver,Andy Tennant (cyclist),Q376572,1987.0,26.0
+2013,M,Team pursuit,endurance,True,bronze,Lasse Norman Hansen,Q922529,1992.0,21.0
+2013,M,Team pursuit,endurance,True,bronze,Casper von Folsach,Q1048164,1993.0,20.0
+2013,M,Team pursuit,endurance,True,bronze,Mathias Møller,Q3275941,1994.0,19.0
+2013,M,Team pursuit,endurance,True,bronze,Rasmus Quaade,Q1291181,1990.0,23.0
+2013,M,Team sprint,sprint/power,True,gold,Maximilian Levy,Q63547,1987.0,26.0
+2013,M,Team sprint,sprint/power,True,gold,René Enders,Q62979,1987.0,26.0
+2013,M,Team sprint,sprint/power,True,gold,Stefan Bötticher,Q24361,1992.0,21.0
+2013,M,Team sprint,sprint/power,True,silver,Eddie Dawkins,Q963968,1989.0,24.0
+2013,M,Team sprint,sprint/power,True,silver,Ethan Mitchell,Q466264,1991.0,22.0
+2013,M,Team sprint,sprint/power,True,silver,Sam Webster (cyclist),Q466249,1991.0,22.0
+2013,M,Team sprint,sprint/power,True,bronze,Julien Palma,Q499534,1993.0,20.0
+2013,M,Team sprint,sprint/power,True,bronze,François Pervis,Q956151,1984.0,29.0
+2013,M,Team sprint,sprint/power,True,bronze,Michaël D'Almeida,Q1362407,1987.0,26.0
+2014,F,500 m time trial,sprint/power,False,gold,Miriam Welte,Q65733,1986.0,28.0
+2014,F,500 m time trial,sprint/power,False,silver,Anna Meares,Q270657,1983.0,31.0
+2014,F,500 m time trial,sprint/power,False,bronze,Anastasiia Voinova,Q487166,1993.0,21.0
+2014,F,Individual pursuit,endurance,False,gold,Joanna Rowsell Shand,Q272531,1988.0,26.0
+2014,F,Individual pursuit,endurance,False,silver,Sarah Hammer,Q290681,1983.0,31.0
+2014,F,Individual pursuit,endurance,False,bronze,Amy Cure,Q481833,1992.0,22.0
+2014,F,Keirin,sprint/power,False,gold,Kristina Vogel,Q263464,1990.0,24.0
+2014,F,Keirin,sprint/power,False,silver,Anna Meares,Q270657,1983.0,31.0
+2014,F,Keirin,sprint/power,False,bronze,Becky James,Q449100,1991.0,23.0
+2014,F,Omnium,endurance,False,gold,Sarah Hammer,Q290681,1983.0,31.0
+2014,F,Omnium,endurance,False,silver,Laura Kenny,Q272598,1992.0,22.0
+2014,F,Omnium,endurance,False,bronze,Annette Edmondson,Q452890,1991.0,23.0
+2014,F,Points race,endurance,False,gold,Amy Cure,Q481833,1992.0,22.0
+2014,F,Points race,endurance,False,silver,Stephanie Pohl (cyclist),Q2344233,1987.0,27.0
+2014,F,Points race,endurance,False,bronze,Jasmin Glaesser,Q438689,1992.0,22.0
+2014,F,Scratch,endurance,False,gold,Kelly Druyts,Q511804,1989.0,25.0
+2014,F,Scratch,endurance,False,silver,Katarzyna Pawłowska,Q453468,1989.0,25.0
+2014,F,Scratch,endurance,False,bronze,Evgenia Romanyuta,Q512401,1988.0,26.0
+2014,F,Sprint,sprint/power,False,gold,Kristina Vogel,Q263464,1990.0,24.0
+2014,F,Sprint,sprint/power,False,silver,Zhong Tianshi,Q6578591,1991.0,23.0
+2014,F,Sprint,sprint/power,False,bronze,Lin Junhong,Q3190032,1990.0,24.0
+2014,F,Team pursuit,endurance,True,gold,Laura Kenny,Q272598,1992.0,22.0
+2014,F,Team pursuit,endurance,True,gold,Katie Archibald,Q15623158,1994.0,20.0
+2014,F,Team pursuit,endurance,True,gold,Elinor Barker,Q1329543,1994.0,20.0
+2014,F,Team pursuit,endurance,True,gold,Joanna Rowsell Shand,Q272531,1988.0,26.0
+2014,F,Team pursuit,endurance,True,silver,Jasmin Glaesser,Q438689,1992.0,22.0
+2014,F,Team pursuit,endurance,True,silver,Allison Beveridge,Q15901097,1993.0,21.0
+2014,F,Team pursuit,endurance,True,silver,Stephanie Roorda,Q2344248,1986.0,28.0
+2014,F,Team pursuit,endurance,True,silver,Laura Brown (cyclist),Q1807714,1986.0,28.0
+2014,F,Team pursuit,endurance,True,bronze,Annette Edmondson,Q452890,1991.0,23.0
+2014,F,Team pursuit,endurance,True,bronze,Melissa Hoskins,Q1919399,1991.0,23.0
+2014,F,Team pursuit,endurance,True,bronze,Isabella King,Q1673599,1992.0,22.0
+2014,F,Team pursuit,endurance,True,bronze,Amy Cure,Q481833,1992.0,22.0
+2014,F,Team sprint,sprint/power,True,gold,Kristina Vogel,Q263464,1990.0,24.0
+2014,F,Team sprint,sprint/power,True,gold,Miriam Welte,Q65733,1986.0,28.0
+2014,F,Team sprint,sprint/power,True,silver,Lin Junhong,Q3190032,1990.0,24.0
+2014,F,Team sprint,sprint/power,True,silver,Zhong Tianshi,Q6578591,1991.0,23.0
+2014,F,Team sprint,sprint/power,True,bronze,Becky James,Q449100,1991.0,23.0
+2014,F,Team sprint,sprint/power,True,bronze,Jessica Varnish,Q436508,1990.0,24.0
+2014,M,1 km time trial,sprint/power,False,gold,François Pervis,Q956151,1984.0,30.0
+2014,M,1 km time trial,sprint/power,False,silver,Joachim Eilers,Q99152,1990.0,24.0
+2014,M,1 km time trial,sprint/power,False,bronze,Simon van Velthooven,Q1359218,1988.0,26.0
+2014,M,Individual pursuit,endurance,False,gold,Alex Edmondson,Q1737115,1993.0,21.0
+2014,M,Individual pursuit,endurance,False,silver,Stefan Küng,Q5158929,1993.0,21.0
+2014,M,Individual pursuit,endurance,False,bronze,Marc Ryan,Q642058,1982.0,32.0
+2014,M,Keirin,sprint/power,False,gold,François Pervis,Q956151,1984.0,30.0
+2014,M,Keirin,sprint/power,False,silver,Fabián Puerta,Q1390647,1991.0,23.0
+2014,M,Keirin,sprint/power,False,bronze,Matthijs Büchli,Q1910474,1992.0,22.0
+2014,M,Madison,endurance,True,gold,David Muntaner,Q382701,1983.0,31.0
+2014,M,Madison,endurance,True,gold,Albert Torres (cyclist),Q548875,1990.0,24.0
+2014,M,Madison,endurance,True,silver,Martin Bláha,Q1903470,1977.0,37.0
+2014,M,Madison,endurance,True,silver,Vojtěch Hačecký,Q2530587,1987.0,27.0
+2014,M,Madison,endurance,True,bronze,Stefan Küng,Q5158929,1993.0,21.0
+2014,M,Madison,endurance,True,bronze,Théry Schir,Q15850878,1993.0,21.0
+2014,M,Omnium,endurance,False,gold,Thomas Boudat,Q3524931,1994.0,20.0
+2014,M,Omnium,endurance,False,silver,Tim Veldt,Q961839,1984.0,30.0
+2014,M,Omnium,endurance,False,bronze,"Viktor Manakov (cyclist, born 1992)",Q3558314,1992.0,22.0
+2014,M,Points race,endurance,False,gold,Edwin Ávila,Q1295118,1989.0,25.0
+2014,M,Points race,endurance,False,silver,Thomas Scully (cyclist),Q2427238,1990.0,24.0
+2014,M,Points race,endurance,False,bronze,Eloy Teruel,Q749574,1982.0,32.0
+2014,M,Scratch,endurance,False,gold,Ivan Kovalev (cyclist),Q330105,1986.0,28.0
+2014,M,Scratch,endurance,False,silver,Martyn Irvine,Q1905837,1985.0,29.0
+2014,M,Scratch,endurance,False,bronze,Cheung King Lok,Q13743574,1991.0,23.0
+2014,M,Sprint,sprint/power,False,gold,François Pervis,Q956151,1984.0,30.0
+2014,M,Sprint,sprint/power,False,silver,Stefan Bötticher,Q24361,1992.0,22.0
+2014,M,Sprint,sprint/power,False,bronze,Denis Dmitriev,Q503489,1986.0,28.0
+2014,M,Team pursuit,endurance,True,gold,Glenn O'Shea,Q982430,1989.0,25.0
+2014,M,Team pursuit,endurance,True,gold,Alex Edmondson,Q1737115,1993.0,21.0
+2014,M,Team pursuit,endurance,True,gold,Luke Davison,Q1601806,1990.0,24.0
+2014,M,Team pursuit,endurance,True,gold,Mitchell Mulhern,Q15889660,1991.0,23.0
+2014,M,Team pursuit,endurance,True,gold,Miles Scotson,Q18402408,1994.0,20.0
+2014,M,Team pursuit,endurance,True,silver,Lasse Norman Hansen,Q922529,1992.0,22.0
+2014,M,Team pursuit,endurance,True,silver,Casper von Folsach,Q1048164,1993.0,21.0
+2014,M,Team pursuit,endurance,True,silver,Alex Rasmussen,Q462867,1984.0,30.0
+2014,M,Team pursuit,endurance,True,silver,Rasmus Quaade,Q1291181,1990.0,24.0
+2014,M,Team pursuit,endurance,True,bronze,Aaron Gate,Q302046,1990.0,24.0
+2014,M,Team pursuit,endurance,True,bronze,Pieter Bulling,Q16587866,1993.0,21.0
+2014,M,Team pursuit,endurance,True,bronze,Dylan Kennett,Q15806907,1994.0,20.0
+2014,M,Team pursuit,endurance,True,bronze,Marc Ryan,Q642058,1982.0,32.0
+2014,M,Team sprint,sprint/power,True,gold,Eddie Dawkins,Q963968,1989.0,25.0
+2014,M,Team sprint,sprint/power,True,gold,Ethan Mitchell,Q466264,1991.0,23.0
+2014,M,Team sprint,sprint/power,True,gold,Sam Webster (cyclist),Q466249,1991.0,23.0
+2014,M,Team sprint,sprint/power,True,silver,René Enders,Q62979,1987.0,27.0
+2014,M,Team sprint,sprint/power,True,silver,Robert Förstemann,Q65737,1986.0,28.0
+2014,M,Team sprint,sprint/power,True,silver,Maximilian Levy,Q63547,1987.0,27.0
+2014,M,Team sprint,sprint/power,True,bronze,Grégory Baugé,Q553634,1985.0,29.0
+2014,M,Team sprint,sprint/power,True,bronze,Kévin Sireau,Q926041,1987.0,27.0
+2014,M,Team sprint,sprint/power,True,bronze,Michaël D'Almeida,Q1362407,1987.0,27.0
+2015,F,500 m time trial,sprint/power,False,gold,Anastasia Voinova,Q487166,1993.0,22.0
+2015,F,500 m time trial,sprint/power,False,silver,Anna Meares,Q270657,1983.0,32.0
+2015,F,500 m time trial,sprint/power,False,bronze,Miriam Welte,Q65733,1986.0,29.0
+2015,F,Individual pursuit,endurance,False,gold,Rebecca Wiasak,Q15841871,1984.0,31.0
+2015,F,Individual pursuit,endurance,False,silver,Jennifer Valente,Q16508836,1994.0,21.0
+2015,F,Individual pursuit,endurance,False,bronze,Amy Cure,Q481833,1992.0,23.0
+2015,F,Keirin,sprint/power,False,gold,Anna Meares,Q270657,1983.0,32.0
+2015,F,Keirin,sprint/power,False,silver,Shanne Braspennincx,Q15103958,1991.0,24.0
+2015,F,Keirin,sprint/power,False,bronze,Lisandra Guerra,Q456323,1987.0,28.0
+2015,F,Omnium,endurance,False,gold,Annette Edmondson,Q452890,1991.0,24.0
+2015,F,Omnium,endurance,False,silver,Laura Kenny,Q272598,1992.0,23.0
+2015,F,Omnium,endurance,False,bronze,Kirsten Wild,Q268156,1982.0,33.0
+2015,F,Points race,endurance,False,gold,Stephanie Pohl (cyclist),Q2344233,1987.0,28.0
+2015,F,Points race,endurance,False,silver,Minami Uwano,Q11360250,1991.0,24.0
+2015,F,Points race,endurance,False,bronze,Kimberly Geist,Q19359030,1987.0,28.0
+2015,F,Scratch,endurance,False,gold,Kirsten Wild,Q268156,1982.0,33.0
+2015,F,Scratch,endurance,False,silver,Amy Cure,Q481833,1992.0,23.0
+2015,F,Scratch,endurance,False,bronze,Allison Beveridge,Q15901097,1993.0,22.0
+2015,F,Sprint,sprint/power,False,gold,Kristina Vogel,Q263464,1990.0,25.0
+2015,F,Sprint,sprint/power,False,silver,Elis Ligtlee,Q15103956,1994.0,21.0
+2015,F,Sprint,sprint/power,False,bronze,Zhong Tianshi,Q6578591,1991.0,24.0
+2015,F,Team pursuit,endurance,True,gold,Melissa Hoskins,Q1919399,1991.0,24.0
+2015,F,Team pursuit,endurance,True,gold,Annette Edmondson,Q452890,1991.0,24.0
+2015,F,Team pursuit,endurance,True,gold,Ashlee Ankudinoff,Q433843,1990.0,25.0
+2015,F,Team pursuit,endurance,True,gold,Amy Cure,Q481833,1992.0,23.0
+2015,F,Team pursuit,endurance,True,silver,Katie Archibald,Q15623158,1994.0,21.0
+2015,F,Team pursuit,endurance,True,silver,Laura Kenny,Q272598,1992.0,23.0
+2015,F,Team pursuit,endurance,True,silver,Elinor Barker,Q1329543,1994.0,21.0
+2015,F,Team pursuit,endurance,True,silver,Joanna Rowsell Shand,Q272531,1988.0,27.0
+2015,F,Team pursuit,endurance,True,bronze,Jasmin Glaesser,Q438689,1992.0,23.0
+2015,F,Team pursuit,endurance,True,bronze,Allison Beveridge,Q15901097,1993.0,22.0
+2015,F,Team pursuit,endurance,True,bronze,Kirsti Lay,Q19364849,1988.0,27.0
+2015,F,Team pursuit,endurance,True,bronze,Stephanie Roorda,Q2344248,1986.0,29.0
+2015,F,Team sprint,sprint/power,True,gold,Gong Jinjie,Q270404,1986.0,29.0
+2015,F,Team sprint,sprint/power,True,gold,Zhong Tianshi,Q6578591,1991.0,24.0
+2015,F,Team sprint,sprint/power,True,silver,Daria Shmeleva,Q1166088,1994.0,21.0
+2015,F,Team sprint,sprint/power,True,silver,Anastasia Voinova,Q487166,1993.0,22.0
+2015,F,Team sprint,sprint/power,True,bronze,Kaarle McCulloch,Q441157,1988.0,27.0
+2015,F,Team sprint,sprint/power,True,bronze,Anna Meares,Q270657,1983.0,32.0
+2015,M,1 km time trial,sprint/power,False,gold,François Pervis,Q956151,1984.0,31.0
+2015,M,1 km time trial,sprint/power,False,silver,Joachim Eilers,Q99152,1990.0,25.0
+2015,M,1 km time trial,sprint/power,False,bronze,Matt Archibald,Q17465617,1986.0,29.0
+2015,M,Individual pursuit,endurance,False,gold,Stefan Küng,Q5158929,1993.0,22.0
+2015,M,Individual pursuit,endurance,False,silver,Jack Bobridge,Q515920,1989.0,26.0
+2015,M,Individual pursuit,endurance,False,bronze,Julien Morice,Q3189599,1991.0,24.0
+2015,M,Keirin,sprint/power,False,gold,François Pervis,Q956151,1984.0,31.0
+2015,M,Keirin,sprint/power,False,silver,Eddie Dawkins,Q963968,1989.0,26.0
+2015,M,Keirin,sprint/power,False,bronze,Azizulhasni Awang,Q793910,1988.0,27.0
+2015,M,Madison,endurance,True,gold,Morgan Kneisky,Q940634,1987.0,28.0
+2015,M,Madison,endurance,True,gold,Bryan Coquard,Q994991,1992.0,23.0
+2015,M,Madison,endurance,True,silver,Liam Bertazzo,Q15616930,1992.0,23.0
+2015,M,Madison,endurance,True,silver,Elia Viviani,Q931556,1989.0,26.0
+2015,M,Madison,endurance,True,bronze,Jasper De Buyst,Q2947318,1993.0,22.0
+2015,M,Madison,endurance,True,bronze,Otto Vergaerde,Q15991766,1994.0,21.0
+2015,M,Omnium,endurance,False,gold,Fernando Gaviria,Q16889614,1994.0,21.0
+2015,M,Omnium,endurance,False,silver,Glenn O'Shea,Q982430,1989.0,26.0
+2015,M,Omnium,endurance,False,bronze,Elia Viviani,Q931556,1989.0,26.0
+2015,M,Points race,endurance,False,gold,Artur Ershov,Q714476,1990.0,25.0
+2015,M,Points race,endurance,False,silver,Eloy Teruel,Q749574,1982.0,33.0
+2015,M,Points race,endurance,False,bronze,Maximilian Beyer,Q18384906,1993.0,22.0
+2015,M,Scratch,endurance,False,gold,Lucas Liss,Q1363962,1992.0,23.0
+2015,M,Scratch,endurance,False,silver,Albert Torres (cyclist),Q548875,1990.0,25.0
+2015,M,Scratch,endurance,False,bronze,Bobby Lea,Q164022,1983.0,32.0
+2015,M,Sprint,sprint/power,False,gold,Grégory Baugé,Q553634,1985.0,30.0
+2015,M,Sprint,sprint/power,False,silver,Denis Dmitriev,Q503489,1986.0,29.0
+2015,M,Sprint,sprint/power,False,bronze,Quentin Lafargue,Q2122773,1990.0,25.0
+2015,M,Team pursuit,endurance,True,gold,Dylan Kennett,Q15806907,1994.0,21.0
+2015,M,Team pursuit,endurance,True,gold,Alex Frame,Q1512234,1993.0,22.0
+2015,M,Team pursuit,endurance,True,gold,Marc Ryan,Q642058,1982.0,33.0
+2015,M,Team pursuit,endurance,True,gold,Pieter Bulling,Q16587866,1993.0,22.0
+2015,M,Team pursuit,endurance,True,silver,Ed Clancy,Q712919,1985.0,30.0
+2015,M,Team pursuit,endurance,True,silver,Steven Burke,Q1333054,1988.0,27.0
+2015,M,Team pursuit,endurance,True,silver,Owain Doull,Q15285212,1993.0,22.0
+2015,M,Team pursuit,endurance,True,silver,Andy Tennant (cyclist),Q376572,1987.0,28.0
+2015,M,Team pursuit,endurance,True,bronze,Mitchell Mulhern,Q15889660,1991.0,24.0
+2015,M,Team pursuit,endurance,True,bronze,Miles Scotson,Q18402408,1994.0,21.0
+2015,M,Team pursuit,endurance,True,bronze,Jack Bobridge,Q515920,1989.0,26.0
+2015,M,Team pursuit,endurance,True,bronze,Alexander Edmondson,Q1737115,1993.0,22.0
+2015,M,Team sprint,sprint/power,True,gold,Grégory Baugé,Q553634,1985.0,30.0
+2015,M,Team sprint,sprint/power,True,gold,Michaël D'Almeida,Q1362407,1987.0,28.0
+2015,M,Team sprint,sprint/power,True,gold,Kévin Sireau,Q926041,1987.0,28.0
+2015,M,Team sprint,sprint/power,True,silver,Ethan Mitchell,Q466264,1991.0,24.0
+2015,M,Team sprint,sprint/power,True,silver,Sam Webster (cyclist),Q466249,1991.0,24.0
+2015,M,Team sprint,sprint/power,True,silver,Eddie Dawkins,Q963968,1989.0,26.0
+2015,M,Team sprint,sprint/power,True,bronze,Joachim Eilers,Q99152,1990.0,25.0
+2015,M,Team sprint,sprint/power,True,bronze,René Enders,Q62979,1987.0,28.0
+2015,M,Team sprint,sprint/power,True,bronze,Robert Förstemann,Q65737,1986.0,29.0
+2016,F,500 m time trial,sprint/power,False,gold,Anastasia Voynova,Q487166,1993.0,23.0
+2016,F,500 m time trial,sprint/power,False,silver,Lee Wai Sze,Q455720,1987.0,29.0
+2016,F,500 m time trial,sprint/power,False,bronze,Elis Ligtlee,Q15103956,1994.0,22.0
+2016,F,Individual pursuit,endurance,False,gold,Rebecca Wiasak,Q15841871,1984.0,32.0
+2016,F,Individual pursuit,endurance,False,silver,Małgorzata Wojtyra,Q439724,1989.0,27.0
+2016,F,Individual pursuit,endurance,False,bronze,Annie Foreman-Mackey,Q23007731,1991.0,25.0
+2016,F,Keirin,sprint/power,False,gold,Kristina Vogel,Q263464,1990.0,26.0
+2016,F,Keirin,sprint/power,False,silver,Anna Meares,Q270657,1983.0,33.0
+2016,F,Keirin,sprint/power,False,bronze,Becky James,Q449100,1991.0,25.0
+2016,F,Omnium,endurance,False,gold,Laura Kenny,Q272598,1992.0,24.0
+2016,F,Omnium,endurance,False,silver,Laurie Berthon,Q3219641,1991.0,25.0
+2016,F,Omnium,endurance,False,bronze,Sarah Hammer,Q290681,1983.0,33.0
+2016,F,Points race,endurance,False,gold,Katarzyna Pawłowska,Q453468,1989.0,27.0
+2016,F,Points race,endurance,False,silver,Jasmin Glaesser,Q438689,1992.0,24.0
+2016,F,Points race,endurance,False,bronze,Arlenis Sierra,Q19518890,1992.0,24.0
+2016,F,Scratch,endurance,False,gold,Laura Kenny,Q272598,1992.0,24.0
+2016,F,Scratch,endurance,False,silver,Kirsten Wild,Q268156,1982.0,34.0
+2016,F,Scratch,endurance,False,bronze,Stephanie Roorda,Q2344248,1986.0,30.0
+2016,F,Sprint,sprint/power,False,gold,Zhong Tianshi,Q6578591,1991.0,25.0
+2016,F,Sprint,sprint/power,False,silver,Lin Junhong,Q3190032,1990.0,26.0
+2016,F,Sprint,sprint/power,False,bronze,Kristina Vogel,Q263464,1990.0,26.0
+2016,F,Team pursuit,endurance,True,gold,Sarah Hammer,Q290681,1983.0,33.0
+2016,F,Team pursuit,endurance,True,gold,Kelly Catlin,Q23049777,1995.0,21.0
+2016,F,Team pursuit,endurance,True,gold,Chloé Dygert,Q23007713,1997.0,19.0
+2016,F,Team pursuit,endurance,True,gold,Jennifer Valente,Q16508836,1994.0,22.0
+2016,F,Team pursuit,endurance,True,silver,Jasmin Glaesser,Q438689,1992.0,24.0
+2016,F,Team pursuit,endurance,True,silver,Kirsti Lay,Q19364849,1988.0,28.0
+2016,F,Team pursuit,endurance,True,silver,Georgia Simmerling,Q457046,1989.0,27.0
+2016,F,Team pursuit,endurance,True,silver,Allison Beveridge,Q15901097,1993.0,23.0
+2016,F,Team pursuit,endurance,True,bronze,Joanna Rowsell Shand,Q272531,1988.0,28.0
+2016,F,Team pursuit,endurance,True,bronze,Laura Kenny,Q272598,1992.0,24.0
+2016,F,Team pursuit,endurance,True,bronze,Elinor Barker,Q1329543,1994.0,22.0
+2016,F,Team pursuit,endurance,True,bronze,Ciara Horne,Q5119121,1989.0,27.0
+2016,F,Team sprint,sprint/power,True,gold,Daria Shmeleva,Q1166088,1994.0,22.0
+2016,F,Team sprint,sprint/power,True,gold,Anastasia Voynova,Q487166,1993.0,23.0
+2016,F,Team sprint,sprint/power,True,silver,Zhong Tianshi,Q6578591,1991.0,25.0
+2016,F,Team sprint,sprint/power,True,silver,Gong Jinjie,Q270404,1986.0,30.0
+2016,F,Team sprint,sprint/power,True,bronze,Miriam Welte,Q65733,1986.0,30.0
+2016,F,Team sprint,sprint/power,True,bronze,Kristina Vogel,Q263464,1990.0,26.0
+2016,M,1 km time trial,sprint/power,False,gold,Joachim Eilers,Q99152,1990.0,26.0
+2016,M,1 km time trial,sprint/power,False,silver,Theo Bos,Q460903,1983.0,33.0
+2016,M,1 km time trial,sprint/power,False,bronze,Quentin Lafargue,Q2122773,1990.0,26.0
+2016,M,Individual pursuit,endurance,False,gold,Filippo Ganna,Q20971580,1996.0,20.0
+2016,M,Individual pursuit,endurance,False,silver,Domenic Weinstein,Q1237027,1994.0,22.0
+2016,M,Individual pursuit,endurance,False,bronze,Andy Tennant (cyclist),Q376572,1987.0,29.0
+2016,M,Keirin,sprint/power,False,gold,Joachim Eilers,Q99152,1990.0,26.0
+2016,M,Keirin,sprint/power,False,silver,Eddie Dawkins,Q963968,1989.0,27.0
+2016,M,Keirin,sprint/power,False,bronze,Azizulhasni Awang,Q793910,1988.0,28.0
+2016,M,Madison,endurance,True,gold,Bradley Wiggins,Q193876,1980.0,36.0
+2016,M,Madison,endurance,True,gold,Mark Cavendish,Q207713,1985.0,31.0
+2016,M,Madison,endurance,True,silver,Morgan Kneisky,Q940634,1987.0,29.0
+2016,M,Madison,endurance,True,silver,Benjamin Thomas (cyclist),Q18342129,1995.0,21.0
+2016,M,Madison,endurance,True,bronze,Sebastián Mora,Q476533,1988.0,28.0
+2016,M,Madison,endurance,True,bronze,Albert Torres (cyclist),Q548875,1990.0,26.0
+2016,M,Omnium,endurance,False,gold,Fernando Gaviria,Q16889614,1994.0,22.0
+2016,M,Omnium,endurance,False,silver,Roger Kluge,Q60822,1986.0,30.0
+2016,M,Omnium,endurance,False,bronze,Glenn O'Shea,Q982430,1989.0,27.0
+2016,M,Points race,endurance,False,gold,Jonathan Dibben,Q16508796,1994.0,22.0
+2016,M,Points race,endurance,False,silver,Andreas Graf,Q497561,1985.0,31.0
+2016,M,Points race,endurance,False,bronze,Kenny de Ketele,Q1364721,1985.0,31.0
+2016,M,Scratch,endurance,False,gold,Sebastián Mora,Q476533,1988.0,28.0
+2016,M,Scratch,endurance,False,silver,Ignacio Prado,Q16643125,1993.0,23.0
+2016,M,Scratch,endurance,False,bronze,Claudio Imhof,Q1098038,1990.0,26.0
+2016,M,Sprint,sprint/power,False,gold,Jason Kenny,Q460643,1988.0,28.0
+2016,M,Sprint,sprint/power,False,silver,Matthew Glaetzer,Q984490,1992.0,24.0
+2016,M,Sprint,sprint/power,False,bronze,Denis Dmitriev,Q503489,1986.0,30.0
+2016,M,Team pursuit,endurance,True,gold,Miles Scotson,Q18402408,1994.0,22.0
+2016,M,Team pursuit,endurance,True,gold,Alexander Porter (cyclist),Q22923032,1996.0,20.0
+2016,M,Team pursuit,endurance,True,gold,Luke Davison,Q1601806,1990.0,26.0
+2016,M,Team pursuit,endurance,True,gold,Sam Welsford,Q22917783,1996.0,20.0
+2016,M,Team pursuit,endurance,True,gold,Michael Hepburn,Q925687,1991.0,25.0
+2016,M,Team pursuit,endurance,True,gold,Callum Scotson,Q18402440,1996.0,20.0
+2016,M,Team pursuit,endurance,True,silver,Steven Burke,Q1333054,1988.0,28.0
+2016,M,Team pursuit,endurance,True,silver,Andy Tennant (cyclist),Q376572,1987.0,29.0
+2016,M,Team pursuit,endurance,True,silver,Jonathan Dibben,Q16508796,1994.0,22.0
+2016,M,Team pursuit,endurance,True,silver,Ed Clancy,Q712919,1985.0,31.0
+2016,M,Team pursuit,endurance,True,silver,Owain Doull,Q15285212,1993.0,23.0
+2016,M,Team pursuit,endurance,True,silver,Bradley Wiggins,Q193876,1980.0,36.0
+2016,M,Team pursuit,endurance,True,bronze,Lasse Norman Hansen,Q922529,1992.0,24.0
+2016,M,Team pursuit,endurance,True,bronze,Niklas Larsen,Q23008003,1997.0,19.0
+2016,M,Team pursuit,endurance,True,bronze,Frederik Madsen,Q23008098,1998.0,18.0
+2016,M,Team pursuit,endurance,True,bronze,Rasmus Quaade,Q1291181,1990.0,26.0
+2016,M,Team pursuit,endurance,True,bronze,Casper von Folsach,Q1048164,1993.0,23.0
+2016,M,Team sprint,sprint/power,True,gold,Ethan Mitchell,Q466264,1991.0,25.0
+2016,M,Team sprint,sprint/power,True,gold,Sam Webster (cyclist),Q466249,1991.0,25.0
+2016,M,Team sprint,sprint/power,True,gold,Eddie Dawkins,Q963968,1989.0,27.0
+2016,M,Team sprint,sprint/power,True,silver,Nils van 't Hoenderdaal,Q21283253,1993.0,23.0
+2016,M,Team sprint,sprint/power,True,silver,Jeffrey Hoogland,Q15907021,1993.0,23.0
+2016,M,Team sprint,sprint/power,True,silver,Matthijs Büchli,Q1910474,1992.0,24.0
+2016,M,Team sprint,sprint/power,True,silver,Hugo Haak,Q2720778,1991.0,25.0
+2016,M,Team sprint,sprint/power,True,bronze,René Enders,Q62979,1987.0,29.0
+2016,M,Team sprint,sprint/power,True,bronze,Max Niederlag,Q1913144,1993.0,23.0
+2016,M,Team sprint,sprint/power,True,bronze,Joachim Eilers,Q99152,1990.0,26.0
+2017,F,500 m time trial,sprint/power,False,gold,Daria Shmeleva,Q1166088,1994.0,23.0
+2017,F,500 m time trial,sprint/power,False,silver,Miriam Welte,Q65733,1986.0,31.0
+2017,F,500 m time trial,sprint/power,False,bronze,Anastasia Voynova,Q487166,1993.0,24.0
+2017,F,Individual pursuit,endurance,False,gold,Chloé Dygert,Q23007713,1997.0,20.0
+2017,F,Individual pursuit,endurance,False,silver,Ashlee Ankudinoff,Q433843,1990.0,27.0
+2017,F,Individual pursuit,endurance,False,bronze,Kelly Catlin,Q23049777,1995.0,22.0
+2017,F,Keirin,sprint/power,False,gold,Kristina Vogel,Q263464,1990.0,27.0
+2017,F,Keirin,sprint/power,False,silver,Martha Bayona,Q19560051,1995.0,22.0
+2017,F,Keirin,sprint/power,False,bronze,Nicky Degrendele,Q19757539,1996.0,21.0
+2017,F,Madison,endurance,True,gold,Lotte Kopecky,Q18126401,1995.0,22.0
+2017,F,Madison,endurance,True,gold,Jolien D'Hoore,Q440790,1990.0,27.0
+2017,F,Madison,endurance,True,silver,Elinor Barker,Q1329543,1994.0,23.0
+2017,F,Madison,endurance,True,silver,Emily Nelson,Q22957624,1996.0,21.0
+2017,F,Madison,endurance,True,bronze,Amy Cure,Q481833,1992.0,25.0
+2017,F,Madison,endurance,True,bronze,Alexandra Manly,Q19661998,1996.0,21.0
+2017,F,Omnium,endurance,False,gold,Katie Archibald,Q15623158,1994.0,23.0
+2017,F,Omnium,endurance,False,silver,Kirsten Wild,Q268156,1982.0,35.0
+2017,F,Omnium,endurance,False,bronze,Amy Cure,Q481833,1992.0,25.0
+2017,F,Points race,endurance,False,gold,Elinor Barker,Q1329543,1994.0,23.0
+2017,F,Points race,endurance,False,silver,Sarah Hammer,Q290681,1983.0,34.0
+2017,F,Points race,endurance,False,bronze,Kirsten Wild,Q268156,1982.0,35.0
+2017,F,Scratch,endurance,False,gold,Rachele Barbieri,Q25935434,1997.0,20.0
+2017,F,Scratch,endurance,False,silver,Elinor Barker,Q1329543,1994.0,23.0
+2017,F,Scratch,endurance,False,bronze,Jolien D'Hoore,Q440790,1990.0,27.0
+2017,F,Sprint,sprint/power,False,gold,Kristina Vogel,Q263464,1990.0,27.0
+2017,F,Sprint,sprint/power,False,silver,Stephanie Morton,Q7608347,1990.0,27.0
+2017,F,Sprint,sprint/power,False,bronze,Lee Wai Sze,Q455720,1987.0,30.0
+2017,F,Team pursuit,endurance,True,gold,Kelly Catlin,Q23049777,1995.0,22.0
+2017,F,Team pursuit,endurance,True,gold,Chloé Dygert,Q23007713,1997.0,20.0
+2017,F,Team pursuit,endurance,True,gold,Kimberly Geist,Q19359030,1987.0,30.0
+2017,F,Team pursuit,endurance,True,gold,Jennifer Valente,Q16508836,1994.0,23.0
+2017,F,Team pursuit,endurance,True,silver,Amy Cure,Q481833,1992.0,25.0
+2017,F,Team pursuit,endurance,True,silver,Ashlee Ankudinoff,Q433843,1990.0,27.0
+2017,F,Team pursuit,endurance,True,silver,Alexandra Manly,Q19661998,1996.0,21.0
+2017,F,Team pursuit,endurance,True,silver,Rebecca Wiasak,Q15841871,1984.0,33.0
+2017,F,Team pursuit,endurance,True,bronze,Racquel Sheath,Q19577823,1994.0,23.0
+2017,F,Team pursuit,endurance,True,bronze,Rushlee Buchanan,Q1395977,1988.0,29.0
+2017,F,Team pursuit,endurance,True,bronze,Kirstie James,Q29387057,1989.0,28.0
+2017,F,Team pursuit,endurance,True,bronze,Jaime Nielsen,Q517428,1985.0,32.0
+2017,F,Team pursuit,endurance,True,bronze,Michaela Drummond,Q29363993,1998.0,19.0
+2017,F,Team sprint,sprint/power,True,gold,Daria Shmeleva,Q1166088,1994.0,23.0
+2017,F,Team sprint,sprint/power,True,gold,Anastasia Voynova,Q487166,1993.0,24.0
+2017,F,Team sprint,sprint/power,True,silver,Stephanie Morton,Q7608347,1990.0,27.0
+2017,F,Team sprint,sprint/power,True,silver,Kaarle McCulloch,Q441157,1988.0,29.0
+2017,F,Team sprint,sprint/power,True,bronze,Miriam Welte,Q65733,1986.0,31.0
+2017,F,Team sprint,sprint/power,True,bronze,Kristina Vogel,Q263464,1990.0,27.0
+2017,M,1 km time trial,sprint/power,False,gold,François Pervis,Q956151,1984.0,33.0
+2017,M,1 km time trial,sprint/power,False,silver,Tomáš Bábek,Q16197839,1987.0,30.0
+2017,M,1 km time trial,sprint/power,False,silver,Quentin Lafargue,Q2122773,1990.0,27.0
+2017,M,Individual pursuit,endurance,False,gold,Jordan Kerby,Q13223473,1992.0,25.0
+2017,M,Individual pursuit,endurance,False,silver,Filippo Ganna,Q20971580,1996.0,21.0
+2017,M,Individual pursuit,endurance,False,bronze,Kelland O'Brien,Q29364265,1998.0,19.0
+2017,M,Keirin,sprint/power,False,gold,Azizulhasni Awang,Q793910,1988.0,29.0
+2017,M,Keirin,sprint/power,False,silver,Fabián Puerta,Q1390647,1991.0,26.0
+2017,M,Keirin,sprint/power,False,bronze,Tomáš Bábek,Q16197839,1987.0,30.0
+2017,M,Madison,endurance,True,gold,Morgan Kneisky,Q940634,1987.0,30.0
+2017,M,Madison,endurance,True,gold,Benjamin Thomas (cyclist),Q18342129,1995.0,22.0
+2017,M,Madison,endurance,True,silver,Cameron Meyer,Q182842,1988.0,29.0
+2017,M,Madison,endurance,True,silver,Callum Scotson,Q18402440,1996.0,21.0
+2017,M,Madison,endurance,True,bronze,Moreno De Pauw,Q1947547,1991.0,26.0
+2017,M,Madison,endurance,True,bronze,Kenny De Ketele,Q1364721,1985.0,32.0
+2017,M,Omnium,endurance,False,gold,Benjamin Thomas (cyclist),Q18342129,1995.0,22.0
+2017,M,Omnium,endurance,False,silver,Aaron Gate,Q302046,1990.0,27.0
+2017,M,Omnium,endurance,False,bronze,Albert Torres (cyclist),Q548875,1990.0,27.0
+2017,M,Points race,endurance,False,gold,Cameron Meyer,Q182842,1988.0,29.0
+2017,M,Points race,endurance,False,silver,Kenny De Ketele,Q1364721,1985.0,32.0
+2017,M,Points race,endurance,False,bronze,Wojciech Pszczolarski,Q19518385,1991.0,26.0
+2017,M,Scratch,endurance,False,gold,Adrian Tekliński,Q21285599,1989.0,28.0
+2017,M,Scratch,endurance,False,silver,Lucas Liss,Q1363962,1992.0,25.0
+2017,M,Scratch,endurance,False,bronze,Christopher Latham,Q20672163,1994.0,23.0
+2017,M,Sprint,sprint/power,False,gold,Denis Dmitriev,Q503489,1986.0,31.0
+2017,M,Sprint,sprint/power,False,silver,Harrie Lavreysen,Q27656316,1997.0,20.0
+2017,M,Sprint,sprint/power,False,bronze,Ethan Mitchell,Q466264,1991.0,26.0
+2017,M,Team pursuit,endurance,True,gold,Kelland O'Brien,Q29364265,1998.0,19.0
+2017,M,Team pursuit,endurance,True,gold,Rohan Wight,Q24035132,1997.0,20.0
+2017,M,Team pursuit,endurance,True,gold,Sam Welsford,Q22917783,1996.0,21.0
+2017,M,Team pursuit,endurance,True,gold,Cameron Meyer,Q182842,1988.0,29.0
+2017,M,Team pursuit,endurance,True,gold,Alexander Porter (cyclist),Q22923032,1996.0,21.0
+2017,M,Team pursuit,endurance,True,gold,Nick Yallouris,Q26837712,1994.0,23.0
+2017,M,Team pursuit,endurance,True,silver,Pieter Bulling,Q16587866,1993.0,24.0
+2017,M,Team pursuit,endurance,True,silver,Dylan Kennett,Q15806907,1994.0,23.0
+2017,M,Team pursuit,endurance,True,silver,Nicholas Kergozou,Q21177487,1996.0,21.0
+2017,M,Team pursuit,endurance,True,silver,Regan Gough,Q19560592,1996.0,21.0
+2017,M,Team pursuit,endurance,True,bronze,Francesco Lamon,Q20727717,1994.0,23.0
+2017,M,Team pursuit,endurance,True,bronze,Simone Consonni,Q19938147,1994.0,23.0
+2017,M,Team pursuit,endurance,True,bronze,Liam Bertazzo,Q15616930,1992.0,25.0
+2017,M,Team pursuit,endurance,True,bronze,Filippo Ganna,Q20971580,1996.0,21.0
+2017,M,Team pursuit,endurance,True,bronze,Michele Scartezzini,Q16664366,1992.0,25.0
+2017,M,Team sprint,sprint/power,True,gold,Sam Webster (cyclist),Q466249,1991.0,26.0
+2017,M,Team sprint,sprint/power,True,gold,Eddie Dawkins,Q963968,1989.0,28.0
+2017,M,Team sprint,sprint/power,True,gold,Ethan Mitchell,Q466264,1991.0,26.0
+2017,M,Team sprint,sprint/power,True,silver,Nils van 't Hoenderdaal,Q21283253,1993.0,24.0
+2017,M,Team sprint,sprint/power,True,silver,Jeffrey Hoogland,Q15907021,1993.0,24.0
+2017,M,Team sprint,sprint/power,True,silver,Harrie Lavreysen,Q27656316,1997.0,20.0
+2017,M,Team sprint,sprint/power,True,silver,Matthijs Büchli,Q1910474,1992.0,25.0
+2017,M,Team sprint,sprint/power,True,silver,Theo Bos,Q460903,1983.0,34.0
+2017,M,Team sprint,sprint/power,True,bronze,Quentin Lafargue,Q2122773,1990.0,27.0
+2017,M,Team sprint,sprint/power,True,bronze,François Pervis,Q956151,1984.0,33.0
+2017,M,Team sprint,sprint/power,True,bronze,Benjamin Edelin,Q2402602,1993.0,24.0
+2017,M,Team sprint,sprint/power,True,bronze,Sebastien Vigier,Q27663503,1997.0,20.0
+2018,F,500 m time trial,sprint/power,False,gold,Miriam Welte,Q65733,1986.0,32.0
+2018,F,500 m time trial,sprint/power,False,silver,Daria Shmeleva,Q1166088,1994.0,24.0
+2018,F,500 m time trial,sprint/power,False,bronze,Elis Ligtlee,Q15103956,1994.0,24.0
+2018,F,Individual pursuit,endurance,False,gold,Chloé Dygert,Q23007713,1997.0,21.0
+2018,F,Individual pursuit,endurance,False,silver,Annemiek van Vleuten,Q289826,1982.0,36.0
+2018,F,Individual pursuit,endurance,False,bronze,Kelly Catlin,Q23049777,1995.0,23.0
+2018,F,Keirin,sprint/power,False,gold,Nicky Degrendele,Q19757539,1996.0,22.0
+2018,F,Keirin,sprint/power,False,silver,Lee Wai Sze,Q455720,1987.0,31.0
+2018,F,Keirin,sprint/power,False,bronze,Simona Krupeckaitė,Q459185,1982.0,36.0
+2018,F,Madison,endurance,True,gold,Katie Archibald,Q15623158,1994.0,24.0
+2018,F,Madison,endurance,True,gold,Emily Nelson,Q22957624,1996.0,22.0
+2018,F,Madison,endurance,True,silver,Kirsten Wild,Q268156,1982.0,36.0
+2018,F,Madison,endurance,True,silver,Amy Pieters,Q277949,1991.0,27.0
+2018,F,Madison,endurance,True,bronze,Maria Giulia Confalonieri,Q16210315,1993.0,25.0
+2018,F,Madison,endurance,True,bronze,Letizia Paternoster,Q27499263,1999.0,19.0
+2018,F,Omnium,endurance,False,gold,Kirsten Wild,Q268156,1982.0,36.0
+2018,F,Omnium,endurance,False,silver,Amalie Dideriksen,Q17490498,1996.0,22.0
+2018,F,Omnium,endurance,False,bronze,Rushlee Buchanan,Q1395977,1988.0,30.0
+2018,F,Points race,endurance,False,gold,Kirsten Wild,Q268156,1982.0,36.0
+2018,F,Points race,endurance,False,silver,Jennifer Valente,Q16508836,1994.0,24.0
+2018,F,Points race,endurance,False,bronze,Jasmin Duehring,Q438689,1992.0,26.0
+2018,F,Scratch,endurance,False,gold,Kirsten Wild,Q268156,1982.0,36.0
+2018,F,Scratch,endurance,False,silver,Jolien D'Hoore,Q440790,1990.0,28.0
+2018,F,Scratch,endurance,False,bronze,Amalie Dideriksen,Q17490498,1996.0,22.0
+2018,F,Sprint,sprint/power,False,gold,Kristina Vogel,Q263464,1990.0,28.0
+2018,F,Sprint,sprint/power,False,silver,Stephanie Morton,Q7608347,1990.0,28.0
+2018,F,Sprint,sprint/power,False,bronze,Pauline Grabosch,Q20724982,1998.0,20.0
+2018,F,Team pursuit,endurance,True,gold,Chloé Dygert,Q23007713,1997.0,21.0
+2018,F,Team pursuit,endurance,True,gold,Kimberly Geist,Q19359030,1987.0,31.0
+2018,F,Team pursuit,endurance,True,gold,Jennifer Valente,Q16508836,1994.0,24.0
+2018,F,Team pursuit,endurance,True,gold,Kelly Catlin,Q23049777,1995.0,23.0
+2018,F,Team pursuit,endurance,True,silver,Katie Archibald,Q15623158,1994.0,24.0
+2018,F,Team pursuit,endurance,True,silver,Elinor Barker,Q1329543,1994.0,24.0
+2018,F,Team pursuit,endurance,True,silver,Laura Kenny,Q272598,1992.0,26.0
+2018,F,Team pursuit,endurance,True,silver,Emily Nelson,Q22957624,1996.0,22.0
+2018,F,Team pursuit,endurance,True,silver,Ellie Dickinson,Q27886642,1998.0,20.0
+2018,F,Team pursuit,endurance,True,bronze,Elisa Balsamo (cyclist),Q26903398,1998.0,20.0
+2018,F,Team pursuit,endurance,True,bronze,Letizia Paternoster,Q27499263,1999.0,19.0
+2018,F,Team pursuit,endurance,True,bronze,Silvia Valsecchi,Q3960806,1982.0,36.0
+2018,F,Team pursuit,endurance,True,bronze,Tatiana Guderzo,Q236488,1984.0,34.0
+2018,F,Team pursuit,endurance,True,bronze,Simona Frapporti,Q16211483,1988.0,30.0
+2018,F,Team sprint,sprint/power,True,gold,Miriam Welte,Q65733,1986.0,32.0
+2018,F,Team sprint,sprint/power,True,gold,Kristina Vogel,Q263464,1990.0,28.0
+2018,F,Team sprint,sprint/power,True,gold,Pauline Grabosch,Q20724982,1998.0,20.0
+2018,F,Team sprint,sprint/power,True,silver,Hetty van de Wouw,Q28037293,1998.0,20.0
+2018,F,Team sprint,sprint/power,True,silver,Kyra Lamberink,Q27517099,1996.0,22.0
+2018,F,Team sprint,sprint/power,True,silver,Shanne Braspennincx,Q15103958,1991.0,27.0
+2018,F,Team sprint,sprint/power,True,silver,Laurine van Riessen,Q264170,1987.0,31.0
+2018,F,Team sprint,sprint/power,True,bronze,Daria Shmeleva,Q1166088,1994.0,24.0
+2018,F,Team sprint,sprint/power,True,bronze,Anastasia Voynova,Q487166,1993.0,25.0
+2018,M,1 km time trial,sprint/power,False,gold,Jeffrey Hoogland,Q15907021,1993.0,25.0
+2018,M,1 km time trial,sprint/power,False,silver,Matthew Glaetzer,Q984490,1992.0,26.0
+2018,M,1 km time trial,sprint/power,False,bronze,Theo Bos,Q460903,1983.0,35.0
+2018,M,Individual pursuit,endurance,False,gold,Filippo Ganna,Q20971580,1996.0,22.0
+2018,M,Individual pursuit,endurance,False,silver,Ivo Oliveira,Q19628922,1996.0,22.0
+2018,M,Individual pursuit,endurance,False,bronze,Alexander Evtushenko,Q16525979,1993.0,25.0
+2018,M,Keirin,sprint/power,False,gold,Fabián Puerta,Q1390647,1991.0,27.0
+2018,M,Keirin,sprint/power,False,silver,Tomoyuki Kawabata,Q11554070,1985.0,33.0
+2018,M,Keirin,sprint/power,False,bronze,Maximilian Levy,Q63547,1987.0,31.0
+2018,M,Madison,endurance,True,gold,Theo Reinhardt,Q1749835,1990.0,28.0
+2018,M,Madison,endurance,True,gold,Roger Kluge,Q60822,1986.0,32.0
+2018,M,Madison,endurance,True,silver,Albert Torres (cyclist),Q548875,1990.0,28.0
+2018,M,Madison,endurance,True,silver,Sebastián Mora,Q476533,1988.0,30.0
+2018,M,Madison,endurance,True,bronze,Cameron Meyer,Q182842,1988.0,30.0
+2018,M,Madison,endurance,True,bronze,Callum Scotson,Q18402440,1996.0,22.0
+2018,M,Omnium,endurance,False,gold,Szymon Sajnok,Q27663511,1997.0,21.0
+2018,M,Omnium,endurance,False,silver,Jan-Willem van Schip,Q23769936,1994.0,24.0
+2018,M,Omnium,endurance,False,bronze,Simone Consonni,Q19938147,1994.0,24.0
+2018,M,Points race,endurance,False,gold,Cameron Meyer,Q182842,1988.0,30.0
+2018,M,Points race,endurance,False,silver,Jan-Willem van Schip,Q23769936,1994.0,24.0
+2018,M,Points race,endurance,False,bronze,Mark Stewart (cyclist),Q21899383,1995.0,23.0
+2018,M,Scratch,endurance,False,gold,Yauheni Karaliok,Q27663512,1996.0,22.0
+2018,M,Scratch,endurance,False,silver,Michele Scartezzini,Q16664366,1992.0,26.0
+2018,M,Scratch,endurance,False,bronze,Callum Scotson,Q18402440,1996.0,22.0
+2018,M,Sprint,sprint/power,False,gold,Matthew Glaetzer,Q984490,1992.0,26.0
+2018,M,Sprint,sprint/power,False,silver,Jack Carlin,Q27656390,1997.0,21.0
+2018,M,Sprint,sprint/power,False,bronze,Sebastien Vigier,Q27663503,1997.0,21.0
+2018,M,Team pursuit,endurance,True,gold,Ed Clancy,Q712919,1985.0,33.0
+2018,M,Team pursuit,endurance,True,gold,Kian Emadi,Q979101,1992.0,26.0
+2018,M,Team pursuit,endurance,True,gold,Ethan Hayter,Q27999582,1998.0,20.0
+2018,M,Team pursuit,endurance,True,gold,Charlie Tanfield,Q30729498,1996.0,22.0
+2018,M,Team pursuit,endurance,True,silver,Niklas Larsen,Q23008003,1997.0,21.0
+2018,M,Team pursuit,endurance,True,silver,Julius Johansen,Q28934535,1999.0,19.0
+2018,M,Team pursuit,endurance,True,silver,Frederik Madsen,Q23008098,1998.0,20.0
+2018,M,Team pursuit,endurance,True,silver,Casper von Folsach,Q1048164,1993.0,25.0
+2018,M,Team pursuit,endurance,True,bronze,Simone Consonni,Q19938147,1994.0,24.0
+2018,M,Team pursuit,endurance,True,bronze,Liam Bertazzo,Q15616930,1992.0,26.0
+2018,M,Team pursuit,endurance,True,bronze,Filippo Ganna,Q20971580,1996.0,22.0
+2018,M,Team pursuit,endurance,True,bronze,Francesco Lamon,Q20727717,1994.0,24.0
+2018,M,Team sprint,sprint/power,True,gold,Nils van 't Hoenderdaal,Q21283253,1993.0,25.0
+2018,M,Team sprint,sprint/power,True,gold,Harrie Lavreysen,Q27656316,1997.0,21.0
+2018,M,Team sprint,sprint/power,True,gold,Jeffrey Hoogland,Q15907021,1993.0,25.0
+2018,M,Team sprint,sprint/power,True,gold,Matthijs Büchli,Q1910474,1992.0,26.0
+2018,M,Team sprint,sprint/power,True,silver,Philip Hindes,Q675074,1992.0,26.0
+2018,M,Team sprint,sprint/power,True,silver,Joseph Truman,Q27918278,1997.0,21.0
+2018,M,Team sprint,sprint/power,True,silver,Jack Carlin,Q27656390,1997.0,21.0
+2018,M,Team sprint,sprint/power,True,silver,Ryan Owens (cyclist),Q27830849,1995.0,23.0
+2018,M,Team sprint,sprint/power,True,silver,Jason Kenny,Q460643,1988.0,30.0
+2018,M,Team sprint,sprint/power,True,bronze,François Pervis,Q956151,1984.0,34.0
+2018,M,Team sprint,sprint/power,True,bronze,Sébastien Vigier,Q27663503,1997.0,21.0
+2018,M,Team sprint,sprint/power,True,bronze,Quentin Lafargue,Q2122773,1990.0,28.0
+2018,M,Team sprint,sprint/power,True,bronze,Michaël D'Almeida,Q1362407,1987.0,31.0
+2019,F,500 m time trial,sprint/power,False,gold,Daria Shmeleva,Q1166088,1994.0,25.0
+2019,F,500 m time trial,sprint/power,False,silver,Olena Starikova,Q19577963,1996.0,23.0
+2019,F,500 m time trial,sprint/power,False,bronze,Kaarle McCulloch,Q441157,1988.0,31.0
+2019,F,Individual pursuit,endurance,False,gold,Ashlee Ankudinoff,Q433843,1990.0,29.0
+2019,F,Individual pursuit,endurance,False,silver,Lisa Brennauer,Q91193,1988.0,31.0
+2019,F,Individual pursuit,endurance,False,bronze,Lisa Klein (cyclist),Q15825971,1996.0,23.0
+2019,F,Keirin,sprint/power,False,gold,Lee Wai Sze,Q455720,1987.0,32.0
+2019,F,Keirin,sprint/power,False,silver,Kaarle McCulloch,Q441157,1988.0,31.0
+2019,F,Keirin,sprint/power,False,bronze,Daria Shmeleva,Q1166088,1994.0,25.0
+2019,F,Madison,endurance,True,gold,Kirsten Wild,Q268156,1982.0,37.0
+2019,F,Madison,endurance,True,gold,Amy Pieters,Q277949,1991.0,28.0
+2019,F,Madison,endurance,True,silver,Georgia Baker,Q23007628,1994.0,25.0
+2019,F,Madison,endurance,True,silver,Amy Cure,Q481833,1992.0,27.0
+2019,F,Madison,endurance,True,bronze,Amalie Dideriksen,Q17490498,1996.0,23.0
+2019,F,Madison,endurance,True,bronze,Julie Leth,Q1569983,1992.0,27.0
+2019,F,Omnium,endurance,False,gold,Kirsten Wild,Q268156,1982.0,37.0
+2019,F,Omnium,endurance,False,silver,Letizia Paternoster,Q27499263,1999.0,20.0
+2019,F,Omnium,endurance,False,bronze,Jennifer Valente,Q16508836,1994.0,25.0
+2019,F,Points race,endurance,False,gold,Alexandra Manly,Q19661998,1996.0,23.0
+2019,F,Points race,endurance,False,silver,Lydia Boylan,Q19364880,1987.0,32.0
+2019,F,Points race,endurance,False,bronze,Kirsten Wild,Q268156,1982.0,37.0
+2019,F,Scratch,endurance,False,gold,Elinor Barker,Q1329543,1994.0,25.0
+2019,F,Scratch,endurance,False,silver,Kirsten Wild,Q268156,1982.0,37.0
+2019,F,Scratch,endurance,False,bronze,Jolien D'Hoore,Q440790,1990.0,29.0
+2019,F,Sprint,sprint/power,False,gold,Lee Wai Sze,Q455720,1987.0,32.0
+2019,F,Sprint,sprint/power,False,silver,Stephanie Morton,Q7608347,1990.0,29.0
+2019,F,Sprint,sprint/power,False,bronze,Mathilde Gros,Q27062022,1999.0,20.0
+2019,F,Team pursuit,endurance,True,gold,Ashlee Ankudinoff,Q433843,1990.0,29.0
+2019,F,Team pursuit,endurance,True,gold,Georgia Baker,Q23007628,1994.0,25.0
+2019,F,Team pursuit,endurance,True,gold,Amy Cure,Q481833,1992.0,27.0
+2019,F,Team pursuit,endurance,True,gold,Alexandra Manly,Q19661998,1996.0,23.0
+2019,F,Team pursuit,endurance,True,gold,Annette Edmondson,Q452890,1991.0,28.0
+2019,F,Team pursuit,endurance,True,silver,Katie Archibald,Q15623158,1994.0,25.0
+2019,F,Team pursuit,endurance,True,silver,Elinor Barker,Q1329543,1994.0,25.0
+2019,F,Team pursuit,endurance,True,silver,Ellie Dickinson,Q27886642,1998.0,21.0
+2019,F,Team pursuit,endurance,True,silver,Laura Kenny,Q272598,1992.0,27.0
+2019,F,Team pursuit,endurance,True,bronze,Holly Edmondston,Q32932169,1996.0,23.0
+2019,F,Team pursuit,endurance,True,bronze,Bryony Botha,Q45435324,1997.0,22.0
+2019,F,Team pursuit,endurance,True,bronze,Michaela Drummond,Q29363993,1998.0,21.0
+2019,F,Team pursuit,endurance,True,bronze,Rushlee Buchanan,Q1395977,1988.0,31.0
+2019,F,Team pursuit,endurance,True,bronze,Kirstie James,Q29387057,1989.0,30.0
+2019,F,Team sprint,sprint/power,True,gold,Kaarle McCulloch,Q441157,1988.0,31.0
+2019,F,Team sprint,sprint/power,True,gold,Stephanie Morton,Q7608347,1990.0,29.0
+2019,F,Team sprint,sprint/power,True,silver,Daria Shmeleva,Q1166088,1994.0,25.0
+2019,F,Team sprint,sprint/power,True,silver,Anastasia Voynova,Q487166,1993.0,26.0
+2019,F,Team sprint,sprint/power,True,bronze,Miriam Welte,Q65733,1986.0,33.0
+2019,F,Team sprint,sprint/power,True,bronze,Emma Hinze,Q17425369,1997.0,22.0
+2019,M,1 km time trial,sprint/power,False,gold,Quentin Lafargue,Q2122773,1990.0,29.0
+2019,M,1 km time trial,sprint/power,False,silver,Theo Bos,Q460903,1983.0,36.0
+2019,M,1 km time trial,sprint/power,False,bronze,Michaël d'Almeida,Q1362407,1987.0,32.0
+2019,M,Individual pursuit,endurance,False,gold,Filippo Ganna,Q20971580,1996.0,23.0
+2019,M,Individual pursuit,endurance,False,silver,Domenic Weinstein,Q1237027,1994.0,25.0
+2019,M,Individual pursuit,endurance,False,bronze,Davide Plebani,Q22807358,1996.0,23.0
+2019,M,Keirin,sprint/power,False,gold,Matthijs Büchli,Q1910474,1992.0,27.0
+2019,M,Keirin,sprint/power,False,silver,Yudai Nitta,Q8060203,1986.0,33.0
+2019,M,Keirin,sprint/power,False,bronze,Stefan Bötticher,Q24361,1992.0,27.0
+2019,M,Madison,endurance,True,gold,Roger Kluge,Q60822,1986.0,33.0
+2019,M,Madison,endurance,True,gold,Theo Reinhardt,Q1749835,1990.0,29.0
+2019,M,Madison,endurance,True,silver,Lasse Norman Hansen,Q922529,1992.0,27.0
+2019,M,Madison,endurance,True,silver,Casper von Folsach,Q1048164,1993.0,26.0
+2019,M,Madison,endurance,True,bronze,Kenny De Ketele,Q1364721,1985.0,34.0
+2019,M,Madison,endurance,True,bronze,Robbe Ghys,Q26690093,1997.0,22.0
+2019,M,Omnium,endurance,False,gold,Campbell Stewart,Q28858866,1998.0,21.0
+2019,M,Omnium,endurance,False,silver,Benjamin Thomas (cyclist),Q18342129,1995.0,24.0
+2019,M,Omnium,endurance,False,bronze,Ethan Hayter,Q27999582,1998.0,21.0
+2019,M,Points race,endurance,False,gold,Jan-Willem van Schip,Q23769936,1994.0,25.0
+2019,M,Points race,endurance,False,silver,Sebastián Mora,Q476533,1988.0,31.0
+2019,M,Points race,endurance,False,bronze,Mark Downey,Q27048652,1996.0,23.0
+2019,M,Scratch,endurance,False,gold,Sam Welsford,Q22917783,1996.0,23.0
+2019,M,Scratch,endurance,False,silver,Roy Eefting,Q2170789,1989.0,30.0
+2019,M,Scratch,endurance,False,bronze,Thomas Sexton (cyclist),Q28858867,1998.0,21.0
+2019,M,Sprint,sprint/power,False,gold,Harrie Lavreysen,Q27656316,1997.0,22.0
+2019,M,Sprint,sprint/power,False,silver,Jeffrey Hoogland,Q15907021,1993.0,26.0
+2019,M,Sprint,sprint/power,False,bronze,Mateusz Rudyk,Q27656656,1995.0,24.0
+2019,M,Team pursuit,endurance,True,gold,Cameron Scott (cyclist),Q30087499,1998.0,21.0
+2019,M,Team pursuit,endurance,True,gold,Sam Welsford,Q22917783,1996.0,23.0
+2019,M,Team pursuit,endurance,True,gold,Kelland O'Brien,Q29364265,1998.0,21.0
+2019,M,Team pursuit,endurance,True,gold,Leigh Howard,Q374497,1989.0,30.0
+2019,M,Team pursuit,endurance,True,gold,Alexander Porter (cyclist),Q22923032,1996.0,23.0
+2019,M,Team pursuit,endurance,True,silver,Ed Clancy,Q712919,1985.0,34.0
+2019,M,Team pursuit,endurance,True,silver,Kian Emadi,Q979101,1992.0,27.0
+2019,M,Team pursuit,endurance,True,silver,Charlie Tanfield,Q30729498,1996.0,23.0
+2019,M,Team pursuit,endurance,True,silver,Oliver Wood (cyclist),Q20824186,1995.0,24.0
+2019,M,Team pursuit,endurance,True,silver,Ethan Hayter,Q27999582,1998.0,21.0
+2019,M,Team pursuit,endurance,True,bronze,Lasse Norman Hansen,Q922529,1992.0,27.0
+2019,M,Team pursuit,endurance,True,bronze,Rasmus Pedersen,Q29052712,1998.0,21.0
+2019,M,Team pursuit,endurance,True,bronze,Casper von Folsach,Q1048164,1993.0,26.0
+2019,M,Team pursuit,endurance,True,bronze,Julius Johansen,Q28934535,1999.0,20.0
+2019,M,Team pursuit,endurance,True,bronze,Niklas Larsen,Q23008003,1997.0,22.0
+2019,M,Team sprint,sprint/power,True,gold,Roy van den Berg,Q2170928,1988.0,31.0
+2019,M,Team sprint,sprint/power,True,gold,Harrie Lavreysen,Q27656316,1997.0,22.0
+2019,M,Team sprint,sprint/power,True,gold,Matthijs Büchli,Q1910474,1992.0,27.0
+2019,M,Team sprint,sprint/power,True,gold,Jeffrey Hoogland,Q15907021,1993.0,26.0
+2019,M,Team sprint,sprint/power,True,silver,Grégory Baugé,Q553634,1985.0,34.0
+2019,M,Team sprint,sprint/power,True,silver,Sébastien Vigier,Q27663503,1997.0,22.0
+2019,M,Team sprint,sprint/power,True,silver,Michaël D'Almeida,Q1362407,1987.0,32.0
+2019,M,Team sprint,sprint/power,True,silver,Quentin Lafargue,Q2122773,1990.0,29.0
+2019,M,Team sprint,sprint/power,True,bronze,Denis Dmitriev,Q503489,1986.0,33.0
+2019,M,Team sprint,sprint/power,True,bronze,Alexander Sharapov,Q56350499,1994.0,25.0
+2019,M,Team sprint,sprint/power,True,bronze,Pavel Yakushevskiy,Q18280548,1987.0,32.0
+2020,F,500 m time trial,sprint/power,False,gold,Lea Friedrich,Q55589958,2000.0,20.0
+2020,F,500 m time trial,sprint/power,False,silver,Jessica Salazar,Q23785382,1995.0,25.0
+2020,F,500 m time trial,sprint/power,False,bronze,Miriam Vece,Q27517145,1997.0,23.0
+2020,F,Individual pursuit,endurance,False,gold,Chloé Dygert Owen,Q23007713,1997.0,23.0
+2020,F,Individual pursuit,endurance,False,silver,Lisa Brennauer,Q91193,1988.0,32.0
+2020,F,Individual pursuit,endurance,False,bronze,Franziska Brauße,Q27468199,1998.0,22.0
+2020,F,Keirin,sprint/power,False,gold,Emma Hinze,Q17425369,1997.0,23.0
+2020,F,Keirin,sprint/power,False,silver,Lee Hye-jin,Q6513992,1992.0,28.0
+2020,F,Keirin,sprint/power,False,bronze,Stephanie Morton,Q7608347,1990.0,30.0
+2020,F,Madison,endurance,True,gold,Amy Pieters,Q277949,1991.0,29.0
+2020,F,Madison,endurance,True,gold,Kirsten Wild,Q268156,1982.0,38.0
+2020,F,Madison,endurance,True,silver,Clara Copponi,Q40967299,1999.0,21.0
+2020,F,Madison,endurance,True,silver,Marie Le Net,Q49476734,2000.0,20.0
+2020,F,Madison,endurance,True,bronze,Letizia Paternoster,Q27499263,1999.0,21.0
+2020,F,Madison,endurance,True,bronze,Elisa Balsamo (cyclist),Q26903398,1998.0,22.0
+2020,F,Omnium,endurance,False,gold,Yumi Kajihara,Q22957562,1997.0,23.0
+2020,F,Omnium,endurance,False,silver,Letizia Paternoster,Q27499263,1999.0,21.0
+2020,F,Omnium,endurance,False,bronze,Daria Pikulik,Q23139594,1997.0,23.0
+2020,F,Points race,endurance,False,gold,Elinor Barker,Q1329543,1994.0,26.0
+2020,F,Points race,endurance,False,silver,Jennifer Valente,Q16508836,1994.0,26.0
+2020,F,Points race,endurance,False,bronze,Anita Stenberg,Q17108970,1992.0,28.0
+2020,F,Scratch,endurance,False,gold,Kirsten Wild,Q268156,1982.0,38.0
+2020,F,Scratch,endurance,False,silver,Jennifer Valente,Q16508836,1994.0,26.0
+2020,F,Scratch,endurance,False,bronze,Maria Martins (cyclist),Q47073025,1999.0,21.0
+2020,F,Sprint,sprint/power,False,gold,Emma Hinze,Q17425369,1997.0,23.0
+2020,F,Sprint,sprint/power,False,silver,Anastasia Voynova,Q487166,1993.0,27.0
+2020,F,Sprint,sprint/power,False,bronze,Lee Wai Sze,Q455720,1987.0,33.0
+2020,F,Team pursuit,endurance,True,gold,Jennifer Valente,Q16508836,1994.0,26.0
+2020,F,Team pursuit,endurance,True,gold,Chloé Dygert,Q23007713,1997.0,23.0
+2020,F,Team pursuit,endurance,True,gold,Emma White (cyclist),Q24300644,1997.0,23.0
+2020,F,Team pursuit,endurance,True,gold,Lily Williams (cyclist),Q29168606,1994.0,26.0
+2020,F,Team pursuit,endurance,True,silver,Neah Evans,Q27451900,1990.0,30.0
+2020,F,Team pursuit,endurance,True,silver,Laura Kenny,Q272598,1992.0,28.0
+2020,F,Team pursuit,endurance,True,silver,Elinor Barker,Q1329543,1994.0,26.0
+2020,F,Team pursuit,endurance,True,silver,Katie Archibald,Q15623158,1994.0,26.0
+2020,F,Team pursuit,endurance,True,silver,Ellie Dickinson,Q27886642,1998.0,22.0
+2020,F,Team pursuit,endurance,True,bronze,Franziska Brauße,Q27468199,1998.0,22.0
+2020,F,Team pursuit,endurance,True,bronze,Lisa Brennauer,Q91193,1988.0,32.0
+2020,F,Team pursuit,endurance,True,bronze,Lisa Klein (cyclist),Q15825971,1996.0,24.0
+2020,F,Team pursuit,endurance,True,bronze,Gudrun Stock,Q15638417,1995.0,25.0
+2020,F,Team sprint,sprint/power,True,gold,Pauline Grabosch,Q20724982,1998.0,22.0
+2020,F,Team sprint,sprint/power,True,gold,Emma Hinze,Q17425369,1997.0,23.0
+2020,F,Team sprint,sprint/power,True,gold,Lea Friedrich,Q55589958,2000.0,20.0
+2020,F,Team sprint,sprint/power,True,silver,Kaarle McCulloch,Q441157,1988.0,32.0
+2020,F,Team sprint,sprint/power,True,silver,Stephanie Morton,Q7608347,1990.0,30.0
+2020,F,Team sprint,sprint/power,True,bronze,Zhong Tianshi,Q6578591,1991.0,29.0
+2020,F,Team sprint,sprint/power,True,bronze,Chen Feifei,Q83788674,1997.0,23.0
+2020,M,1 km time trial,sprint/power,False,gold,Sam Ligtlee,Q42715817,1997.0,23.0
+2020,M,1 km time trial,sprint/power,False,silver,Quentin Lafargue,Q2122773,1990.0,30.0
+2020,M,1 km time trial,sprint/power,False,bronze,Michaël D'Almeida,Q1362407,1987.0,33.0
+2020,M,Individual pursuit,endurance,False,gold,Filippo Ganna,Q20971580,1996.0,24.0
+2020,M,Individual pursuit,endurance,False,silver,Ashton Lambie,Q56424815,1990.0,30.0
+2020,M,Individual pursuit,endurance,False,bronze,Corentin Ermenault,Q18012877,1996.0,24.0
+2020,M,Keirin,sprint/power,False,gold,Harrie Lavreysen,Q27656316,1997.0,23.0
+2020,M,Keirin,sprint/power,False,silver,Yuta Wakimoto,Q11612147,1989.0,31.0
+2020,M,Keirin,sprint/power,False,bronze,Azizulhasni Awang,Q793910,1988.0,32.0
+2020,M,Madison,endurance,True,gold,Lasse Norman Hansen,Q922529,1992.0,28.0
+2020,M,Madison,endurance,True,gold,Michael Mørkøv,Q447816,1985.0,35.0
+2020,M,Madison,endurance,True,silver,Campbell Stewart,Q28858866,1998.0,22.0
+2020,M,Madison,endurance,True,silver,Aaron Gate,Q302046,1990.0,30.0
+2020,M,Madison,endurance,True,bronze,Roger Kluge,Q60822,1986.0,34.0
+2020,M,Madison,endurance,True,bronze,Theo Reinhardt,Q1749835,1990.0,30.0
+2020,M,Omnium,endurance,False,gold,Benjamin Thomas (cyclist),Q18342129,1995.0,25.0
+2020,M,Omnium,endurance,False,silver,Jan-Willem van Schip,Q23769936,1994.0,26.0
+2020,M,Omnium,endurance,False,bronze,Matthew Walls,Q36696956,1998.0,22.0
+2020,M,Points race,endurance,False,gold,Corbin Strong,Q61756536,2000.0,20.0
+2020,M,Points race,endurance,False,silver,Sebastián Mora,Q476533,1988.0,32.0
+2020,M,Points race,endurance,False,bronze,Roy Eefting,Q2170789,1989.0,31.0
+2020,M,Scratch,endurance,False,gold,Yauheni Karaliok,Q27663512,1996.0,24.0
+2020,M,Scratch,endurance,False,silver,Simone Consonni,Q19938147,1994.0,26.0
+2020,M,Scratch,endurance,False,bronze,Sebastián Mora,Q476533,1988.0,32.0
+2020,M,Sprint,sprint/power,False,gold,Harrie Lavreysen,Q27656316,1997.0,23.0
+2020,M,Sprint,sprint/power,False,silver,Jeffrey Hoogland,Q15907021,1993.0,27.0
+2020,M,Sprint,sprint/power,False,bronze,Azizulhasni Awang,Q793910,1988.0,32.0
+2020,M,Team pursuit,endurance,True,gold,Lasse Norman Hansen,Q922529,1992.0,28.0
+2020,M,Team pursuit,endurance,True,gold,Julius Johansen,Q28934535,1999.0,21.0
+2020,M,Team pursuit,endurance,True,gold,Frederik Rodenberg,Q23008098,1998.0,22.0
+2020,M,Team pursuit,endurance,True,gold,Rasmus Pedersen,Q29052712,1998.0,22.0
+2020,M,Team pursuit,endurance,True,silver,Aaron Gate,Q302046,1990.0,30.0
+2020,M,Team pursuit,endurance,True,silver,Jordan Kerby,Q13223473,1992.0,28.0
+2020,M,Team pursuit,endurance,True,silver,Regan Gough,Q19560592,1996.0,24.0
+2020,M,Team pursuit,endurance,True,silver,Campbell Stewart,Q28858866,1998.0,22.0
+2020,M,Team pursuit,endurance,True,silver,Corbin Strong,Q61756536,2000.0,20.0
+2020,M,Team pursuit,endurance,True,bronze,Simone Consonni,Q19938147,1994.0,26.0
+2020,M,Team pursuit,endurance,True,bronze,Francesco Lamon,Q20727717,1994.0,26.0
+2020,M,Team pursuit,endurance,True,bronze,Jonathan Milan,Q86530997,2000.0,20.0
+2020,M,Team pursuit,endurance,True,bronze,Michele Scartezzini,Q16664366,1992.0,28.0
+2020,M,Team pursuit,endurance,True,bronze,Filippo Ganna,Q20971580,1996.0,24.0
+2020,M,Team sprint,sprint/power,True,gold,Harrie Lavreysen,Q27656316,1997.0,23.0
+2020,M,Team sprint,sprint/power,True,gold,Jeffrey Hoogland,Q15907021,1993.0,27.0
+2020,M,Team sprint,sprint/power,True,gold,Matthijs Büchli,Q1910474,1992.0,28.0
+2020,M,Team sprint,sprint/power,True,gold,Roy van den Berg,Q2170928,1988.0,32.0
+2020,M,Team sprint,sprint/power,True,silver,Ryan Owens (cyclist),Q27830849,1995.0,25.0
+2020,M,Team sprint,sprint/power,True,silver,Jack Carlin,Q27656390,1997.0,23.0
+2020,M,Team sprint,sprint/power,True,silver,Jason Kenny,Q460643,1988.0,32.0
+2020,M,Team sprint,sprint/power,True,bronze,Thomas Cornish,Q86526115,2000.0,20.0
+2020,M,Team sprint,sprint/power,True,bronze,Nathan Hart,Q18026286,1993.0,27.0
+2020,M,Team sprint,sprint/power,True,bronze,Matthew Richardson (cyclist),Q86529652,1999.0,21.0
+2021,F,500 m time trial,sprint/power,False,gold,Lea Friedrich,Q55589958,2000.0,21.0
+2021,F,500 m time trial,sprint/power,False,silver,Anastasia Voynova,Q487166,1993.0,28.0
+2021,F,500 m time trial,sprint/power,False,bronze,Daria Shmeleva,Q1166088,1994.0,27.0
+2021,F,Elimination,endurance,False,gold,Letizia Paternoster,Q27499263,1999.0,22.0
+2021,F,Elimination,endurance,False,silver,Lotte Kopecky,Q18126401,1995.0,26.0
+2021,F,Elimination,endurance,False,bronze,Jennifer Valente,Q16508836,1994.0,27.0
+2021,F,Individual pursuit,endurance,False,gold,Lisa Brennauer,Q91193,1988.0,33.0
+2021,F,Individual pursuit,endurance,False,silver,Franziska Brauße,Q27468199,1998.0,23.0
+2021,F,Individual pursuit,endurance,False,bronze,Mieke Kröger,Q683392,1993.0,28.0
+2021,F,Keirin,sprint/power,False,gold,Lea Friedrich,Q55589958,2000.0,21.0
+2021,F,Keirin,sprint/power,False,silver,Mina Sato (cyclist),Q95163110,1998.0,23.0
+2021,F,Keirin,sprint/power,False,bronze,Yana Tyshchenko,Q108217147,2000.0,21.0
+2021,F,Madison,endurance,True,gold,Amy Pieters,Q277949,1991.0,30.0
+2021,F,Madison,endurance,True,gold,Kirsten Wild,Q268156,1982.0,39.0
+2021,F,Madison,endurance,True,silver,Clara Copponi,Q40967299,1999.0,22.0
+2021,F,Madison,endurance,True,silver,Marie Le Net,Q49476734,2000.0,21.0
+2021,F,Madison,endurance,True,bronze,Katie Archibald,Q15623158,1994.0,27.0
+2021,F,Madison,endurance,True,bronze,Neah Evans,Q27451900,1990.0,31.0
+2021,F,Omnium,endurance,False,gold,Katie Archibald,Q15623158,1994.0,27.0
+2021,F,Omnium,endurance,False,silver,Lotte Kopecky,Q18126401,1995.0,26.0
+2021,F,Omnium,endurance,False,bronze,Elisa Balsamo (cyclist),Q26903398,1998.0,23.0
+2021,F,Points race,endurance,False,gold,Lotte Kopecky,Q18126401,1995.0,26.0
+2021,F,Points race,endurance,False,silver,Katie Archibald,Q15623158,1994.0,27.0
+2021,F,Points race,endurance,False,bronze,Kirsten Wild,Q268156,1982.0,39.0
+2021,F,Scratch,endurance,False,gold,Martina Fidanza,Q50142840,1999.0,22.0
+2021,F,Scratch,endurance,False,silver,Maike van der Duin,Q84262169,2001.0,20.0
+2021,F,Scratch,endurance,False,bronze,Jennifer Valente,Q16508836,1994.0,27.0
+2021,F,Sprint,sprint/power,False,gold,Emma Hinze,Q17425369,1997.0,24.0
+2021,F,Sprint,sprint/power,False,silver,Lea Friedrich,Q55589958,2000.0,21.0
+2021,F,Sprint,sprint/power,False,bronze,Kelsey Mitchell (cyclist),Q66417339,1993.0,28.0
+2021,F,Team pursuit,endurance,True,gold,Laura Süßemilch,Q18684358,1997.0,24.0
+2021,F,Team pursuit,endurance,True,gold,Franziska Brauße,Q27468199,1998.0,23.0
+2021,F,Team pursuit,endurance,True,gold,Lisa Brennauer,Q91193,1988.0,33.0
+2021,F,Team pursuit,endurance,True,gold,Mieke Kröger,Q683392,1993.0,28.0
+2021,F,Team pursuit,endurance,True,silver,Elisa Balsamo (cyclist),Q26903398,1998.0,23.0
+2021,F,Team pursuit,endurance,True,silver,Martina Alzini,Q23795340,1997.0,24.0
+2021,F,Team pursuit,endurance,True,silver,Chiara Consonni,Q30329987,1999.0,22.0
+2021,F,Team pursuit,endurance,True,silver,Martina Fidanza,Q50142840,1999.0,22.0
+2021,F,Team pursuit,endurance,True,silver,Letizia Paternoster,Q27499263,1999.0,22.0
+2021,F,Team pursuit,endurance,True,bronze,Katie Archibald,Q15623158,1994.0,27.0
+2021,F,Team pursuit,endurance,True,bronze,Megan Barker,Q60581700,1997.0,24.0
+2021,F,Team pursuit,endurance,True,bronze,Neah Evans,Q27451900,1990.0,31.0
+2021,F,Team pursuit,endurance,True,bronze,Josie Knight,Q19364876,1997.0,24.0
+2021,F,Team sprint,sprint/power,True,gold,Lea Friedrich,Q55589958,2000.0,21.0
+2021,F,Team sprint,sprint/power,True,gold,Pauline Grabosch,Q20724982,1998.0,23.0
+2021,F,Team sprint,sprint/power,True,gold,Emma Hinze,Q17425369,1997.0,24.0
+2021,F,Team sprint,sprint/power,True,silver,Natalia Antonova,Q16146613,1995.0,26.0
+2021,F,Team sprint,sprint/power,True,silver,Daria Shmeleva,Q1166088,1994.0,27.0
+2021,F,Team sprint,sprint/power,True,silver,Yana Tyshchenko,Q108217147,2000.0,21.0
+2021,F,Team sprint,sprint/power,True,silver,Anastasia Voynova,Q487166,1993.0,28.0
+2021,F,Team sprint,sprint/power,True,bronze,Sophie Capewell,Q86528584,1998.0,23.0
+2021,F,Team sprint,sprint/power,True,bronze,Blaine Ridge-Davis,Q87189723,1999.0,22.0
+2021,F,Team sprint,sprint/power,True,bronze,Milly Tanner,Q87189468,1999.0,22.0
+2021,F,Team sprint,sprint/power,True,bronze,Lauren Bate,Q50277124,1999.0,22.0
+2021,M,1 km time trial,sprint/power,False,gold,Jeffrey Hoogland,Q15907021,1993.0,28.0
+2021,M,1 km time trial,sprint/power,False,silver,Nicholas Paul,Q41671435,1998.0,23.0
+2021,M,1 km time trial,sprint/power,False,bronze,Joachim Eilers,Q99152,1990.0,31.0
+2021,M,Elimination,endurance,False,gold,Elia Viviani,Q931556,1989.0,32.0
+2021,M,Elimination,endurance,False,silver,Iúri Leitão,Q57986370,1998.0,23.0
+2021,M,Elimination,endurance,False,bronze,Sergey Rostovtsev,Q28940471,1997.0,24.0
+2021,M,Individual pursuit,endurance,False,gold,Ashton Lambie,Q56424815,1990.0,31.0
+2021,M,Individual pursuit,endurance,False,silver,Jonathan Milan,Q86530997,2000.0,21.0
+2021,M,Individual pursuit,endurance,False,bronze,Filippo Ganna,Q20971580,1996.0,25.0
+2021,M,Keirin,sprint/power,False,gold,Harrie Lavreysen,Q27656316,1997.0,24.0
+2021,M,Keirin,sprint/power,False,silver,Jeffrey Hoogland,Q15907021,1993.0,28.0
+2021,M,Keirin,sprint/power,False,bronze,Mikhail Iakovlev,Q108217799,2000.0,21.0
+2021,M,Madison,endurance,True,gold,Lasse Norman Hansen,Q922529,1992.0,29.0
+2021,M,Madison,endurance,True,gold,Michael Mørkøv,Q447816,1985.0,36.0
+2021,M,Madison,endurance,True,silver,Simone Consonni,Q19938147,1994.0,27.0
+2021,M,Madison,endurance,True,silver,Michele Scartezzini,Q16664366,1992.0,29.0
+2021,M,Madison,endurance,True,bronze,Kenny De Ketele,Q1364721,1985.0,36.0
+2021,M,Madison,endurance,True,bronze,Robbe Ghys,Q26690093,1997.0,24.0
+2021,M,Omnium,endurance,False,gold,Ethan Hayter,Q27999582,1998.0,23.0
+2021,M,Omnium,endurance,False,silver,Aaron Gate,Q302046,1990.0,31.0
+2021,M,Omnium,endurance,False,bronze,Elia Viviani,Q931556,1989.0,32.0
+2021,M,Points race,endurance,False,gold,Benjamin Thomas (cyclist),Q18342129,1995.0,26.0
+2021,M,Points race,endurance,False,silver,Kenny De Ketele,Q1364721,1985.0,36.0
+2021,M,Points race,endurance,False,bronze,Vincent Hoppezak,Q50359916,1999.0,22.0
+2021,M,Scratch,endurance,False,gold,Donavan Grondin,Q60629956,2000.0,21.0
+2021,M,Scratch,endurance,False,silver,Tuur Dens,Q65945811,2000.0,21.0
+2021,M,Scratch,endurance,False,bronze,Rhys Britton,Q47517355,1999.0,22.0
+2021,M,Sprint,sprint/power,False,gold,Harrie Lavreysen,Q27656316,1997.0,24.0
+2021,M,Sprint,sprint/power,False,silver,Jeffrey Hoogland,Q15907021,1993.0,28.0
+2021,M,Sprint,sprint/power,False,bronze,Sébastien Vigier,Q27663503,1997.0,24.0
+2021,M,Team pursuit,endurance,True,gold,Liam Bertazzo,Q15616930,1992.0,29.0
+2021,M,Team pursuit,endurance,True,gold,Simone Consonni,Q19938147,1994.0,27.0
+2021,M,Team pursuit,endurance,True,gold,Filippo Ganna,Q20971580,1996.0,25.0
+2021,M,Team pursuit,endurance,True,gold,Jonathan Milan,Q86530997,2000.0,21.0
+2021,M,Team pursuit,endurance,True,gold,Francesco Lamon,Q20727717,1994.0,27.0
+2021,M,Team pursuit,endurance,True,silver,Benjamin Thomas (cyclist),Q18342129,1995.0,26.0
+2021,M,Team pursuit,endurance,True,silver,Thomas Boudat,Q3524931,1994.0,27.0
+2021,M,Team pursuit,endurance,True,silver,Thomas Denis,Q23023980,1997.0,24.0
+2021,M,Team pursuit,endurance,True,silver,Valentin Tabellion,Q60807546,1999.0,22.0
+2021,M,Team pursuit,endurance,True,bronze,Ethan Hayter,Q27999582,1998.0,23.0
+2021,M,Team pursuit,endurance,True,bronze,Ethan Vernon,Q61059363,2000.0,21.0
+2021,M,Team pursuit,endurance,True,bronze,Charlie Tanfield,Q30729498,1996.0,25.0
+2021,M,Team pursuit,endurance,True,bronze,Oliver Wood (cyclist),Q20824186,1995.0,26.0
+2021,M,Team pursuit,endurance,True,bronze,Kian Emadi,Q979101,1992.0,29.0
+2021,M,Team sprint,sprint/power,True,gold,Harrie Lavreysen,Q27656316,1997.0,24.0
+2021,M,Team sprint,sprint/power,True,gold,Jeffrey Hoogland,Q15907021,1993.0,28.0
+2021,M,Team sprint,sprint/power,True,gold,Roy van den Berg,Q2170928,1988.0,33.0
+2021,M,Team sprint,sprint/power,True,silver,Florian Grengbo,Q83788762,2000.0,21.0
+2021,M,Team sprint,sprint/power,True,silver,Sébastien Vigier,Q27663503,1997.0,24.0
+2021,M,Team sprint,sprint/power,True,silver,Rayan Helal,Q50308610,1999.0,22.0
+2021,M,Team sprint,sprint/power,True,bronze,Joachim Eilers,Q99152,1990.0,31.0
+2021,M,Team sprint,sprint/power,True,bronze,Marc Jurczyk,Q25921426,1996.0,25.0
+2021,M,Team sprint,sprint/power,True,bronze,Stefan Bötticher,Q24361,1992.0,29.0
+2021,M,Team sprint,sprint/power,True,bronze,Nik Schröter,Q55519020,1998.0,23.0
+2022,F,500 m time trial,sprint/power,False,gold,Taky Marie-Divine Kouamé,Q85331315,2002.0,20.0
+2022,F,500 m time trial,sprint/power,False,silver,Emma Hinze,Q17425369,1997.0,25.0
+2022,F,500 m time trial,sprint/power,False,bronze,Guo Yufang,Q50287551,1999.0,23.0
+2022,F,Elimination,endurance,False,gold,Lotte Kopecky,Q18126401,1995.0,27.0
+2022,F,Elimination,endurance,False,silver,Rachele Barbieri,Q25935434,1997.0,25.0
+2022,F,Elimination,endurance,False,bronze,Jennifer Valente,Q16508836,1994.0,28.0
+2022,F,Individual pursuit,endurance,False,gold,Franziska Brauße,Q27468199,1998.0,24.0
+2022,F,Individual pursuit,endurance,False,silver,Bryony Botha,Q45435324,1997.0,25.0
+2022,F,Individual pursuit,endurance,False,bronze,Josie Knight,Q19364876,1997.0,25.0
+2022,F,Keirin,sprint/power,False,gold,Lea Friedrich,Q55589958,2000.0,22.0
+2022,F,Keirin,sprint/power,False,silver,Mina Sato (cyclist),Q95163110,1998.0,24.0
+2022,F,Keirin,sprint/power,False,bronze,Steffie van der Peet,Q71246482,1999.0,23.0
+2022,F,Madison,endurance,True,gold,Shari Bossuyt,Q51073989,2000.0,22.0
+2022,F,Madison,endurance,True,gold,Lotte Kopecky,Q18126401,1995.0,27.0
+2022,F,Madison,endurance,True,silver,Clara Copponi,Q40967299,1999.0,23.0
+2022,F,Madison,endurance,True,silver,Valentine Fortin,Q49167270,1999.0,23.0
+2022,F,Madison,endurance,True,bronze,Amalie Dideriksen,Q17490498,1996.0,26.0
+2022,F,Madison,endurance,True,bronze,Julie Leth,Q1569983,1992.0,30.0
+2022,F,Omnium,endurance,False,gold,Jennifer Valente,Q16508836,1994.0,28.0
+2022,F,Omnium,endurance,False,silver,Maike van der Duin,Q84262169,2001.0,21.0
+2022,F,Omnium,endurance,False,bronze,Maria Martins (cyclist),Q47073025,1999.0,23.0
+2022,F,Points race,endurance,False,gold,Neah Evans,Q27451900,1990.0,32.0
+2022,F,Points race,endurance,False,silver,Julie Leth,Q1569983,1992.0,30.0
+2022,F,Points race,endurance,False,bronze,Jennifer Valente,Q16508836,1994.0,28.0
+2022,F,Scratch,endurance,False,gold,Martina Fidanza,Q50142840,1999.0,23.0
+2022,F,Scratch,endurance,False,silver,Maike van der Duin,Q84262169,2001.0,21.0
+2022,F,Scratch,endurance,False,bronze,Jessica Roberts,Q55364071,1999.0,23.0
+2022,F,Sprint,sprint/power,False,gold,Mathilde Gros,Q27062022,1999.0,23.0
+2022,F,Sprint,sprint/power,False,silver,Lea Friedrich,Q55589958,2000.0,22.0
+2022,F,Sprint,sprint/power,False,bronze,Emma Hinze,Q17425369,1997.0,25.0
+2022,F,Team pursuit,endurance,True,gold,Elisa Balsamo (cyclist),Q26903398,1998.0,24.0
+2022,F,Team pursuit,endurance,True,gold,Chiara Consonni,Q30329987,1999.0,23.0
+2022,F,Team pursuit,endurance,True,gold,Martina Fidanza,Q50142840,1999.0,23.0
+2022,F,Team pursuit,endurance,True,gold,Vittoria Guazzini,Q56709426,2000.0,22.0
+2022,F,Team pursuit,endurance,True,gold,Martina Alzini,Q23795340,1997.0,25.0
+2022,F,Team pursuit,endurance,True,silver,Neah Evans,Q27451900,1990.0,32.0
+2022,F,Team pursuit,endurance,True,silver,Katie Archibald,Q15623158,1994.0,28.0
+2022,F,Team pursuit,endurance,True,silver,Anna Morris,Q114663477,1995.0,27.0
+2022,F,Team pursuit,endurance,True,silver,Josie Knight,Q19364876,1997.0,25.0
+2022,F,Team pursuit,endurance,True,silver,Megan Barker,Q60581700,1997.0,25.0
+2022,F,Team pursuit,endurance,True,bronze,Marion Borras,Q22209835,1997.0,25.0
+2022,F,Team pursuit,endurance,True,bronze,Clara Copponi,Q40967299,1999.0,23.0
+2022,F,Team pursuit,endurance,True,bronze,Valentine Fortin,Q49167270,1999.0,23.0
+2022,F,Team pursuit,endurance,True,bronze,Victoire Berteau,Q57005965,2000.0,22.0
+2022,F,Team sprint,sprint/power,True,gold,Pauline Grabosch,Q20724982,1998.0,24.0
+2022,F,Team sprint,sprint/power,True,gold,Emma Hinze,Q17425369,1997.0,25.0
+2022,F,Team sprint,sprint/power,True,gold,Lea Friedrich,Q55589958,2000.0,22.0
+2022,F,Team sprint,sprint/power,True,silver,Guo Yufang,Q50287551,1999.0,23.0
+2022,F,Team sprint,sprint/power,True,silver,Yuan Liying,Q114637512,2005.0,17.0
+2022,F,Team sprint,sprint/power,True,silver,Bao Shanju,Q104209144,1997.0,25.0
+2022,F,Team sprint,sprint/power,True,bronze,Lauren Bell (cyclist),Q87310186,1999.0,23.0
+2022,F,Team sprint,sprint/power,True,bronze,Sophie Capewell,Q86528584,1998.0,24.0
+2022,F,Team sprint,sprint/power,True,bronze,Emma Finucane,Q111433491,2002.0,20.0
+2022,M,1 km time trial,sprint/power,False,gold,Jeffrey Hoogland,Q15907021,1993.0,29.0
+2022,M,1 km time trial,sprint/power,False,silver,Melvin Landerneau,Q50308604,1997.0,25.0
+2022,M,1 km time trial,sprint/power,False,bronze,Alejandro Martínez (cyclist),Q114669173,1998.0,24.0
+2022,M,Elimination,endurance,False,gold,Elia Viviani,Q931556,1989.0,33.0
+2022,M,Elimination,endurance,False,silver,Corbin Strong,Q61756536,2000.0,22.0
+2022,M,Elimination,endurance,False,bronze,Ethan Vernon,Q61059363,2000.0,22.0
+2022,M,Individual pursuit,endurance,False,gold,Filippo Ganna,Q20971580,1996.0,26.0
+2022,M,Individual pursuit,endurance,False,silver,Jonathan Milan,Q86530997,2000.0,22.0
+2022,M,Individual pursuit,endurance,False,bronze,Ivo Oliveira,Q19628922,1996.0,26.0
+2022,M,Keirin,sprint/power,False,gold,Harrie Lavreysen,Q27656316,1997.0,25.0
+2022,M,Keirin,sprint/power,False,silver,Jeffrey Hoogland,Q15907021,1993.0,29.0
+2022,M,Keirin,sprint/power,False,bronze,Kevin Quintero,Q61986791,1998.0,24.0
+2022,M,Madison,endurance,True,gold,Donavan Grondin,Q60629956,2000.0,22.0
+2022,M,Madison,endurance,True,gold,Benjamin Thomas (cyclist),Q18342129,1995.0,27.0
+2022,M,Madison,endurance,True,silver,Ethan Hayter,Q27999582,1998.0,24.0
+2022,M,Madison,endurance,True,silver,Oliver Wood (cyclist),Q20824186,1995.0,27.0
+2022,M,Madison,endurance,True,bronze,Fabio Van Den Bossche,Q61045746,2000.0,22.0
+2022,M,Madison,endurance,True,bronze,Lindsay De Vylder,Q24045794,1995.0,27.0
+2022,M,Omnium,endurance,False,gold,Ethan Hayter,Q27999582,1998.0,24.0
+2022,M,Omnium,endurance,False,silver,Benjamin Thomas (cyclist),Q18342129,1995.0,27.0
+2022,M,Omnium,endurance,False,bronze,Aaron Gate,Q302046,1990.0,32.0
+2022,M,Points race,endurance,False,gold,Yoeri Havik,Q1225398,1991.0,31.0
+2022,M,Points race,endurance,False,silver,Roger Kluge,Q60822,1986.0,36.0
+2022,M,Points race,endurance,False,bronze,Fabio Van den Bossche,Q61045746,2000.0,22.0
+2022,M,Scratch,endurance,False,gold,Dylan Bibic,Q114649052,2003.0,19.0
+2022,M,Scratch,endurance,False,silver,Kazushige Kuboki,Q19360160,1989.0,33.0
+2022,M,Scratch,endurance,False,bronze,Roy Eefting,Q2170789,1989.0,33.0
+2022,M,Sprint,sprint/power,False,gold,Harrie Lavreysen,Q27656316,1997.0,25.0
+2022,M,Sprint,sprint/power,False,silver,Matthew Richardson (cyclist),Q86529652,1999.0,23.0
+2022,M,Sprint,sprint/power,False,bronze,Matthew Glaetzer,Q984490,1992.0,30.0
+2022,M,Team pursuit,endurance,True,gold,Ethan Hayter,Q27999582,1998.0,24.0
+2022,M,Team pursuit,endurance,True,gold,Oliver Wood (cyclist),Q20824186,1995.0,27.0
+2022,M,Team pursuit,endurance,True,gold,Ethan Vernon,Q61059363,2000.0,22.0
+2022,M,Team pursuit,endurance,True,gold,Daniel Bigham,Q28806749,1991.0,31.0
+2022,M,Team pursuit,endurance,True,silver,Francesco Lamon,Q20727717,1994.0,28.0
+2022,M,Team pursuit,endurance,True,silver,Filippo Ganna,Q20971580,1996.0,26.0
+2022,M,Team pursuit,endurance,True,silver,Simone Consonni,Q19938147,1994.0,28.0
+2022,M,Team pursuit,endurance,True,silver,Jonathan Milan,Q86530997,2000.0,22.0
+2022,M,Team pursuit,endurance,True,silver,Manlio Moro,Q111584847,2002.0,20.0
+2022,M,Team pursuit,endurance,True,bronze,Tobias Hansen,Q100321327,2002.0,20.0
+2022,M,Team pursuit,endurance,True,bronze,Carl-Frederik Bévort,Q100327223,2003.0,19.0
+2022,M,Team pursuit,endurance,True,bronze,Lasse Norman Hansen,Q922529,1992.0,30.0
+2022,M,Team pursuit,endurance,True,bronze,Rasmus Pedersen,Q29052712,1998.0,24.0
+2022,M,Team sprint,sprint/power,True,gold,Matthew Glaetzer,Q984490,1992.0,30.0
+2022,M,Team sprint,sprint/power,True,gold,Leigh Hoffman,Q111754459,2000.0,22.0
+2022,M,Team sprint,sprint/power,True,gold,Matthew Richardson (cyclist),Q86529652,1999.0,23.0
+2022,M,Team sprint,sprint/power,True,gold,Thomas Cornish,Q86526115,2000.0,22.0
+2022,M,Team sprint,sprint/power,True,silver,Jeffrey Hoogland,Q15907021,1993.0,29.0
+2022,M,Team sprint,sprint/power,True,silver,Harrie Lavreysen,Q27656316,1997.0,25.0
+2022,M,Team sprint,sprint/power,True,silver,Roy van den Berg,Q2170928,1988.0,34.0
+2022,M,Team sprint,sprint/power,True,bronze,Jack Carlin,Q27656390,1997.0,25.0
+2022,M,Team sprint,sprint/power,True,bronze,Alistair Fielding,Q111604015,2000.0,22.0
+2022,M,Team sprint,sprint/power,True,bronze,Hamish Turnbull,Q87176727,1999.0,23.0
+2023,F,500 m time trial,sprint/power,False,gold,Emma Hinze,Q17425369,1997.0,26.0
+2023,F,500 m time trial,sprint/power,False,silver,Kristina Clonan,Q29363764,1998.0,25.0
+2023,F,500 m time trial,sprint/power,False,bronze,Lea Friedrich,Q55589958,2000.0,23.0
+2023,F,Elimination,endurance,False,gold,Lotte Kopecky,Q18126401,1995.0,28.0
+2023,F,Elimination,endurance,False,silver,Valentine Fortin,Q49167270,1999.0,24.0
+2023,F,Elimination,endurance,False,bronze,Jennifer Valente,Q16508836,1994.0,29.0
+2023,F,Individual pursuit,endurance,False,gold,Chloé Dygert,Q23007713,1997.0,26.0
+2023,F,Individual pursuit,endurance,False,silver,Franziska Brauße,Q27468199,1998.0,25.0
+2023,F,Individual pursuit,endurance,False,bronze,Bryony Botha,Q45435324,1997.0,26.0
+2023,F,Keirin,sprint/power,False,gold,Ellesse Andrews,Q51240383,1999.0,24.0
+2023,F,Keirin,sprint/power,False,silver,Martha Bayona,Q19560051,1995.0,28.0
+2023,F,Keirin,sprint/power,False,bronze,Lea Friedrich,Q55589958,2000.0,23.0
+2023,F,Madison,endurance,True,gold,Neah Evans,Q27451900,1990.0,33.0
+2023,F,Madison,endurance,True,gold,Elinor Barker,Q1329543,1994.0,29.0
+2023,F,Madison,endurance,True,silver,Alexandra Manly,Q19661998,1996.0,27.0
+2023,F,Madison,endurance,True,silver,Georgia Baker,Q23007628,1994.0,29.0
+2023,F,Madison,endurance,True,bronze,Victoire Berteau,Q57005965,2000.0,23.0
+2023,F,Madison,endurance,True,bronze,Clara Copponi,Q40967299,1999.0,24.0
+2023,F,Omnium,endurance,False,gold,Jennifer Valente,Q16508836,1994.0,29.0
+2023,F,Omnium,endurance,False,silver,Amalie Dideriksen,Q17490498,1996.0,27.0
+2023,F,Omnium,endurance,False,bronze,Lotte Kopecky,Q18126401,1995.0,28.0
+2023,F,Points race,endurance,False,gold,Lotte Kopecky,Q18126401,1995.0,28.0
+2023,F,Points race,endurance,False,silver,Georgia Baker,Q23007628,1994.0,29.0
+2023,F,Points race,endurance,False,bronze,Tsuyaka Uchino,Q106994369,2002.0,21.0
+2023,F,Scratch,endurance,False,gold,Jennifer Valente,Q16508836,1994.0,29.0
+2023,F,Scratch,endurance,False,silver,Maike van der Duin,Q84262169,2001.0,22.0
+2023,F,Scratch,endurance,False,bronze,Michaela Drummond,Q29363993,1998.0,25.0
+2023,F,Sprint,sprint/power,False,gold,Emma Finucane,Q111433491,2002.0,21.0
+2023,F,Sprint,sprint/power,False,silver,Lea Friedrich,Q55589958,2000.0,23.0
+2023,F,Sprint,sprint/power,False,bronze,Ellesse Andrews,Q51240383,1999.0,24.0
+2023,F,Team pursuit,endurance,True,gold,Anna Morris,Q114663477,1995.0,28.0
+2023,F,Team pursuit,endurance,True,gold,Megan Barker,Q60581700,1997.0,26.0
+2023,F,Team pursuit,endurance,True,gold,Katie Archibald,Q15623158,1994.0,29.0
+2023,F,Team pursuit,endurance,True,gold,Elinor Barker,Q1329543,1994.0,29.0
+2023,F,Team pursuit,endurance,True,gold,Josie Knight,Q19364876,1997.0,26.0
+2023,F,Team pursuit,endurance,True,silver,Michaela Drummond,Q29363993,1998.0,25.0
+2023,F,Team pursuit,endurance,True,silver,Ally Wollaston,Q77974310,2001.0,22.0
+2023,F,Team pursuit,endurance,True,silver,Emily Shearman,Q77708864,1999.0,24.0
+2023,F,Team pursuit,endurance,True,silver,Bryony Botha,Q45435324,1997.0,26.0
+2023,F,Team pursuit,endurance,True,bronze,Marion Borras,Q22209835,1997.0,26.0
+2023,F,Team pursuit,endurance,True,bronze,Valentine Fortin,Q49167270,1999.0,24.0
+2023,F,Team pursuit,endurance,True,bronze,Clara Copponi,Q40967299,1999.0,24.0
+2023,F,Team pursuit,endurance,True,bronze,Marie Le Net,Q49476734,2000.0,23.0
+2023,F,Team pursuit,endurance,True,bronze,Victoire Berteau,Q57005965,2000.0,23.0
+2023,F,Team sprint,sprint/power,True,gold,Pauline Grabosch,Q20724982,1998.0,25.0
+2023,F,Team sprint,sprint/power,True,gold,Emma Hinze,Q17425369,1997.0,26.0
+2023,F,Team sprint,sprint/power,True,gold,Lea Friedrich,Q55589958,2000.0,23.0
+2023,F,Team sprint,sprint/power,True,silver,Lauren Bell (cyclist),Q87310186,1999.0,24.0
+2023,F,Team sprint,sprint/power,True,silver,Sophie Capewell,Q86528584,1998.0,25.0
+2023,F,Team sprint,sprint/power,True,silver,Emma Finucane,Q111433491,2002.0,21.0
+2023,F,Team sprint,sprint/power,True,bronze,Guo Yufang,Q50287551,1999.0,24.0
+2023,F,Team sprint,sprint/power,True,bronze,Bao Shanju,Q104209144,1997.0,26.0
+2023,F,Team sprint,sprint/power,True,bronze,Yuan Liying,Q114637512,2005.0,18.0
+2023,M,1 km time trial,sprint/power,False,gold,Jeffrey Hoogland,Q15907021,1993.0,30.0
+2023,M,1 km time trial,sprint/power,False,silver,Matthew Glaetzer,Q984490,1992.0,31.0
+2023,M,1 km time trial,sprint/power,False,bronze,Thomas Cornish,Q86526115,2000.0,23.0
+2023,M,Elimination,endurance,False,gold,Ethan Vernon,Q61059363,2000.0,23.0
+2023,M,Elimination,endurance,False,silver,Dylan Bibic,Q114649052,2003.0,20.0
+2023,M,Elimination,endurance,False,bronze,Elia Viviani,Q931556,1989.0,34.0
+2023,M,Individual pursuit,endurance,False,gold,Filippo Ganna,Q20971580,1996.0,27.0
+2023,M,Individual pursuit,endurance,False,silver,Daniel Bigham,Q28806749,1991.0,32.0
+2023,M,Individual pursuit,endurance,False,bronze,Jonathan Milan,Q86530997,2000.0,23.0
+2023,M,Keirin,sprint/power,False,gold,Kevin Quintero,Q61986791,1998.0,25.0
+2023,M,Keirin,sprint/power,False,silver,Matthew Richardson (cyclist),Q86529652,1999.0,24.0
+2023,M,Keirin,sprint/power,False,bronze,Shinji Nakano (cyclist),Q118185932,1999.0,24.0
+2023,M,Madison,endurance,True,gold,Jan Willem van Schip,Q23769936,1994.0,29.0
+2023,M,Madison,endurance,True,gold,Yoeri Havik,Q1225398,1991.0,32.0
+2023,M,Madison,endurance,True,silver,Oliver Wood (cyclist),Q20824186,1995.0,28.0
+2023,M,Madison,endurance,True,silver,Mark Stewart (cyclist),Q21899383,1995.0,28.0
+2023,M,Madison,endurance,True,bronze,Campbell Stewart,Q28858866,1998.0,25.0
+2023,M,Madison,endurance,True,bronze,Aaron Gate,Q302046,1990.0,33.0
+2023,M,Omnium,endurance,False,gold,Iúri Leitão,Q57986370,1998.0,25.0
+2023,M,Omnium,endurance,False,silver,Benjamin Thomas (cyclist),Q18342129,1995.0,28.0
+2023,M,Omnium,endurance,False,bronze,Shunsuke Imamura,Q41672827,1998.0,25.0
+2023,M,Points race,endurance,False,gold,Aaron Gate,Q302046,1990.0,33.0
+2023,M,Points race,endurance,False,silver,Albert Torres (cyclist),Q548875,1990.0,33.0
+2023,M,Points race,endurance,False,bronze,Fabio Van den Bossche,Q61045746,2000.0,23.0
+2023,M,Scratch,endurance,False,gold,William Tidball,Q87197001,2000.0,23.0
+2023,M,Scratch,endurance,False,silver,Kazushige Kuboki,Q19360160,1989.0,34.0
+2023,M,Scratch,endurance,False,bronze,Tuur Dens,Q65945811,2000.0,23.0
+2023,M,Sprint,sprint/power,False,gold,Harrie Lavreysen,Q27656316,1997.0,26.0
+2023,M,Sprint,sprint/power,False,silver,Nicholas Paul,Q41671435,1998.0,25.0
+2023,M,Sprint,sprint/power,False,bronze,Jack Carlin,Q27656390,1997.0,26.0
+2023,M,Team pursuit,endurance,True,gold,Niklas Larsen,Q23008003,1997.0,26.0
+2023,M,Team pursuit,endurance,True,gold,Carl-Frederik Bévort,Q100327223,2003.0,20.0
+2023,M,Team pursuit,endurance,True,gold,Lasse Norman Leth,Q922529,1992.0,31.0
+2023,M,Team pursuit,endurance,True,gold,Rasmus Pedersen,Q29052712,1998.0,25.0
+2023,M,Team pursuit,endurance,True,gold,Frederik Rodenberg,Q23008098,1998.0,25.0
+2023,M,Team pursuit,endurance,True,silver,Manlio Moro,Q111584847,2002.0,21.0
+2023,M,Team pursuit,endurance,True,silver,Simone Consonni,Q19938147,1994.0,29.0
+2023,M,Team pursuit,endurance,True,silver,Francesco Lamon,Q20727717,1994.0,29.0
+2023,M,Team pursuit,endurance,True,silver,Jonathan Milan,Q86530997,2000.0,23.0
+2023,M,Team pursuit,endurance,True,silver,Filippo Ganna,Q20971580,1996.0,27.0
+2023,M,Team pursuit,endurance,True,bronze,Aaron Gate,Q302046,1990.0,33.0
+2023,M,Team pursuit,endurance,True,bronze,Campbell Stewart,Q28858866,1998.0,25.0
+2023,M,Team pursuit,endurance,True,bronze,Thomas Sexton (cyclist),Q28858867,1998.0,25.0
+2023,M,Team pursuit,endurance,True,bronze,Nick Kergozou,Q21177487,1996.0,27.0
+2023,M,Team sprint,sprint/power,True,gold,Roy van den Berg,Q2170928,1988.0,35.0
+2023,M,Team sprint,sprint/power,True,gold,Harrie Lavreysen,Q27656316,1997.0,26.0
+2023,M,Team sprint,sprint/power,True,gold,Jeffrey Hoogland,Q15907021,1993.0,30.0
+2023,M,Team sprint,sprint/power,True,silver,Matthew Glaetzer,Q984490,1992.0,31.0
+2023,M,Team sprint,sprint/power,True,silver,Thomas Cornish,Q86526115,2000.0,23.0
+2023,M,Team sprint,sprint/power,True,silver,Leigh Hoffman,Q111754459,2000.0,23.0
+2023,M,Team sprint,sprint/power,True,silver,Matthew Richardson (cyclist),Q86529652,1999.0,24.0
+2023,M,Team sprint,sprint/power,True,bronze,Florian Grengbo,Q83788762,2000.0,23.0
+2023,M,Team sprint,sprint/power,True,bronze,Sébastien Vigier,Q27663503,1997.0,26.0
+2023,M,Team sprint,sprint/power,True,bronze,Rayan Helal,Q50308610,1999.0,24.0
+2024,F,500 m time trial,sprint/power,False,gold,Yana Burlakova,Q108217147,2000.0,24.0
+2024,F,500 m time trial,sprint/power,False,silver,Sophie Capewell,Q86528584,1998.0,26.0
+2024,F,500 m time trial,sprint/power,False,bronze,Katy Marchant,Q16210871,1993.0,31.0
+2024,F,Elimination,endurance,False,gold,Ally Wollaston,Q77974310,2001.0,23.0
+2024,F,Elimination,endurance,False,silver,Lotte Kopecky,Q18126401,1995.0,29.0
+2024,F,Elimination,endurance,False,bronze,Jennifer Valente,Q16508836,1994.0,30.0
+2024,F,Individual pursuit,endurance,False,gold,Anna Morris,Q114663477,1995.0,29.0
+2024,F,Individual pursuit,endurance,False,silver,Chloé Dygert,Q23007713,1997.0,27.0
+2024,F,Individual pursuit,endurance,False,bronze,Bryony Botha,Q45435324,1997.0,27.0
+2024,F,Keirin,sprint/power,False,gold,Mina Sato,Q95163110,1998.0,26.0
+2024,F,Keirin,sprint/power,False,silver,Hetty van de Wouw,Q28037293,1998.0,26.0
+2024,F,Keirin,sprint/power,False,bronze,Katy Marchant,Q16210871,1993.0,31.0
+2024,F,Madison,endurance,True,gold,Amalie Dideriksen,Q17490498,1996.0,28.0
+2024,F,Madison,endurance,True,gold,Julie Norman Leth,Q1569983,1992.0,32.0
+2024,F,Madison,endurance,True,silver,Victoire Berteau,Q57005965,2000.0,24.0
+2024,F,Madison,endurance,True,silver,Marion Borras,Q22209835,1997.0,27.0
+2024,F,Madison,endurance,True,bronze,Neah Evans,Q27451900,1990.0,34.0
+2024,F,Madison,endurance,True,bronze,Katie Archibald,Q15623158,1994.0,30.0
+2024,F,Omnium,endurance,False,gold,Ally Wollaston,Q77974310,2001.0,23.0
+2024,F,Omnium,endurance,False,silver,Jessica Roberts,Q55364071,1999.0,25.0
+2024,F,Omnium,endurance,False,bronze,Anita Stenberg,Q17108970,1992.0,32.0
+2024,F,Points race,endurance,False,gold,Julie Norman Leth,Q1569983,1992.0,32.0
+2024,F,Points race,endurance,False,silver,Lotte Kopecky,Q18126401,1995.0,29.0
+2024,F,Points race,endurance,False,bronze,Lara Gillespie,Q52153640,2001.0,23.0
+2024,F,Scratch,endurance,False,gold,Lorena Wiebes,Q40853827,1999.0,25.0
+2024,F,Scratch,endurance,False,silver,Jennifer Valente,Q16508836,1994.0,30.0
+2024,F,Scratch,endurance,False,bronze,Ally Wollaston,Q77974310,2001.0,23.0
+2024,F,Sprint,sprint/power,False,gold,Emma Finucane,Q111433491,2002.0,22.0
+2024,F,Sprint,sprint/power,False,silver,Hetty van de Wouw,Q28037293,1998.0,26.0
+2024,F,Sprint,sprint/power,False,bronze,Mina Sato,Q95163110,1998.0,26.0
+2024,F,Team pursuit,endurance,True,gold,Jessica Roberts,Q55364071,1999.0,25.0
+2024,F,Team pursuit,endurance,True,gold,Katie Archibald,Q15623158,1994.0,30.0
+2024,F,Team pursuit,endurance,True,gold,Josie Knight,Q19364876,1997.0,27.0
+2024,F,Team pursuit,endurance,True,gold,Anna Morris,Q114663477,1995.0,29.0
+2024,F,Team pursuit,endurance,True,gold,Megan Barker,Q60581700,1997.0,27.0
+2024,F,Team pursuit,endurance,True,silver,Lisa Klein (cyclist),Q15825971,1996.0,28.0
+2024,F,Team pursuit,endurance,True,silver,Mieke Kröger,Q683392,1993.0,31.0
+2024,F,Team pursuit,endurance,True,silver,Laura Süßemilch,Q18684358,1997.0,27.0
+2024,F,Team pursuit,endurance,True,silver,Franziska Brauße,Q27468199,1998.0,26.0
+2024,F,Team pursuit,endurance,True,bronze,Vittoria Guazzini,Q56709426,2000.0,24.0
+2024,F,Team pursuit,endurance,True,bronze,Letizia Paternoster,Q27499263,1999.0,25.0
+2024,F,Team pursuit,endurance,True,bronze,Chiara Consonni,Q30329987,1999.0,25.0
+2024,F,Team pursuit,endurance,True,bronze,Martina Alzini,Q23795340,1997.0,27.0
+2024,F,Team pursuit,endurance,True,bronze,Martina Fidanza,Q50142840,1999.0,25.0
+2024,F,Team sprint,sprint/power,True,gold,Katy Marchant,Q16210871,1993.0,31.0
+2024,F,Team sprint,sprint/power,True,gold,Sophie Capewell,Q86528584,1998.0,26.0
+2024,F,Team sprint,sprint/power,True,gold,Emma Finucane,Q111433491,2002.0,22.0
+2024,F,Team sprint,sprint/power,True,silver,Kyra Lamberink,Q27517099,1996.0,28.0
+2024,F,Team sprint,sprint/power,True,silver,Kimberly Kalee,Q130078475,2002.0,22.0
+2024,F,Team sprint,sprint/power,True,silver,Steffie van der Peet,Q71246482,1999.0,25.0
+2024,F,Team sprint,sprint/power,True,silver,Hetty van de Wouw,Q28037293,1998.0,26.0
+2024,F,Team sprint,sprint/power,True,bronze,Molly McGill,Q130545624,2001.0,23.0
+2024,F,Team sprint,sprint/power,True,bronze,Kristina Clonan,Q29363764,1998.0,26.0
+2024,F,Team sprint,sprint/power,True,bronze,Alessia McCaig,Q130544986,2003.0,21.0
+2024,M,1 km time trial,sprint/power,False,gold,Harrie Lavreysen,Q27656316,1997.0,27.0
+2024,M,1 km time trial,sprint/power,False,silver,Jeffrey Hoogland,Q15907021,1993.0,31.0
+2024,M,1 km time trial,sprint/power,False,bronze,Joseph Truman,Q27918278,1997.0,27.0
+2024,M,Elimination,endurance,False,gold,Tobias Hansen,Q100321327,2002.0,22.0
+2024,M,Elimination,endurance,False,silver,Elia Viviani,Q931556,1989.0,35.0
+2024,M,Elimination,endurance,False,bronze,Dylan Bibic,Q114649052,2003.0,21.0
+2024,M,Individual pursuit,endurance,False,gold,Jonathan Milan,Q86530997,2000.0,24.0
+2024,M,Individual pursuit,endurance,False,silver,Josh Charlton,Q113727400,2003.0,21.0
+2024,M,Individual pursuit,endurance,False,bronze,Daniel Bigham,Q28806749,1991.0,33.0
+2024,M,Keirin,sprint/power,False,gold,Kento Yamasaki,Q126164762,1992.0,32.0
+2024,M,Keirin,sprint/power,False,silver,Mikhail Iakovlev,Q108217799,2000.0,24.0
+2024,M,Keirin,sprint/power,False,bronze,Kevin Quintero,Q61986791,1998.0,26.0
+2024,M,Madison,endurance,True,gold,Roger Kluge,Q60822,1986.0,38.0
+2024,M,Madison,endurance,True,gold,Tim Torn Teutenberg,Q98668653,2002.0,22.0
+2024,M,Madison,endurance,True,silver,Lindsay De Vylder,Q24045794,1995.0,29.0
+2024,M,Madison,endurance,True,silver,Fabio Van Den Bossche,Q61045746,2000.0,24.0
+2024,M,Madison,endurance,True,bronze,Niklas Larsen,Q23008003,1997.0,27.0
+2024,M,Madison,endurance,True,bronze,Michael Mørkøv,Q447816,1985.0,39.0
+2024,M,Omnium,endurance,False,gold,Lindsay De Vylder,Q24045794,1995.0,29.0
+2024,M,Omnium,endurance,False,silver,Simone Consonni,Q19938147,1994.0,30.0
+2024,M,Omnium,endurance,False,bronze,Yanne Dorenbos,Q120968286,2000.0,24.0
+2024,M,Points race,endurance,False,gold,Sebastián Mora,Q476533,1988.0,36.0
+2024,M,Points race,endurance,False,silver,Niklas Larsen,Q23008003,1997.0,27.0
+2024,M,Points race,endurance,False,bronze,Philip Heijnen,Q81381739,2000.0,24.0
+2024,M,Scratch,endurance,False,gold,Kazushige Kuboki,Q19360160,1989.0,35.0
+2024,M,Scratch,endurance,False,silver,Tobias Hansen,Q100321327,2002.0,22.0
+2024,M,Scratch,endurance,False,bronze,Clément Petit (cyclist),Q127971410,2001.0,23.0
+2024,M,Sprint,sprint/power,False,gold,Harrie Lavreysen,Q27656316,1997.0,27.0
+2024,M,Sprint,sprint/power,False,silver,Jeffrey Hoogland,Q15907021,1993.0,31.0
+2024,M,Sprint,sprint/power,False,bronze,Kaiya Ota,Q112238474,1999.0,25.0
+2024,M,Team pursuit,endurance,True,gold,Tobias Hansen,Q100321327,2002.0,22.0
+2024,M,Team pursuit,endurance,True,gold,Carl-Frederik Bévort,Q100327223,2003.0,21.0
+2024,M,Team pursuit,endurance,True,gold,Niklas Larsen,Q23008003,1997.0,27.0
+2024,M,Team pursuit,endurance,True,gold,Frederik Rodenberg,Q23008098,1998.0,26.0
+2024,M,Team pursuit,endurance,True,gold,Rasmus Pedersen,Q29052712,1998.0,26.0
+2024,M,Team pursuit,endurance,True,silver,Ethan Hayter,Q27999582,1998.0,26.0
+2024,M,Team pursuit,endurance,True,silver,Josh Charlton,Q113727400,2003.0,21.0
+2024,M,Team pursuit,endurance,True,silver,Charlie Tanfield,Q30729498,1996.0,28.0
+2024,M,Team pursuit,endurance,True,silver,Oliver Wood (cyclist),Q20824186,1995.0,29.0
+2024,M,Team pursuit,endurance,True,silver,Rhys Britton,Q47517355,1999.0,25.0
+2024,M,Team pursuit,endurance,True,bronze,Tim Torn Teutenberg,Q98668653,2002.0,22.0
+2024,M,Team pursuit,endurance,True,bronze,Benjamin Boos,Q110004696,2003.0,21.0
+2024,M,Team pursuit,endurance,True,bronze,Ben Jochum,Q115754121,2004.0,20.0
+2024,M,Team pursuit,endurance,True,bronze,Bruno Keßler,Q123747892,2005.0,19.0
+2024,M,Team pursuit,endurance,True,bronze,Felix Groß,Q39885866,1998.0,26.0
+2024,M,Team sprint,sprint/power,True,gold,Roy van den Berg,Q2170928,1988.0,36.0
+2024,M,Team sprint,sprint/power,True,gold,Harrie Lavreysen,Q27656316,1997.0,27.0
+2024,M,Team sprint,sprint/power,True,gold,Jeffrey Hoogland,Q15907021,1993.0,31.0
+2024,M,Team sprint,sprint/power,True,silver,Ryan Elliott (cyclist),Q130548285,2004.0,20.0
+2024,M,Team sprint,sprint/power,True,silver,Leigh Hoffman,Q111754459,2000.0,24.0
+2024,M,Team sprint,sprint/power,True,silver,Thomas Cornish,Q86526115,2000.0,24.0
+2024,M,Team sprint,sprint/power,True,bronze,Yoshitaku Nagasako,Q11654077,1993.0,31.0
+2024,M,Team sprint,sprint/power,True,bronze,Kaiya Ota,Q112238474,1999.0,25.0
+2024,M,Team sprint,sprint/power,True,bronze,Yuta Obara,Q123003860,1996.0,28.0
+2025,F,1 km time trial,sprint/power,False,gold,Hetty van de Wouw,Q28037293,1998.0,27.0
+2025,F,1 km time trial,sprint/power,False,silver,Yana Burlakova,Q108217147,2000.0,25.0
+2025,F,1 km time trial,sprint/power,False,bronze,Ellesse Andrews,Q51240383,1999.0,26.0
+2025,F,Elimination,endurance,False,gold,Lara Gillespie,Q52153640,2001.0,24.0
+2025,F,Elimination,endurance,False,silver,Katie Archibald,Q15623158,1994.0,31.0
+2025,F,Elimination,endurance,False,bronze,Hélène Hesters,Q117430607,2005.0,20.0
+2025,F,Individual pursuit,endurance,False,gold,Anna Morris,Q114663477,1995.0,30.0
+2025,F,Individual pursuit,endurance,False,silver,Josie Knight,Q19364876,1997.0,28.0
+2025,F,Individual pursuit,endurance,False,bronze,Chloé Dygert,Q23007713,1997.0,28.0
+2025,F,Keirin,sprint/power,False,gold,Mina Sato,Q95163110,1998.0,27.0
+2025,F,Keirin,sprint/power,False,silver,Emma Finucane,Q111433491,2002.0,23.0
+2025,F,Keirin,sprint/power,False,bronze,Stefany Cuadrado,Q126678933,2006.0,19.0
+2025,F,Madison,endurance,True,gold,Katie Archibald,Q15623158,1994.0,31.0
+2025,F,Madison,endurance,True,gold,Madelaine Leech,Q108637324,2003.0,22.0
+2025,F,Madison,endurance,True,silver,Victoire Berteau,Q57005965,2000.0,25.0
+2025,F,Madison,endurance,True,silver,Marion Borras,Q22209835,1997.0,28.0
+2025,F,Madison,endurance,True,bronze,Chiara Consonni,Q30329987,1999.0,26.0
+2025,F,Madison,endurance,True,bronze,Vittoria Guazzini,Q56709426,2000.0,25.0
+2025,F,Omnium,endurance,False,gold,Lorena Wiebes,Q40853827,1999.0,26.0
+2025,F,Omnium,endurance,False,silver,Marion Borras,Q22209835,1997.0,28.0
+2025,F,Omnium,endurance,False,bronze,Amalie Dideriksen,Q17490498,1996.0,29.0
+2025,F,Points race,endurance,False,gold,Yareli Acevedo,Q107205191,2001.0,24.0
+2025,F,Points race,endurance,False,silver,Anna Morris,Q114663477,1995.0,30.0
+2025,F,Points race,endurance,False,bronze,Bryony Botha,Q45435324,1997.0,28.0
+2025,F,Scratch,endurance,False,gold,Lorena Wiebes,Q40853827,1999.0,26.0
+2025,F,Scratch,endurance,False,silver,Amalie Dideriksen,Q17490498,1996.0,29.0
+2025,F,Scratch,endurance,False,bronze,Prudence Fowler,Q113757273,2003.0,22.0
+2025,F,Sprint,sprint/power,False,gold,Hetty van de Wouw,Q28037293,1998.0,27.0
+2025,F,Sprint,sprint/power,False,silver,Mina Sato,Q95163110,1998.0,27.0
+2025,F,Sprint,sprint/power,False,bronze,Alina Lysenko,Q111872758,2003.0,22.0
+2025,F,Team pursuit,endurance,True,gold,Federica Venturelli,Q112959306,2005.0,20.0
+2025,F,Team pursuit,endurance,True,gold,Chiara Consonni,Q30329987,1999.0,26.0
+2025,F,Team pursuit,endurance,True,gold,Martina Alzini,Q23795340,1997.0,28.0
+2025,F,Team pursuit,endurance,True,gold,Martina Fidanza,Q50142840,1999.0,26.0
+2025,F,Team pursuit,endurance,True,gold,Vittoria Guazzini,Q56709426,2000.0,25.0
+2025,F,Team pursuit,endurance,True,silver,Lisa Klein (cyclist),Q15825971,1996.0,29.0
+2025,F,Team pursuit,endurance,True,silver,Laura Süßemilch,Q18684358,1997.0,28.0
+2025,F,Team pursuit,endurance,True,silver,Mieke Kröger,Q683392,1993.0,32.0
+2025,F,Team pursuit,endurance,True,silver,Franziska Brauße,Q27468199,1998.0,27.0
+2025,F,Team pursuit,endurance,True,silver,Messane Bräutigam,Q130078504,2006.0,19.0
+2025,F,Team pursuit,endurance,True,bronze,Maddie Leech,Q108637324,2003.0,22.0
+2025,F,Team pursuit,endurance,True,bronze,Anna Morris,Q114663477,1995.0,30.0
+2025,F,Team pursuit,endurance,True,bronze,Jessica Roberts,Q55364071,1999.0,26.0
+2025,F,Team pursuit,endurance,True,bronze,Megan Barker,Q60581700,1997.0,28.0
+2025,F,Team pursuit,endurance,True,bronze,Josie Knight,Q19364876,1997.0,28.0
+2025,F,Team sprint,sprint/power,True,gold,Kimberly Kalee,Q130078475,2002.0,23.0
+2025,F,Team sprint,sprint/power,True,gold,Hetty van de Wouw,Q28037293,1998.0,27.0
+2025,F,Team sprint,sprint/power,True,gold,Steffie van der Peet,Q71246482,1999.0,26.0
+2025,F,Team sprint,sprint/power,True,silver,Emma Finucane,Q111433491,2002.0,23.0
+2025,F,Team sprint,sprint/power,True,silver,Iona Moir,Q130078456,2003.0,22.0
+2025,F,Team sprint,sprint/power,True,silver,Rhianna Parris-Smith,Q124656383,2002.0,23.0
+2025,F,Team sprint,sprint/power,True,bronze,Alessia McCaig,Q130544986,2003.0,22.0
+2025,F,Team sprint,sprint/power,True,bronze,Molly McGill,Q130545624,2001.0,24.0
+2025,F,Team sprint,sprint/power,True,bronze,Kristine Perkins,Q2020687,1983.0,42.0
+2025,F,Team sprint,sprint/power,True,bronze,Liliya Tatarinoff,Q136565776,2006.0,19.0
+2025,M,1 km time trial,sprint/power,False,gold,Harrie Lavreysen,Q27656316,1997.0,28.0
+2025,M,1 km time trial,sprint/power,False,silver,Jeffrey Hoogland,Q15907021,1993.0,32.0
+2025,M,1 km time trial,sprint/power,False,bronze,Joseph Truman,Q27918278,1997.0,28.0
+2025,M,Elimination,endurance,False,gold,Elia Viviani,Q931556,1989.0,36.0
+2025,M,Elimination,endurance,False,silver,Campbell Stewart,Q28858866,1998.0,27.0
+2025,M,Elimination,endurance,False,bronze,Yoeri Havik,Q1225398,1991.0,34.0
+2025,M,Individual pursuit,endurance,False,gold,Josh Charlton,Q113727400,2003.0,22.0
+2025,M,Individual pursuit,endurance,False,silver,Rasmus Pedersen,Q29052712,1998.0,27.0
+2025,M,Individual pursuit,endurance,False,bronze,Anders Johnson (cyclist),Q134087524,1998.0,27.0
+2025,M,Keirin,sprint/power,False,gold,Harrie Lavreysen,Q27656316,1997.0,28.0
+2025,M,Keirin,sprint/power,False,silver,Leigh Hoffman,Q111754459,2000.0,25.0
+2025,M,Keirin,sprint/power,False,bronze,Jeffrey Hoogland,Q15907021,1993.0,32.0
+2025,M,Madison,endurance,True,gold,Lindsay De Vylder,Q24045794,1995.0,30.0
+2025,M,Madison,endurance,True,gold,Fabio Van den Bossche,Q61045746,2000.0,25.0
+2025,M,Madison,endurance,True,silver,Mark Stewart (cyclist),Q21899383,1995.0,30.0
+2025,M,Madison,endurance,True,silver,Josh Tarling,Q108524848,2004.0,21.0
+2025,M,Madison,endurance,True,bronze,Niklas Larsen,Q23008003,1997.0,28.0
+2025,M,Madison,endurance,True,bronze,Lasse Norman Leth,Q922529,1992.0,33.0
+2025,M,Omnium,endurance,False,gold,Albert Torres (cyclist),Q548875,1990.0,35.0
+2025,M,Omnium,endurance,False,silver,Kazushige Kuboki,Q19360160,1989.0,36.0
+2025,M,Omnium,endurance,False,bronze,Lindsay De Vylder,Q24045794,1995.0,30.0
+2025,M,Points race,endurance,False,gold,Josh Tarling,Q108524848,2004.0,21.0
+2025,M,Points race,endurance,False,silver,Peter Moore (cyclist),Q125403638,2001.0,24.0
+2025,M,Points race,endurance,False,bronze,Clément Petit (cyclist),Q127971410,2001.0,24.0
+2025,M,Scratch,endurance,False,gold,Moritz Augenstein,Q119598306,1997.0,28.0
+2025,M,Scratch,endurance,False,silver,Yanne Dorenbos,Q120968286,2000.0,25.0
+2025,M,Scratch,endurance,False,bronze,Iúri Leitão,Q57986370,1998.0,27.0
+2025,M,Sprint,sprint/power,False,gold,Harrie Lavreysen,Q27656316,1997.0,28.0
+2025,M,Sprint,sprint/power,False,silver,Matthew Richardson (cyclist),Q86529652,1999.0,26.0
+2025,M,Sprint,sprint/power,False,bronze,Leigh Hoffman,Q111754459,2000.0,25.0
+2025,M,Team pursuit,endurance,True,gold,Tobias Hansen,Q100321327,2002.0,23.0
+2025,M,Team pursuit,endurance,True,gold,Niklas Larsen,Q23008003,1997.0,28.0
+2025,M,Team pursuit,endurance,True,gold,Rasmus Pedersen,Q29052712,1998.0,27.0
+2025,M,Team pursuit,endurance,True,gold,Frederik Rodenberg,Q23008098,1998.0,27.0
+2025,M,Team pursuit,endurance,True,gold,Lasse Norman Leth,Q922529,1992.0,33.0
+2025,M,Team pursuit,endurance,True,silver,Blake Agnoletto,Q118124461,2002.0,23.0
+2025,M,Team pursuit,endurance,True,silver,Oliver Bleddyn,Q118124441,2002.0,23.0
+2025,M,Team pursuit,endurance,True,silver,Conor Leahy,Q106407715,1999.0,26.0
+2025,M,Team pursuit,endurance,True,silver,James Moriarty (cyclist),Q112619584,2001.0,24.0
+2025,M,Team pursuit,endurance,True,silver,Liam Walsh (cyclist),Q112619776,2001.0,24.0
+2025,M,Team pursuit,endurance,True,bronze,Marshall Erwood,Q134530911,2005.0,20.0
+2025,M,Team pursuit,endurance,True,bronze,Keegan Hornblow,Q110453938,2001.0,24.0
+2025,M,Team pursuit,endurance,True,bronze,Nick Kergozou,Q21177487,1996.0,29.0
+2025,M,Team pursuit,endurance,True,bronze,Tom Sexton (cyclist),Q28858867,1998.0,27.0
+2025,M,Team sprint,sprint/power,True,gold,Harrie Lavreysen,Q27656316,1997.0,28.0
+2025,M,Team sprint,sprint/power,True,gold,Roy van den Berg,Q2170928,1988.0,37.0
+2025,M,Team sprint,sprint/power,True,gold,Jeffrey Hoogland,Q15907021,1993.0,32.0
+2025,M,Team sprint,sprint/power,True,silver,Harry Ledingham-Horn,Q117078196,2003.0,22.0
+2025,M,Team sprint,sprint/power,True,silver,Matthew Richardson (cyclist),Q86529652,1999.0,26.0
+2025,M,Team sprint,sprint/power,True,silver,Joseph Truman,Q27918278,1997.0,28.0
+2025,M,Team sprint,sprint/power,True,silver,Hamish Turnbull,Q87176727,1999.0,26.0
+2025,M,Team sprint,sprint/power,True,bronze,Ryan Elliott (cyclist),Q130548285,2004.0,21.0
+2025,M,Team sprint,sprint/power,True,bronze,Leigh Hoffman,Q111754459,2000.0,25.0
+2025,M,Team sprint,sprint/power,True,bronze,Daniel Barber (cyclist),Q134877113,2003.0,22.0
+2026,F,1 km time trial,sprint/power,False,gold,Pauline Grabosch,Q20724982,1998.0,28.0
+2026,F,1 km time trial,sprint/power,False,silver,Hetty van de Wouw,Q28037293,1998.0,28.0
+2026,F,1 km time trial,sprint/power,False,bronze,Sofie van Rooijen,Q105871143,2002.0,24.0
+2026,F,Elimination,endurance,False,gold,Lotte Kopecky,Q18126401,1995.0,31.0
+2026,F,Elimination,endurance,False,silver,Yumi Kajihara,Q22957562,1997.0,29.0
+2026,F,Elimination,endurance,False,bronze,Megan Jastrab,Q62108330,2002.0,24.0
+2026,F,Individual pursuit,endurance,False,gold,Millie Couzens,Q108687445,2003.0,23.0
+2026,F,Individual pursuit,endurance,False,silver,Josie Knight,Q19364876,1997.0,29.0
+2026,F,Individual pursuit,endurance,False,bronze,Lisa Klein (cyclist),Q15825971,1996.0,30.0
+2026,F,Keirin,sprint/power,False,gold,Alina Lysenko,Q111872758,2003.0,23.0
+2026,F,Keirin,sprint/power,False,silver,Lea Friedrich,Q55589958,2000.0,26.0
+2026,F,Keirin,sprint/power,False,bronze,Emma Finucane,Q111433491,2002.0,24.0
+2026,F,Madison,endurance,True,gold,Erin Boothman,Q130362796,2007.0,19.0
+2026,F,Madison,endurance,True,gold,Anna Morris,Q114663477,1995.0,31.0
+2026,F,Madison,endurance,True,silver,Clara Copponi,Q40967299,1999.0,27.0
+2026,F,Madison,endurance,True,silver,Marion Borras,Q22209835,1997.0,29.0
+2026,F,Madison,endurance,True,bronze,Tsuyaka Uchino,Q106994369,2002.0,24.0
+2026,F,Madison,endurance,True,bronze,Maho Kakita,Q119860176,2004.0,22.0
+2026,F,Omnium,endurance,False,gold,Anna Morris,Q114663477,1995.0,31.0
+2026,F,Omnium,endurance,False,silver,Tsuyaka Uchino,Q106994369,2002.0,24.0
+2026,F,Omnium,endurance,False,bronze,Amalie Dideriksen,Q17490498,1996.0,30.0
+2026,F,Points race,endurance,False,gold,Lara Gillespie,Q52153640,2001.0,25.0
+2026,F,Points race,endurance,False,silver,Amalie Dideriksen,Q17490498,1996.0,30.0
+2026,F,Points race,endurance,False,bronze,Shari Bossuyt,Q51073989,2000.0,26.0
+2026,F,Scratch,endurance,False,gold,Lorena Wiebes,Q40853827,1999.0,27.0
+2026,F,Scratch,endurance,False,silver,Lara Gillespie,Q52153640,2001.0,25.0
+2026,F,Scratch,endurance,False,bronze,Maria Martins (cyclist),Q47073025,1999.0,27.0
+2026,F,Sprint,sprint/power,False,gold,Yuan Liying,Q114637512,2005.0,21.0
+2026,F,Sprint,sprint/power,False,silver,Emma Finucane,Q111433491,2002.0,24.0
+2026,F,Sprint,sprint/power,False,bronze,Mina Sato,Q95163110,1998.0,28.0
+2026,F,Team pursuit,endurance,True,gold,Anna Morris,Q114663477,1995.0,31.0
+2026,F,Team pursuit,endurance,True,gold,Megan Barker,Q60581700,1997.0,29.0
+2026,F,Team pursuit,endurance,True,gold,Erin Boothman,Q130362796,2007.0,19.0
+2026,F,Team pursuit,endurance,True,gold,Millie Couzens,Q108687445,2003.0,23.0
+2026,F,Team pursuit,endurance,True,gold,Josie Knight,Q19364876,1997.0,29.0
+2026,F,Team pursuit,endurance,True,silver,Elisa Balsamo (cyclist),Q26903398,1998.0,28.0
+2026,F,Team pursuit,endurance,True,silver,Chiara Consonni,Q30329987,1999.0,27.0
+2026,F,Team pursuit,endurance,True,silver,Martina Fidanza,Q50142840,1999.0,27.0
+2026,F,Team pursuit,endurance,True,silver,Vittoria Guazzini,Q56709426,2000.0,26.0
+2026,F,Team pursuit,endurance,True,silver,Martina Alzini,Q23795340,1997.0,29.0
+2026,F,Team pursuit,endurance,True,bronze,Franziska Brauße,Q27468199,1998.0,28.0
+2026,F,Team pursuit,endurance,True,bronze,Messane Bräutigam,Q130078504,2006.0,20.0
+2026,F,Team pursuit,endurance,True,bronze,Lisa Klein (cyclist),Q15825971,1996.0,30.0
+2026,F,Team pursuit,endurance,True,bronze,Mieke Kröger,Q683392,1993.0,33.0
+2026,F,Team sprint,sprint/power,True,gold,Jiang Yulu,Q141738220,2004.0,22.0
+2026,F,Team sprint,sprint/power,True,gold,Tong Mengqi,Q141738217,2003.0,23.0
+2026,F,Team sprint,sprint/power,True,gold,Yuan Liying,Q114637512,2005.0,21.0
+2026,F,Team sprint,sprint/power,True,gold,Luo Xuehuang,Q141738704,2005.0,21.0
+2026,F,Team sprint,sprint/power,True,silver,Sophie Capewell,Q86528584,1998.0,28.0
+2026,F,Team sprint,sprint/power,True,silver,Emma Finucane,Q111433491,2002.0,24.0
+2026,F,Team sprint,sprint/power,True,silver,Rhianna Parris-Smith,Q124656383,2002.0,24.0
+2026,F,Team sprint,sprint/power,True,bronze,Pauline Grabosch,Q20724982,1998.0,28.0
+2026,F,Team sprint,sprint/power,True,bronze,Clara Schneider,Q124090010,2004.0,22.0
+2026,F,Team sprint,sprint/power,True,bronze,Lea Friedrich,Q55589958,2000.0,26.0
+2026,M,1 km time trial,sprint/power,False,gold,Jeffrey Hoogland,Q15907021,1993.0,33.0
+2026,M,1 km time trial,sprint/power,False,silver,Étienne Oliviero,Q130078954,2006.0,20.0
+2026,M,1 km time trial,sprint/power,False,bronze,Joseph Truman,Q27918278,1997.0,29.0
+2026,M,Elimination,endurance,False,gold,Tim Torn Teutenberg,Q98668653,2002.0,24.0
+2026,M,Elimination,endurance,False,silver,Tobias Hansen,Q100321327,2002.0,24.0
+2026,M,Elimination,endurance,False,bronze,Jules Hesters,Q47520186,1998.0,28.0
+2026,M,Individual pursuit,endurance,False,gold,Jonathan Milan,Q86530997,2000.0,26.0
+2026,M,Individual pursuit,endurance,False,silver,Frederik Rodenberg,Q23008098,1998.0,28.0
+2026,M,Individual pursuit,endurance,False,bronze,Filippo Ganna,Q20971580,1996.0,30.0
+2026,M,Keirin,sprint/power,False,gold,Harrie Lavreysen,Q27656316,1997.0,29.0
+2026,M,Keirin,sprint/power,False,silver,Maximilian Dörnbach,Q16320330,1995.0,31.0
+2026,M,Keirin,sprint/power,False,bronze,Shinji Nakano (cyclist),Q118185932,1999.0,27.0
+2026,M,Madison,endurance,True,gold,Carl-Frederik Bévort,Q100327223,2003.0,23.0
+2026,M,Madison,endurance,True,gold,Lasse Norman Leth,Q922529,1992.0,34.0
+2026,M,Madison,endurance,True,silver,Iúri Leitão,Q57986370,1998.0,28.0
+2026,M,Madison,endurance,True,silver,Ivo Oliveira,Q19628922,1996.0,30.0
+2026,M,Madison,endurance,True,bronze,Roger Kluge,Q60822,1986.0,40.0
+2026,M,Madison,endurance,True,bronze,Moritz Augenstein,Q119598306,1997.0,29.0
+2026,M,Omnium,endurance,False,gold,Iúri Leitão,Q57986370,1998.0,28.0
+2026,M,Omnium,endurance,False,silver,Fabio Van Den Bossche,Q61045746,2000.0,26.0
+2026,M,Omnium,endurance,False,bronze,Tim Torn Teutenberg,Q98668653,2002.0,24.0
+2026,M,Points race,endurance,False,gold,Mark Stewart (cyclist),Q21899383,1995.0,31.0
+2026,M,Points race,endurance,False,silver,Benjamin Thomas (cyclist),Q18342129,1995.0,31.0
+2026,M,Points race,endurance,False,bronze,Carlos Salgueiro,Q86208142,1999.0,27.0
+2026,M,Scratch,endurance,False,gold,Matthew Bostock,Q27656664,1997.0,29.0
+2026,M,Scratch,endurance,False,silver,Tom Sexton (cyclist),Q28858867,1998.0,28.0
+2026,M,Scratch,endurance,False,bronze,Lindsay De Vylder,Q24045794,1995.0,31.0
+2026,M,Sprint,sprint/power,False,gold,Harrie Lavreysen,Q27656316,1997.0,29.0
+2026,M,Sprint,sprint/power,False,silver,Leigh Hoffman,Q111754459,2000.0,26.0
+2026,M,Sprint,sprint/power,False,bronze,Kaiya Ota,Q112238474,1999.0,27.0
+2026,M,Team pursuit,endurance,True,gold,Frederik Rodenberg,Q23008098,1998.0,28.0
+2026,M,Team pursuit,endurance,True,gold,Rasmus Pedersen,Q29052712,1998.0,28.0
+2026,M,Team pursuit,endurance,True,gold,Tobias Hansen,Q100321327,2002.0,24.0
+2026,M,Team pursuit,endurance,True,gold,Carl-Frederik Bévort,Q100327223,2003.0,23.0
+2026,M,Team pursuit,endurance,True,gold,Lasse Norman Leth,Q922529,1992.0,34.0
+2026,M,Team pursuit,endurance,True,silver,Filippo Ganna,Q20971580,1996.0,30.0
+2026,M,Team pursuit,endurance,True,silver,Francesco Lamon,Q20727717,1994.0,32.0
+2026,M,Team pursuit,endurance,True,silver,Alessio Magagnotti,Q136515587,2007.0,19.0
+2026,M,Team pursuit,endurance,True,silver,Jonathan Milan,Q86530997,2000.0,26.0
+2026,M,Team pursuit,endurance,True,bronze,Henry Hobbs (cyclist),Q132067740,2007.0,19.0
+2026,M,Team pursuit,endurance,True,bronze,Noah Hobbs,Q115788283,2004.0,22.0
+2026,M,Team pursuit,endurance,True,bronze,Ethan Vernon,Q61059363,2000.0,26.0
+2026,M,Team pursuit,endurance,True,bronze,Oliver Wood (cyclist),Q20824186,1995.0,31.0
+2026,M,Team pursuit,endurance,True,bronze,Matthew Bostock,Q27656664,1997.0,29.0
+2026,M,Team sprint,sprint/power,True,gold,Jeffrey Hoogland,Q15907021,1993.0,33.0
+2026,M,Team sprint,sprint/power,True,gold,Harrie Lavreysen,Q27656316,1997.0,29.0
+2026,M,Team sprint,sprint/power,True,gold,Roy van den Berg,Q2170928,1988.0,38.0
+2026,M,Team sprint,sprint/power,True,silver,Daniel Barber (cyclist),Q134877113,2003.0,23.0
+2026,M,Team sprint,sprint/power,True,silver,Ryan Elliott (cyclist),Q130548285,2004.0,22.0
+2026,M,Team sprint,sprint/power,True,silver,Leigh Hoffman,Q111754459,2000.0,26.0
+2026,M,Team sprint,sprint/power,True,bronze,Liu Qi (cyclist),Q125548621,2000.0,26.0
+2026,M,Team sprint,sprint/power,True,bronze,Jin Zhiheng,Q141744869,2004.0,22.0
+2026,M,Team sprint,sprint/power,True,bronze,Li Zhiwei,Q141750392,2004.0,22.0
